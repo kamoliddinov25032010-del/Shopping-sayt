@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kamoliddinov25032010-del.github.io/Shopping-sayt/sitemap.xml

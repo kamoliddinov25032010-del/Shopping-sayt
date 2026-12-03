@@ -4,9 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#e9f0df">
-<meta name="description" content="OFFGRID — konsertlar, festivallar va kreativ tadbirlar uchun chipta platformasi.">
-<title>OFFGRID — Get Out There</title>
+<meta name="theme-color" content="#d4f3f7">
+
+
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,14 +14,14 @@
 
 <style>
 :root{
-  --paper:#e9f0df;
-  --white:#f8faef;
-  --black:#11130e;
-  --lime:#d2ff37;
-  --blue:#304ee8;
-  --orange:#ff7047;
-  --muted:#73786b;
-  --line:rgba(17,19,14,.17);
+  --paper:#d4f3f7;
+  --white:#effbfc;
+  --black:#0a0a3e;
+  --lime:#d2f6e5;
+  --blue:#0048ff;
+  --orange:#14a6e9;
+  --muted:#5b71c5;
+  --line:rgba(10,10,62,.17);
   --font:'Space Grotesk',sans-serif;
   --mono:'Space Mono',monospace;
 }
@@ -58,7 +58,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
 
 /* NAV */
 .top-strip{background:var(--lime);padding:8px 0;text-align:center;font-family:var(--mono);font-size:10px;letter-spacing:1.5px}
-.header{height:78px;border-bottom:1px solid var(--line);display:flex;align-items:center;position:sticky;top:0;z-index:50;background:rgba(233,240,223,.94);backdrop-filter:blur(15px)}
+.header{height:78px;border-bottom:1px solid var(--line);display:flex;align-items:center;position:sticky;top:0;z-index:50;background:rgba(212,243,247,.94);backdrop-filter:blur(15px)}
 .header-inner{display:flex;justify-content:space-between;align-items:center}
 .brand{font-weight:700;font-size:25px;letter-spacing:-2px;display:flex;align-items:center;gap:9px}
 .brand-symbol{width:28px;height:28px;background:var(--black);color:var(--lime);display:grid;place-items:center;font-size:17px;transform:rotate(-8deg)}
@@ -75,7 +75,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
 .hero{padding:72px 0 65px;overflow:hidden;position:relative}
 .hero-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}
 .hero-kicker{display:flex;align-items:center;gap:10px;margin-bottom:25px}
-.live-dot{width:9px;height:9px;background:var(--orange);border-radius:50%;box-shadow:0 0 0 5px rgba(255,112,71,.15)}
+.live-dot{width:9px;height:9px;background:var(--orange);border-radius:50%;box-shadow:0 0 0 5px rgba(20,166,233,.15)}
 .hero h1{font-size:clamp(65px,10vw,138px);font-weight:700;line-height:.79;letter-spacing:-9px}
 .hero h1 .blue{color:var(--blue)}
 .hero h1 .outline{-webkit-text-stroke:2px var(--black);color:transparent}
@@ -106,7 +106,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
 .featured{background:var(--black);color:var(--white)}
 .featured .heading .stroke{-webkit-text-stroke-color:var(--lime)}
 .section-head{display:flex;justify-content:space-between;align-items:end;gap:25px}
-.featured .muted{color:#a3a99a}
+.featured .muted{color:#8fa8d6}
 .featured-main{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;margin-top:45px}
 .feature-large{height:510px;position:relative;overflow:hidden;background:var(--blue)}
 .feature-large img,.feature-small img{height:100%;transition:.5s}
@@ -115,7 +115,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
 .feature-content{position:absolute;bottom:25px;left:25px;right:25px;z-index:2}
 .feature-content .eyebrow{color:var(--lime)}
 .feature-content h3{font-size:clamp(32px,4vw,55px);line-height:1;margin:12px 0}
-.feature-content p{color:#ddd;font-size:13px}
+.feature-content p{color:#c4e2ee;font-size:13px}
 .feature-side{display:grid;grid-template-rows:1fr 1fr;gap:20px}
 .feature-small{position:relative;overflow:hidden;min-height:245px;background:var(--blue)}
 .feature-small .feature-content h3{font-size:29px}
@@ -172,7 +172,7 @@ button:disabled{opacity:.45;cursor:not-allowed}
 .how-card p{font-size:13px;line-height:1.6;color:var(--muted)}
 
 /* TICKET BUILDER */
-.ticket-section{background:#dce5d0}
+.ticket-section{background:#c8e7f1}
 .ticket-layout{display:grid;grid-template-columns:1fr .85fr;gap:45px;margin-top:40px;align-items:start}
 .ticket-form{background:var(--white);padding:30px;border:1px solid var(--line)}
 .form-heading{font-size:22px;font-weight:700;margin-bottom:23px}
@@ -220,8 +220,8 @@ button:disabled{opacity:.45;cursor:not-allowed}
 .order-panel h3{font-size:20px;margin-bottom:20px}
 .order-item{display:flex;justify-content:space-between;gap:15px;padding:17px 0;border-top:1px solid rgba(255,255,255,.15)}
 .order-item strong{font-size:14px}
-.order-item small{display:block;color:#9fa49a;font:10px var(--mono);margin-top:5px}
-.order-empty{color:#aaa;font-size:13px;padding:25px 0}
+.order-item small{display:block;color:#8aa3d4;font:10px var(--mono);margin-top:5px}
+.order-empty{color:#92abd7;font-size:13px;padding:25px 0}
 .order-item button{border:1px solid rgba(255,255,255,.3);background:transparent;color:white;padding:8px 10px;font-size:10px}
 
 /* FAQ */
@@ -247,11 +247,11 @@ button:disabled{opacity:.45;cursor:not-allowed}
 .footer{background:var(--black);color:white;padding:65px 0 22px}
 .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:35px}
 .footer .brand{color:var(--lime)}
-.footer-about p{color:#999;font-size:13px;line-height:1.7;max-width:260px;margin-top:15px}
+.footer-about p{color:#8199d1;font-size:13px;line-height:1.7;max-width:260px;margin-top:15px}
 .footer-col h4{font:10px var(--mono);color:var(--lime);margin-bottom:18px}
-.footer-col a{display:block;color:#aaa;font-size:13px;margin:12px 0}
+.footer-col a{display:block;color:#92abd7;font-size:13px;margin:12px 0}
 .footer-col a:hover{color:white}
-.footer-bottom{border-top:1px solid #333;margin-top:45px;padding-top:20px;display:flex;justify-content:space-between;color:#888;font:10px var(--mono)}
+.footer-bottom{border-top:1px solid #1a2489;margin-top:45px;padding-top:20px;display:flex;justify-content:space-between;color:#6f86cb;font:10px var(--mono)}
 
 /* MODALS */
 .overlay{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:100;display:none;align-items:center;justify-content:center;padding:18px}
@@ -331,6 +331,15 @@ button:disabled{opacity:.45;cursor:not-allowed}
   .how-grid{grid-template-columns:1fr}
 }
 </style>
+<title>OFFGRID: Konsert va festival platformasi | sayt namunasi</title>
+<meta name="description" content="Konsertlar va festivallarni ko‘rish, tadbirlarni filtrlash va chipta tanlash uchun yaratilgan platforma. Muhammadamin AI Lab portfoliosidagi demo sayt.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://kamoliddinov25032010-del.github.io/Shopping-sayt/projects/offgrid.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:locale" content="uz_UZ"><meta property="og:site_name" content="Muhammadamin AI Lab">
+<meta property="og:title" content="OFFGRID: Konsert va festival platformasi | sayt namunasi"><meta property="og:description" content="Konsertlar va festivallarni ko‘rish, tadbirlarni filtrlash va chipta tanlash uchun yaratilgan platforma. Muhammadamin AI Lab portfoliosidagi demo sayt."><meta property="og:url" content="https://kamoliddinov25032010-del.github.io/Shopping-sayt/projects/offgrid.html">
+<meta property="og:image" content="https://kamoliddinov25032010-del.github.io/Shopping-sayt/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "OFFGRID", "description": "Konsertlar va festivallarni ko‘rish, tadbirlarni filtrlash va chipta tanlash uchun yaratilgan platforma. Muhammadamin AI Lab portfoliosidagi demo sayt.", "url": "https://kamoliddinov25032010-del.github.io/Shopping-sayt/projects/offgrid.html", "inLanguage": "uz", "author": {"@type": "Person", "name": "Muhammadamin"}}</script>
 </head>
 
 <body>
@@ -1138,13 +1147,13 @@ $("#applyPromo").addEventListener("click",()=>{
     state.promo=code;
     state.discount=CONFIG.promoCodes[code];
     $("#promoMessage").textContent="✓ "+state.discount+"% chegirma qo‘llandi.";
-    $("#promoMessage").style.color="#d2ff37";
+    $("#promoMessage").style.color="#d2f6e5";
     toast("Promo kod qabul qilindi");
   }else{
     state.promo="";
     state.discount=0;
     $("#promoMessage").textContent="Bu promo kod yaroqsiz.";
-    $("#promoMessage").style.color="#ffb2a1";
+    $("#promoMessage").style.color="#6fd4d9";
   }
   updateTicket();
 });
@@ -1294,13 +1303,14 @@ renderEvents();
 </script>
 
 
-<div class="mal-credit" style="padding:16px 22px;text-align:center;background:#080b10;color:#d8e0e8;border-top:1px solid #ffffff22;font:12px/1.8 system-ui,sans-serif">
+<div class="mal-credit" style="padding:16px 22px;text-align:center;background:#05052c;color:#c6e4ef;border-top:1px solid #ffffff22;font:12px/1.8 system-ui,sans-serif">
   <strong style="letter-spacing:1px">MUHAMMADAMIN AI LAB</strong>
-  <span style="display:block;color:#aab5c2">Ushbu sayt Muhammadamin tomonidan yaratilgan portfolio loyihasidir.</span>
-  <a href="https://t.me/Muhammad1y_20" target="_blank" rel="noopener" style="color:#c5ff76;margin:0 8px">Telegram: @Muhammad1y_20</a>
-  <a href="https://instagram.com/kamoliddinov._010" target="_blank" rel="noopener" style="color:#c5ff76;margin:0 8px">Instagram: @kamoliddinov._010</a>
-  <a href="tel:+998889822227" style="color:#c5ff76;margin:0 8px">+998 88 982 22 27</a>
+  <span style="display:block;color:#9cb6db">Ushbu sayt Muhammadamin tomonidan yaratilgan portfolio loyihasidir.</span>
+  <a href="https://t.me/Muhammad1y_20" target="_blank" rel="noopener" style="color:#cff6e4;margin:0 8px">Telegram: @Muhammad1y_20</a>
+  <a href="https://instagram.com/kamoliddinov._010" target="_blank" rel="noopener" style="color:#cff6e4;margin:0 8px">Instagram: @kamoliddinov._010</a>
+  <a href="tel:+998889822227" style="color:#cff6e4;margin:0 8px">+998 88 982 22 27</a>
 </div>
 
+<script src="../assets/project-fx.js" data-fx="5"></script>
 </body>
 </html>

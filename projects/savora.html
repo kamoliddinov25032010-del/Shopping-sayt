@@ -4,9 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#f7f3eb">
-<meta name="description" content="SAVORA — ta'm, atmosfera va unutilmas taassurotlar.">
-<title>SAVORA — Taste Beyond Ordinary</title>
+<meta name="theme-color" content="#e3f8f1">
+
+
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,16 +14,16 @@
 
 <style>
 :root{
-  --cream:#f7f3eb;
-  --paper:#fffdf8;
-  --ink:#25251f;
-  --muted:#858276;
-  --wine:#792e3b;
-  --wine-dark:#54202b;
-  --olive:#66704c;
-  --gold:#c4a36a;
-  --line:#e8e1d5;
-  --shadow:0 20px 60px rgba(53,39,24,.09);
+  --cream:#e3f8f1;
+  --paper:#fbfefd;
+  --ink:#00292f;
+  --muted:#548c85;
+  --wine:#004f59;
+  --wine-dark:#00373e;
+  --olive:#2f7772;
+  --gold:#51b9a4;
+  --line:#c1ebde;
+  --shadow:0 20px 60px rgba(0,47,53,.09);
   --serif:'Playfair Display',serif;
   --sans:'DM Sans',sans-serif;
 }
@@ -51,7 +51,7 @@ img{display:block;width:100%;object-fit:cover}
 .serif{font-family:var(--serif)}
 .topline{
   background:var(--wine-dark);
-  color:#f8eee3;
+  color:#daf6ed;
   text-align:center;
   padding:10px;
   font-size:10px;
@@ -77,7 +77,7 @@ img{display:block;width:100%;object-fit:cover}
 .nav-links{display:flex;gap:34px;align-items:center}
 .nav-links a{
   font-size:12px;
-  color:#666256;
+  color:#216c6f;
   transition:.3s;
 }
 .nav-links a:hover{color:var(--wine)}
@@ -172,7 +172,7 @@ img{display:block;width:100%;object-fit:cover}
 
 /* MARQUEE */
 .marquee{
-  background:var(--wine);color:#f8eee3;
+  background:var(--wine);color:#daf6ed;
   overflow:hidden;padding:21px 0;
 }
 .marquee-track{
@@ -287,15 +287,15 @@ img{display:block;width:100%;object-fit:cover}
   padding:80px clamp(30px,7vw,110px);
   display:flex;flex-direction:column;justify-content:center;
 }
-.feature-content .eyebrow{color:#e7d4a8}
+.feature-content .eyebrow{color:#9ae5c9}
 .feature-content h2{
   font:500 clamp(38px,5vw,58px)/1.15 var(--serif);
   margin:22px 0;
 }
-.feature-content p{font-size:13px;line-height:2;color:#e0e4d7;max-width:410px}
+.feature-content p{font-size:13px;line-height:2;color:#c2ebdf;max-width:410px}
 .feature-content a{
   margin-top:28px;display:inline-block;
-  border-bottom:1px solid #d6cba9;padding-bottom:9px;
+  border-bottom:1px solid #aad4c9;padding-bottom:9px;
   width:max-content;font-size:10px;letter-spacing:2px;
 }
 
@@ -321,7 +321,7 @@ img{display:block;width:100%;object-fit:cover}
 
 /* BOOKING */
 .booking{
-  background:var(--wine-dark);color:#fff8ee;
+  background:var(--wine-dark);color:#f1fbf8;
   padding:100px 0;
 }
 .booking-grid{
@@ -329,9 +329,9 @@ img{display:block;width:100%;object-fit:cover}
   gap:90px;align-items:center;
 }
 .booking h2{font:500 clamp(42px,5vw,64px)/1.1 var(--serif);margin:20px 0}
-.booking-copy p{font-size:13px;color:#d9c4bc;line-height:2}
+.booking-copy p{font-size:13px;color:#a7d1c6;line-height:2}
 .booking-form{
-  background:#fffaf2;color:var(--ink);
+  background:#f5fcfa;color:var(--ink);
   padding:38px;display:grid;grid-template-columns:1fr 1fr;gap:18px;
 }
 .field{display:flex;flex-direction:column;gap:8px}
@@ -348,28 +348,28 @@ img{display:block;width:100%;object-fit:cover}
 .booking-message{grid-column:1/-1;color:var(--wine);font-size:12px;line-height:1.7}
 
 /* FOOTER */
-footer{background:#211f1b;color:#f8eee3;padding:70px 0 25px}
+footer{background:#002328;color:#daf6ed;padding:70px 0 25px}
 .footer-grid{
   display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;
   gap:45px;padding-bottom:55px;
 }
 .footer-brand .logo{font-size:37px}
-.footer-brand p{font-size:12px;line-height:2;color:#aaa59a;max-width:270px;margin-top:20px}
+.footer-brand p{font-size:12px;line-height:2;color:#81aea6;max-width:270px;margin-top:20px}
 .footer-col h4{font:20px var(--serif);margin-bottom:20px}
 .footer-col a,.footer-col p{
-  display:block;font-size:11px;color:#aaa59a;
+  display:block;font-size:11px;color:#81aea6;
   margin:13px 0;line-height:1.8;
 }
 .footer-col a:hover{color:white}
 .footer-bottom{
-  border-top:1px solid #403d35;padding-top:22px;
+  border-top:1px solid #00444c;padding-top:22px;
   display:flex;justify-content:space-between;gap:15px;
-  color:#888477;font-size:10px;
+  color:#578e87;font-size:10px;
 }
 
 /* CART DRAWER */
 .overlay{
-  position:fixed;inset:0;background:rgba(22,19,16,.55);
+  position:fixed;inset:0;background:rgba(0,23,26,.55);
   z-index:50;opacity:0;visibility:hidden;transition:.3s;
 }
 .overlay.open{opacity:1;visibility:visible}
@@ -471,6 +471,15 @@ footer{background:#211f1b;color:#f8eee3;padding:70px 0 25px}
   *,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
 }
 </style>
+<title>SAVORA: Restoran va gastronomiya | sayt namunasi</title>
+<meta name="description" content="Restoran menyusi, taomlar qidiruvi, savat, yetkazib berish va stol band qilish funksiyalariga ega sayt. Muhammadamin AI Lab portfoliosidagi demo sayt.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://kamoliddinov25032010-del.github.io/Shopping-sayt/projects/savora.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:locale" content="uz_UZ"><meta property="og:site_name" content="Muhammadamin AI Lab">
+<meta property="og:title" content="SAVORA: Restoran va gastronomiya | sayt namunasi"><meta property="og:description" content="Restoran menyusi, taomlar qidiruvi, savat, yetkazib berish va stol band qilish funksiyalariga ega sayt. Muhammadamin AI Lab portfoliosidagi demo sayt."><meta property="og:url" content="https://kamoliddinov25032010-del.github.io/Shopping-sayt/projects/savora.html">
+<meta property="og:image" content="https://kamoliddinov25032010-del.github.io/Shopping-sayt/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "SAVORA", "description": "Restoran menyusi, taomlar qidiruvi, savat, yetkazib berish va stol band qilish funksiyalariga ega sayt. Muhammadamin AI Lab portfoliosidagi demo sayt.", "url": "https://kamoliddinov25032010-del.github.io/Shopping-sayt/projects/savora.html", "inLanguage": "uz", "author": {"@type": "Person", "name": "Muhammadamin"}}</script>
 </head>
 
 <body>
@@ -650,7 +659,7 @@ footer{background:#211f1b;color:#f8eee3;padding:70px 0 25px}
 <section class="booking" id="booking">
   <div class="container booking-grid">
     <div class="booking-copy">
-      <div class="eyebrow" style="color:#e4c994">Your table awaits</div>
+      <div class="eyebrow" style="color:#8ddbc2">Your table awaits</div>
       <h2>Yaxshi lahzalar uchun joy band qiling.</h2>
       <p>
         Maxsus kecha, oilaviy uchrashuv yoki shunchaki yoqimli tushlik.
@@ -1069,13 +1078,14 @@ renderFoods();
 renderCart();
 </script>
 
-<div class="mal-credit" style="padding:16px 22px;text-align:center;background:#080b10;color:#d8e0e8;border-top:1px solid #ffffff22;font:12px/1.8 system-ui,sans-serif">
+<div class="mal-credit" style="padding:16px 22px;text-align:center;background:#000d10;color:#bfe8db;border-top:1px solid #ffffff22;font:12px/1.8 system-ui,sans-serif">
   <strong style="letter-spacing:1px">MUHAMMADAMIN AI LAB</strong>
-  <span style="display:block;color:#aab5c2">Ushbu sayt Muhammadamin tomonidan yaratilgan portfolio loyihasidir.</span>
-  <a href="https://t.me/Muhammad1y_20" target="_blank" rel="noopener" style="color:#c5ff76;margin:0 8px">Telegram: @Muhammad1y_20</a>
-  <a href="https://instagram.com/kamoliddinov._010" target="_blank" rel="noopener" style="color:#c5ff76;margin:0 8px">Instagram: @kamoliddinov._010</a>
-  <a href="tel:+998889822227" style="color:#c5ff76;margin:0 8px">+998 88 982 22 27</a>
+  <span style="display:block;color:#91bdb3">Ushbu sayt Muhammadamin tomonidan yaratilgan portfolio loyihasidir.</span>
+  <a href="https://t.me/Muhammad1y_20" target="_blank" rel="noopener" style="color:#cff6e4;margin:0 8px">Telegram: @Muhammad1y_20</a>
+  <a href="https://instagram.com/kamoliddinov._010" target="_blank" rel="noopener" style="color:#cff6e4;margin:0 8px">Instagram: @kamoliddinov._010</a>
+  <a href="tel:+998889822227" style="color:#cff6e4;margin:0 8px">+998 88 982 22 27</a>
 </div>
 
+<script src="../assets/project-fx.js" data-fx="4"></script>
 </body>
 </html>

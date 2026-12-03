@@ -4,9 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#10100f">
-<meta name="description" content="ARCHON — zamonaviy arxitektura, premium uylar va professional qurilish yechimlari.">
-<title>ARCHON — Architecture & Construction</title>
+<meta name="theme-color" content="#070e28">
+
+
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,13 +14,13 @@
 
 <style>
 :root{
-  --bg:#10100f;
-  --bg2:#171715;
-  --panel:#1d1d1a;
-  --gold:#c5a878;
-  --gold2:#e1c99e;
-  --white:#f3f0e9;
-  --muted:#99978f;
+  --bg:#070e28;
+  --bg2:#0b1535;
+  --panel:#0f1a3f;
+  --gold:#67bab1;
+  --gold2:#9ed7cc;
+  --white:#edf1f6;
+  --muted:#7e99be;
   --line:rgba(255,255,255,.12);
   --serif:'Playfair Display',serif;
   --sans:'DM Sans',sans-serif;
@@ -37,7 +37,7 @@ a{color:inherit;text-decoration:none}
 button,input,select,textarea{font:inherit}
 button{cursor:pointer}
 img{display:block;width:100%;object-fit:cover}
-::selection{background:var(--gold);color:#111}
+::selection{background:var(--gold);color:#080f2a}
 .container{width:min(var(--container),calc(100% - 64px));margin:auto}
 .gold{color:var(--gold)}
 .serif{font-family:var(--serif)}
@@ -63,7 +63,7 @@ img{display:block;width:100%;object-fit:cover}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;
   gap:12px;padding:16px 24px;border:1px solid var(--gold);
-  background:var(--gold);color:#171612;
+  background:var(--gold);color:#0b1433;
   font-size:10px;font-weight:800;letter-spacing:1.5px;
   text-transform:uppercase;transition:.3s;
 }
@@ -76,13 +76,13 @@ img{display:block;width:100%;object-fit:cover}
 /* PRELOADER */
 .preloader{
   position:fixed;inset:0;z-index:9999;
-  background:#10100f;display:flex;align-items:center;
+  background:#070e28;display:flex;align-items:center;
   justify-content:center;flex-direction:column;gap:20px;
   transition:opacity .7s,visibility .7s;
 }
 .preloader.done{opacity:0;visibility:hidden}
 .loader-logo{font-family:var(--serif);font-size:43px;letter-spacing:10px}
-.loader-line{width:150px;height:1px;background:#333;overflow:hidden}
+.loader-line{width:150px;height:1px;background:#1c3064;overflow:hidden}
 .loader-line:after{
   content:"";display:block;width:100%;height:100%;
   background:var(--gold);animation:loading 1.3s ease-in-out infinite;
@@ -94,7 +94,7 @@ header{
   height:88px;position:fixed;z-index:1000;top:0;left:0;width:100%;
   border-bottom:1px solid transparent;transition:.35s;
 }
-header.scrolled{height:72px;background:rgba(16,16,15,.94);backdrop-filter:blur(18px);border-color:var(--line)}
+header.scrolled{height:72px;background:rgba(7,14,40,.94);backdrop-filter:blur(18px);border-color:var(--line)}
 .nav{
   height:100%;display:flex;align-items:center;justify-content:space-between;
 }
@@ -108,7 +108,7 @@ header.scrolled{height:72px;background:rgba(16,16,15,.94);backdrop-filter:blur(1
 .logo-sub{font-size:8px;letter-spacing:2px;color:var(--muted);margin-top:4px}
 .nav-links{display:flex;align-items:center;gap:34px}
 .nav-links a{
-  font-size:10px;letter-spacing:1.3px;color:#c7c4bc;
+  font-size:10px;letter-spacing:1.3px;color:#b3c6df;
   text-transform:uppercase;transition:.3s;
 }
 .nav-links a:hover{color:var(--gold)}
@@ -126,7 +126,7 @@ header.scrolled{height:72px;background:rgba(16,16,15,.94);backdrop-filter:blur(1
 @keyframes heroZoom{from{transform:scale(1)}to{transform:scale(1.07)}}
 .hero:before{
   content:"";position:absolute;inset:0;z-index:1;
-  background:linear-gradient(90deg,rgba(8,8,7,.94) 0%,rgba(8,8,7,.70) 48%,rgba(8,8,7,.12) 100%),
+  background:linear-gradient(90deg,rgba(3,7,25,.94) 0%,rgba(3,7,25,.70) 48%,rgba(3,7,25,.12) 100%),
   linear-gradient(0deg,var(--bg),transparent 35%);
 }
 .hero-content{position:relative;z-index:2;padding-top:90px;max-width:850px}
@@ -136,14 +136,14 @@ header.scrolled{height:72px;background:rgba(16,16,15,.94);backdrop-filter:blur(1
   line-height:.98;font-weight:400;letter-spacing:-4px;
 }
 .hero h1 em{color:var(--gold);font-weight:400}
-.hero-text{max-width:450px;margin:32px 0;color:#c2beb4;font-size:14px;line-height:1.9}
+.hero-text{max-width:450px;margin:32px 0;color:#acc0db;font-size:14px;line-height:1.9}
 .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
 .hero-bottom{
   position:absolute;z-index:2;bottom:45px;left:0;width:100%;
   display:flex;justify-content:space-between;align-items:end;
 }
 .hero-index{font-family:var(--serif);font-size:13px;color:var(--gold)}
-.hero-scroll{font-size:9px;letter-spacing:3px;color:#aaa;text-transform:uppercase}
+.hero-scroll{font-size:9px;letter-spacing:3px;color:#95accc;text-transform:uppercase}
 .hero-scroll span{display:inline-block;margin-left:12px;color:var(--gold);animation:down 1.5s infinite}
 @keyframes down{50%{transform:translateY(7px)}}
 
@@ -153,7 +153,7 @@ header.scrolled{height:72px;background:rgba(16,16,15,.94);backdrop-filter:blur(1
 .intro-image img{height:100%}
 .image-label{
   position:absolute;right:-25px;bottom:35px;
-  background:var(--gold);color:#151410;padding:23px 30px;
+  background:var(--gold);color:#09122f;padding:23px 30px;
   font-family:var(--serif);font-size:20px;
 }
 .intro-content h2{margin:25px 0 28px}
@@ -163,13 +163,13 @@ header.scrolled{height:72px;background:rgba(16,16,15,.94);backdrop-filter:blur(1
 .intro-note span{font-size:10px;line-height:1.7;color:var(--muted);letter-spacing:1px}
 
 /* SERVICES */
-.services{background:#151513}
+.services{background:#0a1331}
 .service-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
 .service{
   min-height:270px;padding:34px 30px;border-right:1px solid var(--line);
   border-bottom:1px solid var(--line);transition:.4s;position:relative;
 }
-.service:hover{background:#22221e}
+.service:hover{background:#131f48}
 .service-number{font-family:var(--serif);font-size:14px;color:var(--gold)}
 .service-icon{font-size:27px;margin:35px 0 22px;color:var(--gold)}
 .service h3{font-family:var(--serif);font-size:23px;font-weight:400;margin-bottom:13px}
@@ -182,10 +182,10 @@ header.scrolled{height:72px;background:rgba(16,16,15,.94);backdrop-filter:blur(1
   border:1px solid var(--line);padding:11px 17px;background:transparent;
   color:var(--muted);font-size:9px;letter-spacing:1px;text-transform:uppercase;transition:.3s;
 }
-.filter.active,.filter:hover{background:var(--gold);color:#171612;border-color:var(--gold)}
+.filter.active,.filter:hover{background:var(--gold);color:#0b1433;border-color:var(--gold)}
 .project-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}
 .project-card{cursor:pointer}
-.project-image{height:370px;overflow:hidden;position:relative;background:#242420}
+.project-image{height:370px;overflow:hidden;position:relative;background:#14214c}
 .project-image img{height:100%;transition:transform .8s}
 .project-card:hover img{transform:scale(1.07)}
 .project-overlay{
@@ -201,7 +201,7 @@ header.scrolled{height:72px;background:rgba(16,16,15,.94);backdrop-filter:blur(1
 .project-card.hidden{display:none}
 
 /* PROCESS */
-.process{background:#171715}
+.process{background:#0b1535}
 .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
 .process-item{border-top:1px solid var(--gold);padding-top:25px}
 .process-number{font-family:var(--serif);font-size:45px;color:var(--gold);opacity:.8}
@@ -209,14 +209,14 @@ header.scrolled{height:72px;background:rgba(16,16,15,.94);backdrop-filter:blur(1
 .process-item p{font-size:12px;line-height:1.8;color:var(--muted)}
 
 /* CALCULATOR */
-.calculator{background:#c3a77a;color:#191813;position:relative;overflow:hidden}
+.calculator{background:#66b9b0;color:#0c1637;position:relative;overflow:hidden}
 .calculator:after{
   content:"A";position:absolute;right:-50px;bottom:-230px;
   font-family:var(--serif);font-size:600px;color:rgba(0,0,0,.04);pointer-events:none;
 }
-.calculator .eyebrow{color:#453a29}
-.calculator .eyebrow:before{background:#453a29}
-.calculator .section-description{color:#504431}
+.calculator .eyebrow{color:#1e3a6e}
+.calculator .eyebrow:before{background:#1e3a6e}
+.calculator .section-description{color:#20467b}
 .calc-layout{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;position:relative;z-index:1}
 .calc-form{display:grid;grid-template-columns:1fr 1fr;gap:23px}
 .field{display:flex;flex-direction:column;gap:10px}
@@ -224,14 +224,14 @@ header.scrolled{height:72px;background:rgba(16,16,15,.94);backdrop-filter:blur(1
 .field label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}
 .field input,.field select,.field textarea{
   width:100%;padding:17px;background:rgba(255,255,255,.25);
-  border:1px solid rgba(25,24,19,.25);outline:none;color:#171612;
+  border:1px solid rgba(12,22,55,.25);outline:none;color:#0b1433;
   font-size:13px;border-radius:0;
 }
-.field select option{background:#fff;color:#111}
-.field input:focus,.field select:focus,.field textarea:focus{border-color:#191813}
-.field input::placeholder,.field textarea::placeholder{color:#63543b}
+.field select option{background:#ffffff;color:#080f2a}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#0c1637}
+.field input::placeholder,.field textarea::placeholder{color:#245890}
 .calc-result{
-  padding:35px;background:#181815;color:var(--white);
+  padding:35px;background:#0c1536;color:var(--white);
   display:flex;flex-direction:column;justify-content:space-between;min-height:330px;
 }
 .calc-result .eyebrow{color:var(--gold)}
@@ -261,7 +261,7 @@ header.scrolled{height:72px;background:rgba(16,16,15,.94);backdrop-filter:blur(1
 .team-info p{font-size:10px;color:var(--gold);letter-spacing:1.5px;margin-top:7px;text-transform:uppercase}
 
 /* TESTIMONIAL */
-.testimonial{background:#171715}
+.testimonial{background:#0b1535}
 .quote-layout{display:grid;grid-template-columns:.7fr 1.3fr;gap:80px;align-items:center}
 .quote-mark{font-family:var(--serif);font-size:150px;color:var(--gold);line-height:.7}
 .quote-text{font-family:var(--serif);font-size:clamp(25px,3.3vw,43px);line-height:1.45;font-weight:400}
@@ -271,11 +271,11 @@ header.scrolled{height:72px;background:rgba(16,16,15,.94);backdrop-filter:blur(1
 /* CTA */
 .cta{
   padding:120px 0;text-align:center;
-  background:linear-gradient(rgba(10,10,9,.83),rgba(10,10,9,.91)),
+  background:linear-gradient(rgba(4,9,29,.83),rgba(4,9,29,.91)),
   url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1800&q=85') center/cover fixed;
 }
 .cta h2{font-family:var(--serif);font-size:clamp(42px,7vw,80px);font-weight:400;line-height:1.1;margin:25px 0}
-.cta p{max-width:500px;margin:0 auto 30px;color:#c0bcb3;font-size:13px;line-height:1.8}
+.cta p{max-width:500px;margin:0 auto 30px;color:#aabed9;font-size:13px;line-height:1.8}
 
 /* CONTACT */
 .contact-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:100px}
@@ -285,21 +285,21 @@ header.scrolled{height:72px;background:rgba(16,16,15,.94);backdrop-filter:blur(1
 .contact-row strong{font-size:14px;font-weight:500}
 .contact-form{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .contact-form .field input,.contact-form .field textarea{
-  background:#1c1c19;border-color:var(--line);color:white;
+  background:#0f193e;border-color:var(--line);color:white;
 }
-.contact-form .field input::placeholder,.contact-form .field textarea::placeholder{color:#777}
+.contact-form .field input::placeholder,.contact-form .field textarea::placeholder{color:#5479a9}
 .contact-form .field textarea{resize:vertical;min-height:120px}
 .contact-form .field.full{grid-column:1/-1}
 
 /* FOOTER */
-footer{background:#090908;padding:55px 0 25px}
+footer{background:#04081b;padding:55px 0 25px}
 .footer-top{display:flex;justify-content:space-between;gap:40px;align-items:start;padding-bottom:50px}
 .footer-description{max-width:310px;color:var(--muted);font-size:11px;line-height:1.9;margin-top:20px}
 .footer-links{display:flex;gap:70px}
 .footer-column h4{font-size:10px;letter-spacing:2px;color:var(--gold);margin-bottom:20px}
 .footer-column a{display:block;font-size:11px;color:var(--muted);margin:12px 0;transition:.3s}
 .footer-column a:hover{color:white}
-.footer-bottom{border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;gap:20px;color:#777;font-size:10px}
+.footer-bottom{border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;gap:20px;color:#5479a9;font-size:10px}
 
 /* MODAL */
 .modal{
@@ -308,7 +308,7 @@ footer{background:#090908;padding:55px 0 25px}
   padding:25px;
 }
 .modal.open{display:flex}
-.modal-box{width:min(650px,100%);background:#191916;position:relative;padding:40px}
+.modal-box{width:min(650px,100%);background:#0d1638;position:relative;padding:40px}
 .modal-close{position:absolute;right:20px;top:15px;background:none;border:0;color:white;font-size:28px}
 .modal-box img{height:270px;margin-bottom:25px}
 .modal-box h3{font-family:var(--serif);font-size:35px;font-weight:400;margin-bottom:12px}
@@ -322,7 +322,7 @@ footer{background:#090908;padding:55px 0 25px}
 .delay-3{transition-delay:.3s}
 .cursor-glow{
   position:fixed;width:250px;height:250px;border-radius:50%;
-  background:radial-gradient(circle,rgba(197,168,120,.045),transparent 70%);
+  background:radial-gradient(circle,rgba(103,186,177,.045),transparent 70%);
   pointer-events:none;z-index:0;transform:translate(-50%,-50%);
 }
 @media(pointer:coarse){.cursor-glow{display:none}}
@@ -343,7 +343,7 @@ footer{background:#090908;padding:55px 0 25px}
   .nav-contact .btn{display:none}
   .nav-links{
     display:none;position:absolute;top:72px;left:0;width:100%;
-    background:#11110f;padding:30px 25px;
+    background:#070f2a;padding:30px 25px;
     flex-direction:column;align-items:flex-start;gap:25px;
     border-bottom:1px solid var(--line);
   }
@@ -393,6 +393,15 @@ footer{background:#090908;padding:55px 0 25px}
   .modal-box img{height:190px}
 }
 </style>
+<title>ARCHON: Arxitektura va qurilish | sayt namunasi</title>
+<meta name="description" content="Arxitektura, interyer va qurilish xizmatlarini taqdim etuvchi premium kompaniya sayti. Muhammadamin AI Lab portfoliosidagi demo sayt.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://kamoliddinov25032010-del.github.io/Shopping-sayt/projects/archon.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:locale" content="uz_UZ"><meta property="og:site_name" content="Muhammadamin AI Lab">
+<meta property="og:title" content="ARCHON: Arxitektura va qurilish | sayt namunasi"><meta property="og:description" content="Arxitektura, interyer va qurilish xizmatlarini taqdim etuvchi premium kompaniya sayti. Muhammadamin AI Lab portfoliosidagi demo sayt."><meta property="og:url" content="https://kamoliddinov25032010-del.github.io/Shopping-sayt/projects/archon.html">
+<meta property="og:image" content="https://kamoliddinov25032010-del.github.io/Shopping-sayt/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "ARCHON", "description": "Arxitektura, interyer va qurilish xizmatlarini taqdim etuvchi premium kompaniya sayti. Muhammadamin AI Lab portfoliosidagi demo sayt.", "url": "https://kamoliddinov25032010-del.github.io/Shopping-sayt/projects/archon.html", "inLanguage": "uz", "author": {"@type": "Person", "name": "Muhammadamin"}}</script>
 </head>
 
 <body>
@@ -400,7 +409,7 @@ footer{background:#090908;padding:55px 0 25px}
 <div class="preloader" id="preloader">
   <div class="loader-logo">ARCHON</div>
   <div class="loader-line"></div>
-  <span style="font-size:9px;letter-spacing:3px;color:#999">ARCHITECTURE & DESIGN</span>
+  <span style="font-size:9px;letter-spacing:3px;color:#819bbf">ARCHITECTURE & DESIGN</span>
 </div>
 
 <div class="cursor-glow" id="glow"></div>
@@ -452,7 +461,7 @@ footer{background:#090908;padding:55px 0 25px}
     </div>
   </div>
   <div class="container hero-bottom">
-    <div class="hero-index">01 <span style="color:#777">/ 06</span></div>
+    <div class="hero-index">01 <span style="color:#5479a9">/ 06</span></div>
     <a href="#about" class="hero-scroll">Pastga aylantiring <span>↓</span></a>
   </div>
 </section>
@@ -790,7 +799,7 @@ footer{background:#090908;padding:55px 0 25px}
 </section>
 
 <!-- TEAM -->
-<section class="section" style="background:#151513">
+<section class="section" style="background:#0a1331">
   <div class="container">
     <div class="section-head reveal">
       <div>
@@ -1160,13 +1169,14 @@ document.getElementById('year').textContent=new Date().getFullYear();
 
 </script>
 
-<div class="mal-credit" style="padding:16px 22px;text-align:center;background:#080b10;color:#d8e0e8;border-top:1px solid #ffffff22;font:12px/1.8 system-ui,sans-serif">
+<div class="mal-credit" style="padding:16px 22px;text-align:center;background:#04091f;color:#d7e0ed;border-top:1px solid #ffffff22;font:12px/1.8 system-ui,sans-serif">
   <strong style="letter-spacing:1px">MUHAMMADAMIN AI LAB</strong>
-  <span style="display:block;color:#aab5c2">Ushbu sayt Muhammadamin tomonidan yaratilgan portfolio loyihasidir.</span>
-  <a href="https://t.me/Muhammad1y_20" target="_blank" rel="noopener" style="color:#c5ff76;margin:0 8px">Telegram: @Muhammad1y_20</a>
-  <a href="https://instagram.com/kamoliddinov._010" target="_blank" rel="noopener" style="color:#c5ff76;margin:0 8px">Instagram: @kamoliddinov._010</a>
-  <a href="tel:+998889822227" style="color:#c5ff76;margin:0 8px">+998 88 982 22 27</a>
+  <span style="display:block;color:#a0b6d3">Ushbu sayt Muhammadamin tomonidan yaratilgan portfolio loyihasidir.</span>
+  <a href="https://t.me/Muhammad1y_20" target="_blank" rel="noopener" style="color:#d3f4ea;margin:0 8px">Telegram: @Muhammad1y_20</a>
+  <a href="https://instagram.com/kamoliddinov._010" target="_blank" rel="noopener" style="color:#d3f4ea;margin:0 8px">Instagram: @kamoliddinov._010</a>
+  <a href="tel:+998889822227" style="color:#d3f4ea;margin:0 8px">+998 88 982 22 27</a>
 </div>
 
+<script src="../assets/project-fx.js" data-fx="2"></script>
 </body>
 </html>

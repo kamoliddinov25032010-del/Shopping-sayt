@@ -4,9 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080a0d">
-<meta name="description" content="VELOCITY — premium avtomobil detailing, keramika qoplama, polirovka va avtomobil parvarishi markazi.">
-<title>VELOCITY — Automotive Experience</title>
+<meta name="theme-color" content="#000b18">
+
+
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,14 +14,14 @@
 
 <style>
 :root{
-  --bg:#080a0d;
-  --bg2:#101318;
-  --panel:#151a21;
-  --panel2:#1c222b;
-  --blue:#4b9dff;
-  --blue2:#80bcff;
-  --white:#f2f5fa;
-  --muted:#8993a1;
+  --bg:#000b18;
+  --bg2:#001426;
+  --panel:#001b31;
+  --panel2:#00233e;
+  --blue:#4c9ff3;
+  --blue2:#77c0ee;
+  --white:#edf6fb;
+  --muted:#6b95c9;
   --line:rgba(255,255,255,.11);
   --display:'Barlow Condensed',sans-serif;
   --sans:'DM Sans',sans-serif;
@@ -38,7 +38,7 @@ a{color:inherit;text-decoration:none}
 button,input,select,textarea{font:inherit}
 button{cursor:pointer}
 img{display:block;width:100%;object-fit:cover}
-::selection{background:var(--blue);color:#080a0d}
+::selection{background:var(--blue);color:#000b18}
 .container{width:min(var(--container),calc(100% - 64px));margin:auto}
 .blue{color:var(--blue)}
 .display{font-family:var(--display)}
@@ -64,7 +64,7 @@ img{display:block;width:100%;object-fit:cover}
 }
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:12px;
-  padding:16px 24px;background:var(--blue);color:#06101d;
+  padding:16px 24px;background:var(--blue);color:#001121;
   border:1px solid var(--blue);font-size:10px;
   font-weight:800;letter-spacing:1.5px;text-transform:uppercase;
   transition:.3s;
@@ -77,14 +77,14 @@ img{display:block;width:100%;object-fit:cover}
 
 /* LOADER */
 .preloader{
-  position:fixed;inset:0;z-index:9999;background:#080a0d;
+  position:fixed;inset:0;z-index:9999;background:#000b18;
   display:flex;align-items:center;justify-content:center;
   flex-direction:column;gap:18px;transition:.6s;
 }
 .preloader.done{opacity:0;visibility:hidden}
 .loader-name{font-family:var(--display);font-size:65px;font-weight:900;letter-spacing:7px}
 .loader-name span{color:var(--blue)}
-.loader-track{height:2px;width:180px;background:#252c35;overflow:hidden}
+.loader-track{height:2px;width:180px;background:#002d4d;overflow:hidden}
 .loader-track:after{
   content:"";display:block;height:100%;width:100%;
   background:var(--blue);animation:load 1.3s infinite;
@@ -97,7 +97,7 @@ header{
   z-index:1000;border-bottom:1px solid transparent;transition:.35s;
 }
 header.scrolled{
-  height:70px;background:rgba(8,10,13,.95);
+  height:70px;background:rgba(0,11,24,.95);
   backdrop-filter:blur(18px);border-color:var(--line);
 }
 .nav{height:100%;display:flex;justify-content:space-between;align-items:center}
@@ -112,7 +112,7 @@ header.scrolled{
 .brand-sub{font-size:7px;letter-spacing:2.5px;color:var(--muted);margin-top:2px}
 .nav-links{display:flex;align-items:center;gap:29px}
 .nav-links a{
-  color:#b8c0cc;font-size:9px;font-weight:700;
+  color:#97c5e4;font-size:9px;font-weight:700;
   letter-spacing:1.3px;text-transform:uppercase;transition:.3s;
 }
 .nav-links a:hover{color:var(--blue)}
@@ -134,7 +134,7 @@ header.scrolled{
 .hero:before{
   content:"";position:absolute;inset:0;z-index:1;
   background:
-  linear-gradient(90deg,rgba(5,8,12,.96),rgba(5,8,12,.72) 47%,rgba(5,8,12,.08)),
+  linear-gradient(90deg,rgba(0,8,20,.96),rgba(0,8,20,.72) 47%,rgba(0,8,20,.08)),
   linear-gradient(0deg,var(--bg),transparent 30%);
 }
 .hero:after{
@@ -153,7 +153,7 @@ header.scrolled{
 }
 .hero h1 .solid{display:block}
 .hero-text{
-  max-width:410px;color:#b2bbc8;font-size:13px;
+  max-width:410px;color:#92c0e1;font-size:13px;
   line-height:1.9;margin:35px 0 30px;
 }
 .hero-actions{display:flex;gap:13px;flex-wrap:wrap}
@@ -180,7 +180,7 @@ header.scrolled{
 }
 .visual-badge{
   position:absolute;bottom:30px;left:-25px;
-  background:var(--blue);color:#07101c;
+  background:var(--blue);color:#001121;
   padding:20px 27px;font-family:var(--display);
   font-size:27px;font-weight:800;
 }
@@ -192,7 +192,7 @@ header.scrolled{
 .intro-feature span{display:block;color:var(--muted);font-size:9px;letter-spacing:1px;margin-top:5px}
 
 /* MARQUEE */
-.marquee{overflow:hidden;background:var(--blue);color:#07101c;padding:18px 0}
+.marquee{overflow:hidden;background:var(--blue);color:#001121;padding:18px 0}
 .marquee-track{
   display:flex;width:max-content;gap:45px;
   animation:marquee 28s linear infinite;
@@ -205,14 +205,14 @@ header.scrolled{
 @keyframes marquee{to{transform:translateX(-50%)}}
 
 /* SERVICES */
-.services{background:#101319}
+.services{background:#001426}
 .service-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
 .service{
   padding:32px;min-height:280px;position:relative;
   border-right:1px solid var(--line);border-bottom:1px solid var(--line);
   transition:.35s;overflow:hidden;
 }
-.service:hover{background:#1b2430}
+.service:hover{background:#002541}
 .service-num{font-family:var(--display);font-size:16px;color:var(--blue)}
 .service-icon{font-size:31px;margin:34px 0 20px;color:var(--blue)}
 .service h3{font-family:var(--display);font-size:28px;text-transform:uppercase;font-weight:700;margin-bottom:12px}
@@ -222,13 +222,13 @@ header.scrolled{
 /* CATALOG */
 .catalog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .catalog-card{background:var(--panel);overflow:hidden;transition:.4s}
-.catalog-card:hover{transform:translateY(-7px);background:#1b2430}
+.catalog-card:hover{transform:translateY(-7px);background:#002541}
 .catalog-image{height:230px;overflow:hidden;position:relative}
 .catalog-image img{height:100%;transition:.7s}
 .catalog-card:hover img{transform:scale(1.07)}
 .catalog-tag{
   position:absolute;top:15px;left:15px;padding:8px 11px;
-  background:var(--blue);color:#06101d;
+  background:var(--blue);color:#001121;
   font-size:8px;letter-spacing:1.5px;font-weight:800;
 }
 .catalog-info{padding:23px}
@@ -244,13 +244,13 @@ header.scrolled{
   color:var(--muted);font-size:9px;font-weight:700;letter-spacing:1px;
   text-transform:uppercase;transition:.3s;
 }
-.filter.active,.filter:hover{background:var(--blue);border-color:var(--blue);color:#07101c}
+.filter.active,.filter:hover{background:var(--blue);border-color:var(--blue);color:#001121}
 
 /* COMPARISON */
-.comparison{background:#101319}
+.comparison{background:#001426}
 .compare-box{
   position:relative;height:510px;overflow:hidden;
-  user-select:none;touch-action:pan-y;background:#242b34;
+  user-select:none;touch-action:pan-y;background:#002c4c;
 }
 .compare-box>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .compare-before{
@@ -261,7 +261,7 @@ header.scrolled{
 .compare-handle{
   position:absolute;z-index:3;top:50%;left:50%;
   width:48px;height:48px;border-radius:50%;
-  background:var(--blue);color:#07101c;
+  background:var(--blue);color:#001121;
   transform:translate(-50%,-50%);
   display:grid;place-items:center;font-size:18px;font-weight:900;
   pointer-events:none;
@@ -272,7 +272,7 @@ header.scrolled{
 }
 .compare-label{
   position:absolute;top:22px;z-index:4;padding:10px 14px;
-  background:rgba(5,8,12,.8);font-size:9px;
+  background:rgba(0,8,20,.8);font-size:9px;
   letter-spacing:2px;font-weight:800;
 }
 .compare-label.left{left:20px}
@@ -285,11 +285,11 @@ header.scrolled{
   background:var(--panel);border:1px solid var(--line);
   padding:33px;position:relative;transition:.3s;
 }
-.price-card.featured{border-color:var(--blue);background:#142033}
+.price-card.featured{border-color:var(--blue);background:#00213b}
 .price-card:hover{transform:translateY(-6px)}
 .price-badge{
   position:absolute;right:15px;top:15px;background:var(--blue);
-  color:#07101c;font-size:8px;font-weight:800;padding:7px 10px;
+  color:#001121;font-size:8px;font-weight:800;padding:7px 10px;
 }
 .price-card h3{font-family:var(--display);font-size:30px;text-transform:uppercase}
 .price-card>p{color:var(--muted);font-size:10px;margin:8px 0 25px}
@@ -298,30 +298,30 @@ header.scrolled{
 .price-list{list-style:none;margin:25px 0}
 .price-list li{
   padding:12px 0;border-top:1px solid var(--line);
-  font-size:10px;color:#c3cad5;
+  font-size:10px;color:#a0d0eb;
 }
 .price-list li:before{content:"✓";color:var(--blue);margin-right:11px}
 .price-card .btn{width:100%}
 
 /* CALCULATOR */
-.calculator{background:#0c1118}
+.calculator{background:#001223}
 .calc-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:45px}
 .calc-form{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .field{display:flex;flex-direction:column;gap:10px}
 .field.full{grid-column:1/-1}
-.field label{font-size:9px;letter-spacing:1.5px;font-weight:800;text-transform:uppercase;color:#b8c4d4}
+.field label{font-size:9px;letter-spacing:1.5px;font-weight:800;text-transform:uppercase;color:#9ac9e7}
 .field input,.field select,.field textarea{
-  width:100%;padding:16px;background:#171e28;
+  width:100%;padding:16px;background:#001f37;
   border:1px solid var(--line);outline:none;
   color:white;font-size:12px;border-radius:0;
 }
-.field select option{background:#171e28;color:white}
+.field select option{background:#001f37;color:white}
 .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue)}
-.field input::placeholder,.field textarea::placeholder{color:#718093}
+.field input::placeholder,.field textarea::placeholder{color:#5680bf}
 .calc-result{
-  background:linear-gradient(145deg,#1b2c43,#111821);
+  background:linear-gradient(145deg,#002d4d,#00192e);
   padding:35px;display:flex;flex-direction:column;justify-content:space-between;
-  border:1px solid rgba(75,157,255,.3);min-height:350px;
+  border:1px solid rgba(76,159,243,.3);min-height:350px;
 }
 .calc-result .eyebrow{margin-bottom:20px}
 .calc-result h3{font-family:var(--display);font-size:31px;text-transform:uppercase}
@@ -330,7 +330,7 @@ header.scrolled{
 .calc-result .btn{margin-top:28px}
 
 /* PROCESS */
-.process{background:#101319}
+.process{background:#001426}
 .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
 .process-card{padding-top:22px;border-top:1px solid var(--blue)}
 .process-card .number{font-family:var(--display);font-size:53px;font-weight:800;color:var(--blue)}
@@ -346,7 +346,7 @@ header.scrolled{
 .gallery-main:hover img,.gallery-side>div:hover img{transform:scale(1.05)}
 
 /* TESTIMONIAL */
-.testimonial{background:#101319}
+.testimonial{background:#001426}
 .quote-layout{display:grid;grid-template-columns:.7fr 1.3fr;gap:80px;align-items:center}
 .quote-mark{font-family:var(--display);font-size:180px;font-weight:900;color:var(--blue);line-height:.7}
 .quote-text{font-family:var(--display);font-size:clamp(30px,4.5vw,57px);line-height:1.2;font-weight:600;text-transform:uppercase}
@@ -356,14 +356,14 @@ header.scrolled{
 /* CTA */
 .cta{
   padding:125px 0;text-align:center;
-  background:linear-gradient(rgba(5,8,12,.87),rgba(5,8,12,.9)),
+  background:linear-gradient(rgba(0,8,20,.87),rgba(0,8,20,.9)),
   url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1900&q=85') center/cover fixed;
 }
 .cta h2{
   font-family:var(--display);font-size:clamp(55px,9vw,115px);
   line-height:.9;text-transform:uppercase;font-weight:900;margin:25px 0;
 }
-.cta p{max-width:450px;margin:0 auto 30px;font-size:12px;color:#aab5c4;line-height:1.9}
+.cta p{max-width:450px;margin:0 auto 30px;font-size:12px;color:#8cb9dd;line-height:1.9}
 
 /* BOOKING */
 .contact-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:85px}
@@ -378,7 +378,7 @@ header.scrolled{
 .booking-status{font-size:10px;color:var(--blue);line-height:1.8}
 
 /* FOOTER */
-footer{background:#050608;padding:55px 0 25px}
+footer{background:#000611;padding:55px 0 25px}
 .footer-top{display:flex;justify-content:space-between;gap:40px;padding-bottom:45px}
 .footer-desc{max-width:310px;color:var(--muted);font-size:10px;line-height:2;margin-top:18px}
 .footer-links{display:flex;gap:65px}
@@ -388,7 +388,7 @@ footer{background:#050608;padding:55px 0 25px}
 .footer-bottom{
   border-top:1px solid var(--line);padding-top:22px;
   display:flex;justify-content:space-between;gap:20px;
-  color:#667080;font-size:9px;letter-spacing:1px;
+  color:#446fb8;font-size:9px;letter-spacing:1px;
 }
 
 /* REVEAL */
@@ -403,8 +403,8 @@ footer{background:#050608;padding:55px 0 25px}
   position:fixed;z-index:900;right:25px;bottom:25px;
   width:55px;height:55px;border-radius:50%;
   display:grid;place-items:center;background:var(--blue);
-  color:#07101c;font-size:23px;font-weight:900;
-  box-shadow:0 5px 30px rgba(75,157,255,.3);
+  color:#001121;font-size:23px;font-weight:900;
+  box-shadow:0 5px 30px rgba(76,159,243,.3);
   transition:.3s;
 }
 .whatsapp:hover{transform:scale(1.1)}
@@ -424,7 +424,7 @@ footer{background:#050608;padding:55px 0 25px}
   .menu-toggle{display:block}
   .nav-links{
     display:none;position:absolute;top:72px;left:0;width:100%;
-    background:#0c1016;padding:30px 24px;
+    background:#001121;padding:30px 24px;
     flex-direction:column;align-items:flex-start;gap:23px;
     border-bottom:1px solid var(--line);
   }
@@ -487,6 +487,15 @@ footer{background:#050608;padding:55px 0 25px}
   *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
 </style>
+<title>VELOCITY: Avtomobil detailing va servis | sayt namunasi</title>
+<meta name="description" content="Avtomobil parvarishi, detailing, keramika qoplama va servis xizmatlari uchun yaratilgan sayt. Muhammadamin AI Lab portfoliosidagi demo sayt.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://kamoliddinov25032010-del.github.io/Shopping-sayt/projects/velocity.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:locale" content="uz_UZ"><meta property="og:site_name" content="Muhammadamin AI Lab">
+<meta property="og:title" content="VELOCITY: Avtomobil detailing va servis | sayt namunasi"><meta property="og:description" content="Avtomobil parvarishi, detailing, keramika qoplama va servis xizmatlari uchun yaratilgan sayt. Muhammadamin AI Lab portfoliosidagi demo sayt."><meta property="og:url" content="https://kamoliddinov25032010-del.github.io/Shopping-sayt/projects/velocity.html">
+<meta property="og:image" content="https://kamoliddinov25032010-del.github.io/Shopping-sayt/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "VELOCITY", "description": "Avtomobil parvarishi, detailing, keramika qoplama va servis xizmatlari uchun yaratilgan sayt. Muhammadamin AI Lab portfoliosidagi demo sayt.", "url": "https://kamoliddinov25032010-del.github.io/Shopping-sayt/projects/velocity.html", "inLanguage": "uz", "author": {"@type": "Person", "name": "Muhammadamin"}}</script>
 </head>
 
 <body>
@@ -495,7 +504,7 @@ footer{background:#050608;padding:55px 0 25px}
 <div class="preloader" id="preloader">
   <div class="loader-name">VELOCITY<span>.</span></div>
   <div class="loader-track"></div>
-  <div style="font-size:8px;letter-spacing:4px;color:#8491a1">AUTOMOTIVE EXPERIENCE</div>
+  <div style="font-size:8px;letter-spacing:4px;color:#6892c8">AUTOMOTIVE EXPERIENCE</div>
 </div>
 
 <!-- HEADER -->
@@ -1318,20 +1327,21 @@ document.getElementById('year').textContent=new Date().getFullYear();
 // 11. IMAGE ERROR FALLBACK
 document.querySelectorAll('img').forEach(img=>{
   img.addEventListener('error',()=>{
-    img.style.background='#202a38';
+    img.style.background='#002b4a';
     img.style.minHeight='100px';
     img.alt='Rasm yuklanmadi';
   });
 });
 </script>
 
-<div class="mal-credit" style="padding:16px 22px;text-align:center;background:#080b10;color:#d8e0e8;border-top:1px solid #ffffff22;font:12px/1.8 system-ui,sans-serif">
+<div class="mal-credit" style="padding:16px 22px;text-align:center;background:#000c1a;color:#c5e4f4;border-top:1px solid #ffffff22;font:12px/1.8 system-ui,sans-serif">
   <strong style="letter-spacing:1px">MUHAMMADAMIN AI LAB</strong>
-  <span style="display:block;color:#aab5c2">Ushbu sayt Muhammadamin tomonidan yaratilgan portfolio loyihasidir.</span>
-  <a href="https://t.me/Muhammad1y_20" target="_blank" rel="noopener" style="color:#c5ff76;margin:0 8px">Telegram: @Muhammad1y_20</a>
-  <a href="https://instagram.com/kamoliddinov._010" target="_blank" rel="noopener" style="color:#c5ff76;margin:0 8px">Instagram: @kamoliddinov._010</a>
-  <a href="tel:+998889822227" style="color:#c5ff76;margin:0 8px">+998 88 982 22 27</a>
+  <span style="display:block;color:#8cb9dd">Ushbu sayt Muhammadamin tomonidan yaratilgan portfolio loyihasidir.</span>
+  <a href="https://t.me/Muhammad1y_20" target="_blank" rel="noopener" style="color:#dff0fa;margin:0 8px">Telegram: @Muhammad1y_20</a>
+  <a href="https://instagram.com/kamoliddinov._010" target="_blank" rel="noopener" style="color:#dff0fa;margin:0 8px">Instagram: @kamoliddinov._010</a>
+  <a href="tel:+998889822227" style="color:#dff0fa;margin:0 8px">+998 88 982 22 27</a>
 </div>
 
+<script src="../assets/project-fx.js" data-fx="3"></script>
 </body>
 </html>
