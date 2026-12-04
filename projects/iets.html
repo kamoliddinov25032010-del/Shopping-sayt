@@ -17,6 +17,6 @@
 <section class="cta" id="contact"><div><div class="eyebrow">BIRINCHI QADAMNI BUGUNOQ QILING</div><h2>Sovg‘a sifatida sinov dars.</h2></div><a class="btn" href="https://t.me/Muhammad1y_20" target="_blank">Telegram orqali yozish</a></section>
 <script>
 addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>30),{passive:true});
-const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.15});document.queryAll?.('')
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting)entry.target.classList.add('show')}),{threshold:.15});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 </script></body></html>
