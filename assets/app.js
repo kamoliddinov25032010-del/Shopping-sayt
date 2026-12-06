@@ -5,7 +5,8 @@ const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const root = document.documentElement;
 
 /* UstaTop promo banner: bosh sahifaning boshida ko‘rinadi */
-if (["/", "/index.html", "/Shopping-sayt/", "/Shopping-sayt/index.html"].includes(location.pathname)) {
+/* Papka nomidan mustaqil: ildiz yoki istalgan papka ichidagi index.html */
+if (/(\/|\/index\.html)$/.test(location.pathname)) {
   const main = $("main");
   if (main && !document.getElementById("ustatop-promo")) {
     const banner = document.createElement("section");
