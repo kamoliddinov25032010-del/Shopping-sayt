@@ -261,35 +261,41 @@
     });
   });
 
-  /* ---------------- forms ---------------- */
-  $$("form[data-validate]").forEach(function (form) {
-    form.addEventListener("submit", function (e) {
+  /* ---------------- forms: local draft + explicit copy ---------------- */
+  $$('form[data-validate]').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
       e.preventDefault();
       var ok = true;
-      $$("[required]", form).forEach(function (inp) {
-        var f = inp.closest(".field");
-        var v = (inp.value || "").trim();
-        var bad = !v;
-        if (!bad && inp.type === "email") bad = !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
-        if (!bad && inp.type === "tel") bad = v.replace(/\D/g, "").length < 7;
-        if (f) f.classList.toggle("invalid", bad);
-        if (bad) ok = false;
+      $$('[required]', form).forEach(function (inp) {
+        var f = inp.closest('.field'), v = (inp.value || '').trim(), bad = !v;
+        if (!bad && inp.type === 'email') bad = !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+        if (!bad && inp.type === 'tel') bad = v.replace(/\D/g, '').length < 7;
+        if (f) f.classList.toggle('invalid', bad); if (bad) ok = false;
       });
-      if (!ok) { toast("Iltimos, maydonlarni to'g'ri to'ldiring", "err"); return; }
-      var okBox = $(".form-ok", form);
-      var btn = $("[type=submit]", form);
-      if (btn) { btn.disabled = true; btn.dataset.t = btn.textContent; btn.textContent = "Yuborilmoqda…"; }
-      setTimeout(function () {
-        if (okBox) { okBox.classList.add("show"); okBox.scrollIntoView({ behavior: "smooth", block: "center" }); }
-        form.reset();
-        if (btn) { btn.disabled = false; btn.textContent = btn.dataset.t || "Yuborish"; }
-        toast("Xabar qabul qilindi. Tez orada javob beramiz.", "ok");
-      }, 900);
+      if (!ok) { toast('Iltimos, maydonlarni to‘g‘ri to‘ldiring', 'err'); return; }
+      var rows = [];
+      $$('input,select,textarea', form).forEach(function (el) {
+        if (!el.name || el.type === 'submit' || el.type === 'button' || (el.type === 'radio' && !el.checked)) return;
+        var value = (el.value || '').trim(); if (value) rows.push((el.name || el.getAttribute('aria-label') || 'Maydon') + ': ' + value);
+      });
+      var summary = (document.title || 'Sayt') + '\n' + rows.join('\n');
+      var okBox = $('.form-ok', form);
+      if (okBox) {
+        okBox.textContent = 'Ma’lumotlaringiz tekshirildi. Ariza matni tayyor — “Nusxalash” tugmasi orqali uni o‘zingiz yuborishingiz mumkin.';
+        okBox.classList.add('show');
+        var copy = document.createElement('button'); copy.type = 'button'; copy.className = 'btn'; copy.textContent = 'Ariza matnini nusxalash'; copy.style.marginTop = '12px';
+        copy.addEventListener('click', function () {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(summary).then(function(){copy.textContent='Nusxalandi ✓';toast('Ariza matni nusxalandi','ok')}).catch(function(){window.prompt('Matnni nusxalash uchun:',summary)});
+          } else { window.prompt('Matnni nusxalash uchun:',summary); }
+        });
+        okBox.appendChild(document.createElement('br')); okBox.appendChild(copy);
+        okBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+      toast('Ariza tayyorlandi — hali hech qayerga yuborilmadi.', 'ok');
     });
-    $$("input,select,textarea", form).forEach(function (inp) {
-      inp.addEventListener("input", function () {
-        var f = inp.closest(".field"); if (f) f.classList.remove("invalid");
-      });
+    $$('input,select,textarea', form).forEach(function (inp) {
+      inp.addEventListener('input', function () { var f=inp.closest('.field'); if(f)f.classList.remove('invalid'); });
     });
   });
 
