@@ -1,22 +1,152 @@
-<!DOCTYPE html>
-<html lang="uz">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html><html lang="uz"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NOMAD — Barber Studio</title>
+<meta name="description" content="Premium barber studio: soch kesish, soqol dizayni, royal shave. Onlayn bron.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--gold:#d6ad60;--gold2:#f2d79a;--ink:#11100e;--cream:#f4f0e8}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Manrope,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}a{color:inherit;text-decoration:none}.nav{position:fixed;z-index:30;top:0;width:100%;height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;color:#fff;background:linear-gradient(#11110eaa,transparent);transition:.35s}.nav.scrolled{height:68px;background:#11110ef2}.brand{display:flex;align-items:center;gap:12px;font-family:Oswald;text-transform:uppercase;font-size:24px;letter-spacing:5px}.brand-mark{width:39px;height:39px;border:1px solid var(--gold);transform:rotate(45deg);display:grid;place-items:center}.brand-mark i{transform:rotate(-45deg);color:var(--gold);font-style:normal}.navlinks{display:flex;gap:28px}.navlinks a{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1px}.nav-action{border:1px solid var(--gold);padding:13px 18px;color:var(--gold);font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:1.5px}.hero{position:relative;min-height:760px;display:grid;grid-template-columns:1fr 1fr;align-items:end;padding:150px 5vw 70px;background:#11100e;color:#fff;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#11100e 0%,#11100ed9 38%,#11100e20 100%),url('https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1800&q=85') center/cover;opacity:.93}.hero-copy{position:relative;z-index:2}.kicker{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:3px}.kicker:before{content:"";width:44px;height:1px;background:var(--gold)}h1{margin:24px 0 20px;font-family:Oswald;font-size:clamp(64px,8vw,118px);line-height:.88;text-transform:uppercase;letter-spacing:-3px}.h1gold{color:transparent;-webkit-text-stroke:1.5px var(--gold)}.hero p{max-width:540px;color:#bcb5a9;line-height:1.8}.hero-actions{display:flex;gap:12px;margin-top:32px}.btn{min-height:54px;display:inline-flex;align-items:center;justify-content:center;padding:0 25px;background:var(--gold);color:#111;font-family:Oswald;font-size:13px;text-transform:uppercase;letter-spacing:1.5px;transition:.25s}.btn:hover{background:var(--gold2);transform:translateY(-4px)}.btn.outline{background:transparent;border:1px solid #ffffff55;color:#fff}.hero-number{position:absolute;z-index:2;right:5vw;bottom:46px;display:flex;align-items:center;gap:14px;color:var(--gold);writing-mode:vertical-rl;text-transform:uppercase;font-size:10px;letter-spacing:4px}.hero-number:after{content:"";height:90px;width:1px;background:var(--gold)}.ticker{height:68px;background:var(--gold);display:flex;align-items:center;overflow:hidden}.ticker span{display:inline-block;white-space:nowrap;font-family:Oswald;font-size:18px;text-transform:uppercase;letter-spacing:3px;animation:ticker 18s linear infinite}@keyframes ticker{to{transform:translateX(-100%)}}.section{padding:110px 5vw}.section-label{color:#9c7a3f;font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:3px}.section h2{margin:12px 0 45px;font-family:Oswald;font-size:clamp(42px,6vw,74px);line-height:.96;text-transform:uppercase}.services{background:#f4f0e8}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{min-height:390px;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;background:#151411;color:#fff;overflow:hidden;position:relative}.service:nth-child(2){margin-top:-28px}.service:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 20%,#111f),var(--image) center/cover;transition:.5s}.service:hover:before{transform:scale(1.06)}.service>*{position:relative}.service-num{position:absolute;top:20px;right:20px;color:var(--gold);font-family:Oswald;font-size:18px}.service h3{font-family:Oswald;font-size:29px;text-transform:uppercase}.service p{color:#bfb9ad}.service a{color:var(--gold);font-size:11px;font-weight:900;text-transform:uppercase}.about{display:grid;grid-template-columns:.9fr 1.1fr;padding:0;background:#11100e;color:#fff}.about-image{min-height:620px;background:url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1100&q=85') center/cover}.about-copy{padding:80px 7vw;display:flex;flex-direction:column;justify-content:center}.about-copy p{color:#afa99f;line-height:1.85}.features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}.feature{border-top:1px solid #ffffff20;padding:18px 0}.feature strong{display:block;color:var(--gold);font-family:Oswald;font-size:24px}.feature span{font-size:11px;text-transform:uppercase}.booking{padding:100px 5vw;text-align:center;background:var(--gold);color:#111}.booking h2{margin:12px 0 30px;font-family:Oswald;font-size:clamp(46px,7vw,82px);line-height:.95;text-transform:uppercase}.booking .btn{background:#111;color:#fff}.reveal{opacity:0;transform:translateY(35px);transition:.8s}.reveal.show{opacity:1;transform:none}@media(max-width:900px){.navlinks{display:none}.hero{grid-template-columns:1fr;align-items:center}.hero-number{display:none}.service-grid{grid-template-columns:1fr}.service:nth-child(2){margin-top:0}.about{grid-template-columns:1fr}.about-image{min-height:430px}.hero:before{background:linear-gradient(90deg,#11100ed9,#11100e55),url('https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1000&q=85') center/cover}}@media(max-width:560px){.nav{height:68px;padding:0 20px}.nav-action{display:none}.hero{min-height:680px;padding:120px 20px 50px}.hero-actions{flex-direction:column}.section{padding:70px 20px}.about-copy{padding:60px 20px}.features{grid-template-columns:1fr}}
-</style></head>
-<body>
-<nav class="nav" id="nav"><a class="brand" href="#"><span class="brand-mark"><i>N</i></span>NOMAD</a><div class="navlinks"><a href="#services">Xizmatlar</a><a href="#about">Biz haqimizda</a><a href="#booking">Bron qilish</a></div><a class="nav-action" href="#booking">Joy band qilish</a></nav>
-<section class="hero"><div class="hero-copy"><div class="kicker">Premium barber studio · 2026</div><h1>Uslub.<br><span class="h1gold">An'anaga intilgan.</span></h1><p>Qiyofang — sizning eng kuchli vizitingiz. NOMAD’da har bir kesim aniq, har bir tafsilot mukammal.</p><div class="hero-actions"><a class="btn" href="#booking">Vaqt bron qilish</a><a class="btn outline" href="#services">Xizmatlarni ko‘rish</a></div></div><div class="hero-number">Style / Character / Confidence</div></section>
-<div class="ticker"><span>• CLASSIC CUT • BEARD DESIGN • HOT TOWEL • PREMIUM SHAVE • FACIAL CARE • CLASSIC CUT • BEARD DESIGN • &nbsp;</span></div>
-<section class="section services" id="services"><div class="section-label">Biz nima qilamiz</div><h2>Signal ko‘rinishingiz.</h2><div class="service-grid"><article class="service reveal" style="--image:url('https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=85')"><span class="service-num">01</span><h3>Signature cut</h3><p>Soch turiga mos premium soch kesish va styling.</p><a href="#booking">Bron qilish →</a></article><article class="service reveal" style="--image:url('https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?auto=format&fit=crop&w=900&q=85')"><span class="service-num">02</span><h3>Beard design</h3><p>Soqqa shakli, kontur va ideal simmetriyaga xizmat.</p><a href="#booking">Bron qilish →</a></article><article class="service reveal" style="--image:url('https://images.unsplash.com/photo-1589983700756-3a8a11bdc3df?auto=format&fit=crop&w=900&q=85')"><span class="service-num">03</span><h3>Royal shave</h3><p>Issiq sochiq texnikasi va klassik soqolchilik rituallari.</p><a href="#booking">Bron qilish →</a></article></div></section>
-<section class="about" id="about"><div class="about-image"></div><div class="about-copy"><div class="section-label">NOMAD JONI</div><h2>Toza kesim.<br>Charismatik qiyofa.</h2><p>Har bir mijoz uchun individual uslub, sof vositalar va qulay muhit. Biz tez-tez kesish emas, o‘zingizni ishonchli his qiladigan tashqi obrazni yaratamiz.</p><div class="features"><div class="feature"><strong>10+</strong><span>Yillik tajriba</span></div><div class="feature"><strong>12k</strong><span>Mamnun mijoz</span></div><div class="feature"><strong>4.9</strong><span>O‘rtacha reyting</span></div><div class="feature"><strong>7/7</strong><span>Qulay ish vaqti</span></div></div></div></section>
-<section class="booking" id="booking"><div class="section-label">Premium bron qilish</div><h2>Bugun o‘z uslubingizni<br>toping.</h2><a class="btn" href="https://t.me/Muhammad1y_20" target="_blank">Telegram orqali band qilish</a></section>
-<script>
-addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>30),{passive:true});
-const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting)entry.target.classList.add('show')}),{threshold:.15});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-</script></body></html>
+<link rel="stylesheet" href="../assets/pro/kit.css">
+<style>:root{--brand:#d6ad60;--on-brand:#11100e;--bg:#f4f0e8;--ink:#11100e;--muted:#6b6459;--surface:#ffffff;--line:rgba(214,173,96,.3);--soft:color-mix(in srgb,#d6ad60 12%,transparent);--font:'Manrope',sans-serif;--display:'Oswald',sans-serif;--radius:2px;--btn-r:0px;--nav-bg:rgba(244,240,232,.9);--field-bg:#fff}</style>
+</head><body data-pro="nomad-barber" data-telegram="Muhammad1y_20">
+<header class="pnav" id="pnav"><div class="wrap">
+<a class="pbrand" href="#top"><span class="mark">N</span>NOMAD</a>
+<nav class="pnav-links" id="plinks"><a href="#services">Xizmatlar</a><a href="#pricing">Narxlar</a><a href="#process">Jarayon</a><a href="#gallery">Galereya</a><a href="#contact">Aloqa</a></nav>
+<div class="pnav-actions"><a class="btn btn--sm" href="#booking">Joy band qilish</a>
+<button class="nav-toggle" aria-label="Menyu" aria-expanded="false"><span></span></button></div>
+</div></header>
+<section class="phero" id="top"><div class="wrap phero--split">
+<div><div class="eyebrow">Premium barber studio · 2016 yildan</div>
+<h1>Uslub. <span style='color:var(--brand)'>An'anaga intilgan.</span></h1>
+<p class="lead">Qiyofang — sizning eng kuchli vizitingiz. NOMAD&#x27;da har bir kesim aniq, har bir tafsilot mukammal.</p>
+<div class="phero-actions"><a class="btn" href="#booking">Vaqt bron qilish</a>
+<a class="btn btn--ghost" href="#services">Xizmatlarni ko&#x27;rish</a></div>
+<div class="row" style="margin-top:34px;gap:22px"><div><b style="font-size:20px">10+</b><div class="small muted">yillik tajriba</div></div><div><b style="font-size:20px">12k</b><div class="small muted">mamnun mijoz</div></div><div><b style="font-size:20px">7/7</b><div class="small muted">ish vaqti</div></div></div></div>
+<div class="hero-art reveal"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80" alt="NOMAD">
+<div class="hero-badge"><b>4.9★</b><span>12 000+ mijoz</span></div></div>
+</div></section>
+<div class="stats reveal"><div class="stat"><b data-count="12000" data-suffix="+">12000+</b><span>Mamnun mijoz</span></div><div class="stat"><b data-count="10" data-suffix="+">10+</b><span>Yillik tajriba</span></div><div class="stat"><b data-count="4.9" data-suffix="★">4.9★</b><span>O&#x27;rtacha reyting</span></div><div class="stat"><b data-count="7" data-suffix="/7">7/7</b><span>Ish vaqti</span></div></div>
+<section class="sec" id="services"><div class="wrap">
+<div class="between"><div><div class="eyebrow">Xizmatlar</div><h2 class="h2">Signal ko&#x27;rinishingiz.</h2></div>
+<p class="lead" style="max-width:38ch">Klassikadan zamonaviygacha — har bir uslub.</p></div>
+<div class="grid g3" style="margin-top:40px"><article class="card card--hover reveal"><div class="icon">✂</div><h3>Signature cut</h3><p>Soch turiga mos premium kesish.</p></article><article class="card card--hover reveal"><div class="icon">🪒</div><h3>Beard design</h3><p>Soqol shakli va simmetriya.</p></article><article class="card card--hover reveal"><div class="icon">🔥</div><h3>Royal shave</h3><p>Issiq sochiq, klassik ritual.</p></article><article class="card card--hover reveal"><div class="icon">💧</div><h3>Facial care</h3><p>Yuz parvarishi va maska.</p></article><article class="card card--hover reveal"><div class="icon">🎨</div><h3>Hair color</h3><p>Yengil bo&#x27;yash va tonlash.</p></article><article class="card card--hover reveal"><div class="icon">👦</div><h3>Bolalar kesish</h3><p>0-12 yosh, qulay muhit.</p></article></div></div></section>
+<section class="sec" id="menu"><div class="wrap" data-filter-root>
+<div class="between"><div><div class="eyebrow">Narxlar</div><h2 class="h2">Xizmatni tanlang.</h2></div></div>
+<div class="toolbar" style="margin-top:30px"><div class="chips"><button class="chip active" data-cat="all">Barchasi</button><button class="chip" data-cat="kesish">Kesish</button><button class="chip" data-cat="soqol">Soqol</button><button class="chip" data-cat="combo">Combo</button><button class="chip" data-cat="parvarish">Parvarish</button></div>
+<div class="search"><input type="search" placeholder="Qidirish…" aria-label="Qidirish"></div></div>
+<div class="grid g2"><div class="item" data-cat="kesish" data-search="Signature cut Kesish + styling">
+<img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=80" alt="Signature cut" loading="lazy">
+<div class="item-body"><h4>Signature cut</h4><p>Kesish + styling</p></div>
+<div style="text-align:right"><div class="item-price">120,000 so'm</div>
+<button class="add" data-add="Signature cut" data-price="120000" aria-label="Savatga qo'shish" style="margin-top:8px;margin-left:auto">+</button></div></div><div class="item" data-cat="soqol" data-search="Beard design Soqol shakli va kontur">
+<img src="https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?auto=format&fit=crop&w=600&q=80" alt="Beard design" loading="lazy">
+<div class="item-body"><h4>Beard design</h4><p>Soqol shakli va kontur</p></div>
+<div style="text-align:right"><div class="item-price">80,000 so'm</div>
+<button class="add" data-add="Beard design" data-price="80000" aria-label="Savatga qo'shish" style="margin-top:8px;margin-left:auto">+</button></div></div><div class="item" data-cat="soqol" data-search="Royal shave Issiq sochiq, klassik">
+<img src="https://images.unsplash.com/photo-1589983700756-3a8a11bdc3df?auto=format&fit=crop&w=600&q=80" alt="Royal shave" loading="lazy">
+<div class="item-body"><h4>Royal shave</h4><p>Issiq sochiq, klassik</p></div>
+<div style="text-align:right"><div class="item-price">100,000 so'm</div>
+<button class="add" data-add="Royal shave" data-price="100000" aria-label="Savatga qo'shish" style="margin-top:8px;margin-left:auto">+</button></div></div><div class="item" data-cat="combo" data-search="Cut + Beard combo To&#x27;liq qiyofa">
+<img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80" alt="Cut + Beard combo" loading="lazy">
+<div class="item-body"><h4>Cut + Beard combo</h4><p>To&#x27;liq qiyofa</p></div>
+<div style="text-align:right"><div class="item-price">170,000 so'm</div>
+<button class="add" data-add="Cut + Beard combo" data-price="170000" aria-label="Savatga qo'shish" style="margin-top:8px;margin-left:auto">+</button></div></div><div class="item" data-cat="parvarish" data-search="Facial care Tozalash + maska">
+<img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80" alt="Facial care" loading="lazy">
+<div class="item-body"><h4>Facial care</h4><p>Tozalash + maska</p></div>
+<div style="text-align:right"><div class="item-price">90,000 so'm</div>
+<button class="add" data-add="Facial care" data-price="90000" aria-label="Savatga qo'shish" style="margin-top:8px;margin-left:auto">+</button></div></div><div class="item" data-cat="parvarish" data-search="Hair color Yengil bo&#x27;yash">
+<img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=80" alt="Hair color" loading="lazy">
+<div class="item-body"><h4>Hair color</h4><p>Yengil bo&#x27;yash</p></div>
+<div style="text-align:right"><div class="item-price">150,000 so'm</div>
+<button class="add" data-add="Hair color" data-price="150000" aria-label="Savatga qo'shish" style="margin-top:8px;margin-left:auto">+</button></div></div><div class="item" data-cat="kesish" data-search="Bolalar kesish 0-12 yosh">
+<img src="https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?auto=format&fit=crop&w=600&q=80" alt="Bolalar kesish" loading="lazy">
+<div class="item-body"><h4>Bolalar kesish</h4><p>0-12 yosh</p></div>
+<div style="text-align:right"><div class="item-price">70,000 so'm</div>
+<button class="add" data-add="Bolalar kesish" data-price="70000" aria-label="Savatga qo'shish" style="margin-top:8px;margin-left:auto">+</button></div></div><div class="item" data-cat="combo" data-search="VIP paket Cut + beard + facial">
+<img src="https://images.unsplash.com/photo-1589983700756-3a8a11bdc3df?auto=format&fit=crop&w=600&q=80" alt="VIP paket" loading="lazy">
+<div class="item-body"><h4>VIP paket</h4><p>Cut + beard + facial</p></div>
+<div style="text-align:right"><div class="item-price">280,000 so'm</div>
+<button class="add" data-add="VIP paket" data-price="280000" aria-label="Savatga qo'shish" style="margin-top:8px;margin-left:auto">+</button></div></div></div>
+<div class="empty">Hech narsa topilmadi. Boshqa so'z bilan urinib ko'ring.</div>
+</div></section>
+<section class="sec" id="process"><div class="wrap">
+<div class="eyebrow">Jarayon</div><h2 class="h2">To&#x27;rt qadam — mukammal natija.</h2>
+<div class="grid g4" style="margin-top:40px"><div class="card reveal"><div class="tag">01</div><h3 style="margin-top:14px">Bron</h3><p>Onlayn yoki qo&#x27;ng&#x27;iroq.</p></div><div class="card reveal"><div class="tag">02</div><h3 style="margin-top:14px">Konsultatsiya</h3><p>Uslub va shakl tanlash.</p></div><div class="card reveal"><div class="tag">03</div><h3 style="margin-top:14px">Xizmat</h3><p>30-60 daqiqa.</p></div><div class="card reveal"><div class="tag">04</div><h3 style="margin-top:14px">Styling</h3><p>Uy uchun maslahat.</p></div></div></div></section>
+<section class="sec" id="gallery" style="background:var(--surface)"><div class="wrap">
+<div class="between"><div><div class="eyebrow">Galereya</div><h2 class="h2">Ishlarimiz.</h2></div>
+<p class="lead" style="max-width:34ch">Har bir kesim — imzo.</p></div>
+<div class="gal" style="margin-top:36px"><figure class="reveal"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80" alt="Studio" loading="lazy"><figcaption>Studio</figcaption></figure><figure class="reveal"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80" alt="Signature cut" loading="lazy"><figcaption>Signature cut</figcaption></figure><figure class="reveal"><img src="https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?auto=format&fit=crop&w=800&q=80" alt="Beard design" loading="lazy"><figcaption>Beard design</figcaption></figure><figure class="reveal"><img src="https://images.unsplash.com/photo-1589983700756-3a8a11bdc3df?auto=format&fit=crop&w=800&q=80" alt="Royal shave" loading="lazy"><figcaption>Royal shave</figcaption></figure><figure class="reveal"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=80" alt="Atmosfera" loading="lazy"><figcaption>Atmosfera</figcaption></figure><figure class="reveal"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=80" alt="Natija" loading="lazy"><figcaption>Natija</figcaption></figure></div></div></section>
+<section class="sec" id="booking"><div class="wrap" style="max-width:1000px">
+<div class="eyebrow">Bron</div><h2 class="h2">Joy band qiling.</h2>
+<p class="lead">Shanba kunlari to&#x27;liq band — oldindan bron qiling.</p>
+<div class="card" style="margin-top:30px;padding:clamp(22px,3vw,34px)">
+<form data-validate novalidate>
+<div class="grid g2" style="gap:0 18px">
+<div class="field"><label>Ismingiz *</label><input name="name" required placeholder="Ism Familiya"><span class="err">Ismingizni kiriting</span></div>
+<div class="field"><label>Telefon *</label><input name="phone" type="tel" required placeholder="+998 90 123 45 67"><span class="err">Telefon kiriting</span></div>
+<div class="field"><label>Sana *</label><input name="date" type="date" required><span class="err">Sanani tanlang</span></div>
+<div class="field"><label>Xizmat</label><select name="svc"><option>Signature cut</option><option>Beard design</option><option>Royal shave</option><option>Combo</option><option>Facial</option><option>VIP</option></select></div>
+</div>
+<div class="field"><label>Qulay vaqt *</label><div class="slots" data-slots><button class="slot" type="button">10:00</button><button class="slot" type="button">11:00</button><button class="slot" type="button">12:00</button><button class="slot" type="button">14:00</button><button class="slot" type="button">15:00</button><button class="slot" type="button">16:00</button><button class="slot" type="button">18:00</button><button class="slot" type="button">19:00</button></div>
+<input type="hidden" name="slot" data-slot-out required><span class="err">Vaqtni tanlang</span></div>
+<div class="field"><label>Izoh</label><textarea name="note" placeholder="Qo'shimcha istaklaringiz…"></textarea></div>
+<button class="btn btn--block" type="submit">Bron qilish</button>
+<div class="form-ok">Bron qabul qilindi! Tasdiqlash uchun qo'ng'iroq qilamiz.</div>
+</form></div></div></section>
+<section class="sec" id="reviews" style="background:var(--surface)"><div class="wrap">
+<div class="eyebrow">Mijozlar</div><h2 class="h2">12 000+ mijoz bizga ishondi.</h2>
+<div class="grid g3" style="margin-top:40px"><article class="card reveal"><div style="color:#f5a623;letter-spacing:2px;margin-bottom:10px">★★★★★</div>
+<p style="color:var(--ink);font-size:14.5px;line-height:1.7">“Har oy kelaman. Kesim aniq, atmosfera zo&#x27;r.”</p>
+<div style="display:flex;align-items:center;gap:11px;margin-top:18px"><div style="width:38px;height:38px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:800;color:var(--brand)">J</div>
+<div><b style="font-size:13.5px">Jasur T.</b><div class="small muted">Doimiy mijoz</div></div></div></article><article class="card reveal"><div style="color:#f5a623;letter-spacing:2px;margin-bottom:10px">★★★★★</div>
+<p style="color:var(--ink);font-size:14.5px;line-height:1.7">“Royal shave — haqiqiy ritual. Tavsiya qilaman.”</p>
+<div style="display:flex;align-items:center;gap:11px;margin-top:18px"><div style="width:38px;height:38px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:800;color:var(--brand)">A</div>
+<div><b style="font-size:13.5px">Aziz R.</b><div class="small muted">Mijoz</div></div></div></article><article class="card reveal"><div style="color:#f5a623;letter-spacing:2px;margin-bottom:10px">★★★★☆</div>
+<p style="color:var(--ink);font-size:14.5px;line-height:1.7">“Ish yaxshi, lekin navbat kutish kerak.”</p>
+<div style="display:flex;align-items:center;gap:11px;margin-top:18px"><div style="width:38px;height:38px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:800;color:var(--brand)">B</div>
+<div><b style="font-size:13.5px">Bobur A.</b><div class="small muted">Mijoz</div></div></div></article><article class="card reveal"><div style="color:#f5a623;letter-spacing:2px;margin-bottom:10px">★★★★★</div>
+<p style="color:var(--ink);font-size:14.5px;line-height:1.7">“Soqol dizayni juda aniq chiqdi.”</p>
+<div style="display:flex;align-items:center;gap:11px;margin-top:18px"><div style="width:38px;height:38px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:800;color:var(--brand)">S</div>
+<div><b style="font-size:13.5px">Sardor M.</b><div class="small muted">Mijoz</div></div></div></article><article class="card reveal"><div style="color:#f5a623;letter-spacing:2px;margin-bottom:10px">★★★★☆</div>
+<p style="color:var(--ink);font-size:14.5px;line-height:1.7">“Narxlar biroz yuqori, lekin sifat arziydi.”</p>
+<div style="display:flex;align-items:center;gap:11px;margin-top:18px"><div style="width:38px;height:38px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:800;color:var(--brand)">D</div>
+<div><b style="font-size:13.5px">Dilshod K.</b><div class="small muted">Mijoz</div></div></div></article><article class="card reveal"><div style="color:#f5a623;letter-spacing:2px;margin-bottom:10px">★★★★★</div>
+<p style="color:var(--ink);font-size:14.5px;line-height:1.7">“Bolam ham qo&#x27;rqmay kesildi. Rahmat!”</p>
+<div style="display:flex;align-items:center;gap:11px;margin-top:18px"><div style="width:38px;height:38px;border-radius:50%;background:var(--soft);display:grid;place-items:center;font-weight:800;color:var(--brand)">N</div>
+<div><b style="font-size:13.5px">Nodir S.</b><div class="small muted">Mijoz</div></div></div></article></div></div></section>
+<section class="sec" id="faq"><div class="wrap" style="max-width:900px">
+<div class="eyebrow">Savol-javob</div><h2 class="h2">Ko'p so'raladigan savollar</h2>
+<div style="margin-top:34px"><div class="acc"><button class="acc-q">Bron qilish shartmi?<i>+</i></button><div class="acc-a"><p>Ha, tavsiya etiladi. Shanba va juma oqshomlari to&#x27;liq band.</p></div></div><div class="acc"><button class="acc-q">Qancha vaqt oladi?<i>+</i></button><div class="acc-a"><p>Kesish 30-40 daqiqa, combo 60 daqiqa.</p></div></div><div class="acc"><button class="acc-q">To&#x27;lov qanday?<i>+</i></button><div class="acc-a"><p>Naqd, karta yoki Payme.</p></div></div><div class="acc"><button class="acc-q">Bolalarni qabul qilasizmi?<i>+</i></button><div class="acc-a"><p>Ha, 0-12 yosh uchun alohida narx.</p></div></div><div class="acc"><button class="acc-q">Kafolat bormi?<i>+</i></button><div class="acc-a"><p>Ha, kesishdan keyin 3 kun ichida tuzatish bepul.</p></div></div></div></div></section>
+<section class="sec" id="contact" style="background:var(--surface)"><div class="wrap">
+<div class="grid g2" style="gap:clamp(28px,5vw,64px);align-items:start">
+<div><div class="eyebrow">Bog&#x27;lanish</div><h2 class="h2">Bugun o&#x27;z uslubingizni toping.</h2>
+<p class="lead">Formani to&#x27;ldiring — 10 daqiqada tasdiqlaymiz.</p>
+<div style="margin-top:28px;display:grid;gap:14px">
+<div class="row"><div class="icon" style="margin:0">✆</div><div><div class="small muted">Telefon</div><b>+998 90 123 45 67</b></div></div>
+<div class="row"><div class="icon" style="margin:0">✉</div><div><div class="small muted">Email</div><b>hello@nomadbarber.uz</b></div></div>
+<div class="row"><div class="icon" style="margin:0">⌖</div><div><div class="small muted">Manzil</div><b>Toshkent, Yakkasaroy, Shota Rustaveli 18</b></div></div>
+<div class="row"><div class="icon" style="margin:0">◷</div><div><div class="small muted">Ish vaqti</div><b>Har kuni, 10:00–21:00</b></div></div>
+</div></div>
+<div class="card" style="padding:clamp(22px,3vw,34px)">
+<form data-validate novalidate>
+<div class="field"><label>Ismingiz *</label><input name="name" required placeholder="Ism Familiya"><span class="err">Ismingizni kiriting</span></div>
+<div class="field"><label>Telefon *</label><input name="phone" type="tel" required placeholder="+998 90 123 45 67"><span class="err">To'g'ri telefon raqam kiriting</span></div>
+<div class="field"><label>Email</label><input name="email" type="email" placeholder="siz@email.com"><span class="err">Email noto'g'ri</span></div>
+<div class="field"><label>Xabar *</label><textarea name="msg" required placeholder="Qanday yordam bera olamiz?"></textarea><span class="err">Xabar yozing</span></div>
+<button class="btn btn--block" type="submit">Xabar yuborish</button>
+<div class="form-ok">Rahmat! Xabaringiz yuborildi — 24 soat ichida javob beramiz.</div>
+<p class="form-note">Yuborish bilan siz maxfiylik siyosatiga rozilik bildirasiz.</div>
+</form></div></div></div></section>
+<footer class="pfoot"><div class="wrap">
+<div class="pfoot-grid"><div><a class="pbrand" href="#top"><span class="mark">N</span>NOMAD</a>
+<p class="small muted" style="margin-top:14px;max-width:30ch">Uslub. An&#x27;anaga intilgan.</p></div><div><h4>Studio</h4><a href="#services">Xizmatlar</a><a href="#pricing">Narxlar</a><a href="#gallery">Galereya</a><a href="#contact">Aloqa</a></div><div><h4>Xizmatlar</h4><a href="#services">Kesish</a><a href="#services">Soqol</a><a href="#services">Royal shave</a><a href="#services">Parvarish</a></div><div><h4>Ma&#x27;lumot</h4><a href="#faq">Savol-javob</a><a href="#booking">Bron</a><a href="../portfolio.html">Portfolio</a><a href="#contact">Manzil</a></div></div>
+<div class="pfoot-bottom"><span>© <span data-year></span> NOMAD. Barcha huquqlar himoyalangan.</span>
+<span>Sayt Muhammadamin AI Lab tomonidan yaratilgan</span></div></div></footer>
+<button class="cart-fab" aria-label="Savat"><span style="font-size:22px">🛒</span></button>
+<div class="overlay"></div>
+<aside class="drawer" aria-label="Savat"><div class="drawer-head"><h3>Savat</h3><button data-close-cart aria-label="Yopish" style="font-size:20px">✕</button></div>
+<div class="drawer-body"></div>
+<div class="drawer-foot"><div class="cart-total"><span class="muted">Jami</span><b>0 so'm</b></div>
+<button class="btn btn--block" data-checkout>Buyurtma berish</button>
+<p class="form-note" style="text-align:center">Buyurtma Telegram orqali qabul qilinadi</p></div></aside>
+<a class="backlink" href="../portfolio.html">← Portfolio</a>
+<script src="../assets/pro/kit.js"></script>
+</body></html>
