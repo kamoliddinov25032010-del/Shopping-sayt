@@ -272,3 +272,70 @@ table.cmp .no{opacity:.4}
   .reactor{gap:10px}
   .pill,.like-btn{padding:11px 16px;font-size:12px}
 }
+
+/* ==========================================================================
+   24. SHARHLAR BO'LIMI (bosh sahifa)
+   ========================================================================== */
+.reviews-count{display:inline-flex;align-items:center;padding:7px 16px;border-radius:99px;background:rgba(0,23,46,.1);border:1px solid rgba(0,23,46,.18);font-size:11.5px;font-weight:900;letter-spacing:.05em;text-transform:uppercase;color:#00172E}
+.reviews-intro{max-width:720px;font-size:14px;line-height:1.8;color:var(--soft);margin:-6px 0 30px}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.review{--c:var(--muz);--k:#00172E;display:flex;flex-direction:column;background:var(--c);color:var(--k);border-radius:22px;padding:22px;transition:transform .45s var(--ease),border-radius .45s,box-shadow .45s;box-shadow:0 10px 30px -22px rgba(0,23,46,.5)}
+.review:hover{transform:translateY(-7px);border-radius:32px 14px;box-shadow:0 22px 44px -24px rgba(0,23,46,.55)}
+.review-top{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.review-ava{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--k);color:var(--c);font:800 13px var(--display);letter-spacing:.02em}
+.review-top b{display:block;font:700 13.5px var(--display);line-height:1.25}
+.review-top small{display:block;font-size:10.5px;font-weight:700;opacity:.65;margin-top:2px}
+.review-stars{margin-left:auto;font-size:12px;letter-spacing:1px;color:#e8a33d;white-space:nowrap}
+.review p{margin:0;font-size:13px;line-height:1.8;opacity:.92}
+@media(max-width:980px){.reviews-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.reviews-grid{grid-template-columns:1fr}.review{padding:20px}}
+
+/* ==========================================================================
+   25. O'QUVCHILARIM SAHIFASI
+   ========================================================================== */
+.stu-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.stu-ring{position:relative;display:grid;place-items:center;width:min(320px,80vw);aspect-ratio:1;margin:0 auto}
+.stu-ring svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.stu-ring circle{fill:none;stroke-width:14;stroke-linecap:round}
+.stu-ring .track{stroke:rgba(255,255,255,.16)}
+.stu-ring .prog{stroke:var(--mentol);stroke-dasharray:0 999;transition:stroke-dasharray 2.2s cubic-bezier(.22,.8,.28,1)}
+.stu-ring .prog.go{stroke-dasharray:var(--dash) 999}
+.stu-ring .center{position:relative;text-align:center}
+.stu-ring .center b{display:block;font:800 clamp(38px,6vw,58px) var(--display);line-height:1;color:var(--accent)}
+.stu-ring .center small{display:block;margin-top:8px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+
+.stu-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+.stu-stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:20px;transition:transform .45s var(--ease),background .3s}
+.stu-stat:hover{transform:translateY(-6px);background:rgba(255,255,255,.15)}
+.stu-stat b{display:block;font:800 clamp(24px,3vw,34px) var(--display);color:var(--accent);line-height:1.1;font-variant-numeric:tabular-nums}
+.stu-stat small{display:block;margin-top:5px;font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;opacity:.72;line-height:1.4}
+
+/* Natijalar jadvali */
+.res-table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:560px}
+.res-table th,.res-table td{padding:14px 16px;text-align:left;border-bottom:1px solid rgba(255,255,255,.12)}
+.res-table thead th{font:700 10.5px var(--display);letter-spacing:.06em;text-transform:uppercase;opacity:.75;white-space:nowrap}
+.res-table tbody tr:last-child td{border-bottom:0}
+.res-table tbody tr{transition:background .3s}
+.res-table tbody tr:hover{background:rgba(255,255,255,.06)}
+.res-table .num{font:800 15px var(--display);color:var(--accent);font-variant-numeric:tabular-nums}
+.res-table .bar-cell{width:38%;min-width:140px}
+.res-bar{height:8px;border-radius:20px;background:rgba(255,255,255,.16);overflow:hidden}
+.res-bar i{display:block;height:100%;width:0;border-radius:20px;background:linear-gradient(90deg,var(--accent),var(--mentol));transition:width 1.6s cubic-bezier(.22,.8,.28,1)}
+.res-bar i.go{width:var(--v,50%)}
+
+/* O'quvchi kartasi */
+.stu-card{--c:var(--muz);--k:#00172E;position:relative;background:var(--c);color:var(--k);border-radius:22px;padding:22px;overflow:hidden;transition:transform .45s var(--ease),border-radius .45s}
+.stu-card:hover{transform:translateY(-7px) rotate(-.4deg);border-radius:32px 14px}
+.stu-card .ava{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--k);color:var(--c);font:800 14px var(--display);margin-bottom:12px}
+.stu-card b{display:block;font:700 14px var(--display);margin-bottom:3px}
+.stu-card small{display:block;font-size:11px;font-weight:700;opacity:.65;margin-bottom:10px}
+.stu-card p{margin:0;font-size:12.5px;line-height:1.7}
+.stu-card .badge{margin-top:12px;display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:30px;background:var(--k);color:var(--c);font-size:9.5px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
+
+/* Yumshoq paydo bo'lish animatsiyasi */
+.soft-in{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.22,.8,.28,1),transform .9s cubic-bezier(.22,.8,.28,1)}
+.soft-in.in{opacity:1;transform:none}
+.soft-in.d1{transition-delay:.08s}.soft-in.d2{transition-delay:.16s}.soft-in.d3{transition-delay:.24s}.soft-in.d4{transition-delay:.32s}
+
+@media(max-width:980px){.stu-hero{grid-template-columns:1fr;gap:32px}.stu-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.stu-stats{grid-template-columns:1fr 1fr;gap:10px}.stu-stat{padding:15px}.stu-card{padding:20px}}

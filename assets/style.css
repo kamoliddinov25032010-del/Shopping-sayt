@@ -197,11 +197,11 @@ footer{background:var(--prussiya);padding:46px 0;color:#fff}
 /* ===== Sahifa kirish / chiqish pardasi ===== */
 .curtain{position:fixed;inset:0;z-index:900;pointer-events:none}
 .curtain i{position:absolute;top:-5%;bottom:-5%;width:20.5%;left:calc(var(--j)*20%);background:var(--c);transform:translateY(112%)}
-.js .curtain i{animation:reveal .85s cubic-bezier(.7,0,.2,1) both;animation-delay:calc(var(--j)*60ms)}
+.js .curtain i{animation:reveal 1.5s cubic-bezier(.45,.05,.25,1) both;animation-delay:calc(var(--j)*95ms)}
 @keyframes reveal{from{transform:translateY(0)}to{transform:translateY(-112%);border-radius:0 0 50% 50%}}
-.js.leaving .curtain i{animation:cover .5s cubic-bezier(.7,0,.2,1) both;animation-delay:calc(var(--j)*45ms)}
+.js.leaving .curtain i{animation:cover 1.15s cubic-bezier(.45,.05,.25,1) both;animation-delay:calc(var(--j)*80ms)}
 @keyframes cover{from{transform:translateY(112%);border-radius:50% 50% 0 0}to{transform:translateY(0)}}
-.js.leaving main{transition:.6s;transform:scale(.94);filter:blur(6px)}
+.js.leaving main{transition:1s cubic-bezier(.45,.05,.25,1);transform:scale(.975);filter:blur(3px);opacity:.85}
 
 /* ===== Skroll effektlari ===== */
 .rv{opacity:0}
@@ -232,7 +232,7 @@ h1{font-size:34px}.hero h1{font-size:33px}.deck{height:380px;transform:scale(.8)
 .band:nth-of-type(even){border-radius:65% 35% 0 0/56px 56px 0 0}
 .hero-band:first-child{border-radius:0}
 .card .muted,.about-card .muted{color:inherit}
-.js .curtain i{animation-name:reveal}
+.js .curtain i{animation-name:reveal;animation-duration:1.5s;animation-timing-function:cubic-bezier(.45,.05,.25,1)}
 @keyframes reveal{from{transform:translateY(0)}99%{visibility:visible}to{transform:translateY(-112%);border-radius:0 0 50% 50%;visibility:hidden}}
 .contact-panel h1{font-size:clamp(30px,4.3vw,54px)}
 @media(max-width:640px){.band+.band{padding-top:120px}h1,.hero h1,.contact-panel h1{font-size:min(7.6vw,40px)}h2{font-size:25px}}

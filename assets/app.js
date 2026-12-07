@@ -169,7 +169,7 @@ document.addEventListener("click", (event) => {
   event.preventDefault();
   root.classList.add("leaving");
   $("#navlinks")?.classList.remove("open");
-  setTimeout(() => { location.href = anchor.href; }, 720);
+  setTimeout(() => { location.href = anchor.href; }, 1150);
 });
 addEventListener("pageshow", (event) => { if (event.persisted) root.classList.remove("leaving"); });
 

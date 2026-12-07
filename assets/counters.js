@@ -1,7 +1,7 @@
 /* ==========================================================================
    REAL KO'RISH VA LAYK HISOBLAGICHI
    Abacus (bepul, ochiq hisoblagich API) orqali ishlaydi.
-   Ko'rishlar 100 dan, layklar 74 dan boshlanadi.
+   Ko'rishlar 108 dan, layklar 77 dan boshlanadi.
    ========================================================================== */
 (function () {
   "use strict";
@@ -45,7 +45,7 @@
 
   /* ---------- KO'RISHLAR: har bir ochilishda +1 ---------- */
   if (viewsEl) {
-    var base = 100;
+    var base = 108;
     viewsEl.textContent = fmt(base);
     getJSON(API + "/hit/" + NS + "/views")
       .then(function (data) {
@@ -61,7 +61,7 @@
 
   /* ---------- LAYK: bosilganda +1 ---------- */
   if (likeBtn && likeCountEl) {
-    var LIKE_BASE = 74;
+    var LIKE_BASE = 77;
     var STORE_KEY = "malab_liked_yutuqlar_v1";
     var liked = false;
     try {
