@@ -1,0 +1,134 @@
+/* =========================================================
+   PREMIUM 3D FLOATING MOBILE NAVIGATION
+   Only visible on screens up to 760px wide.
+   ========================================================= */
+
+.mobile-dock { display: none; }
+
+@media screen and (max-width: 760px) {
+  body { padding-bottom: calc(132px + env(safe-area-inset-bottom)) !important; }
+
+  header .navlinks,
+  header .menu-btn { display: none !important; }
+
+  nav.mobile-dock {
+    position: fixed !important;
+    z-index: 999999 !important;
+    left: 50% !important;
+    bottom: calc(16px + env(safe-area-inset-bottom)) !important;
+    transform: translateX(-50%) !important;
+    display: grid !important;
+    grid-template-columns: 1fr 1.22fr 1fr !important;
+    align-items: center !important;
+    width: min(390px, calc(100% - 34px)) !important;
+    height: 76px !important;
+    padding: 0 11px !important;
+    box-sizing: border-box !important;
+    border: 1px solid rgba(255,255,255,.13) !important;
+    border-radius: 999px !important;
+    background: rgba(4,5,8,.97) !important;
+    box-shadow: 0 18px 55px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.08) !important;
+    -webkit-backdrop-filter: blur(26px) saturate(145%) !important;
+    backdrop-filter: blur(26px) saturate(145%) !important;
+    isolation: isolate !important;
+    overflow: visible !important;
+    animation: mobileDockEnter .65s cubic-bezier(.2,.8,.2,1) both;
+  }
+
+  .mobile-dock__link {
+    position: relative !important;
+    z-index: 1 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 5px !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: rgba(255,255,255,.48) !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 24px !important;
+    text-decoration: none !important;
+    -webkit-tap-highlight-color: transparent !important;
+    transition: color .28s ease, transform .28s ease !important;
+  }
+
+  .mobile-dock__link svg {
+    display: block !important;
+    width: 26px !important;
+    height: 26px !important;
+    fill: none !important;
+    stroke: currentColor !important;
+    stroke-width: 1.9 !important;
+    stroke-linecap: round !important;
+    stroke-linejoin: round !important;
+  }
+
+  .mobile-dock__link--side:active { transform: scale(.88) !important; color: #fff !important; }
+
+  .mobile-dock__link--active {
+    height: 91px !important;
+    margin-top: -19px !important;
+    border-radius: 36px !important;
+    color: #fff !important;
+    background: linear-gradient(150deg, rgba(48,49,54,.98) 0%, rgba(8,9,12,.99) 48%, rgba(28,29,33,.98) 100%) !important;
+    border: 1px solid rgba(255,255,255,.48) !important;
+    box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 14px 34px rgba(0,0,0,.56), inset 0 2px 4px rgba(255,255,255,.22), inset 0 -2px 5px rgba(255,255,255,.08) !important;
+    -webkit-backdrop-filter: blur(30px) saturate(150%) !important;
+    backdrop-filter: blur(30px) saturate(150%) !important;
+  }
+
+  .mobile-dock__link--active::before,
+  .mobile-dock__link--active::after {
+    content: "" !important;
+    position: absolute !important;
+    left: 17% !important;
+    right: 17% !important;
+    height: 9px !important;
+    border-radius: 50% !important;
+    background: rgba(226,240,255,.82) !important;
+    filter: blur(8px) !important;
+    opacity: .86 !important;
+    pointer-events: none !important;
+  }
+  .mobile-dock__link--active::before { top: 3px !important; }
+  .mobile-dock__link--active::after { bottom: 3px !important; }
+
+  .mobile-dock__link--active svg {
+    width: 30px !important;
+    height: 30px !important;
+    filter: drop-shadow(0 0 8px rgba(255,255,255,.58)) !important;
+  }
+
+  .mobile-dock__label {
+    position: relative !important;
+    z-index: 2 !important;
+    display: block !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+    color: #fff !important;
+    font-size: 12px !important;
+    font-weight: 750 !important;
+    line-height: 1.15 !important;
+    letter-spacing: .01em !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+  }
+}
+
+@keyframes mobileDockEnter {
+  from { opacity: 0; transform: translate(-50%,24px) scale(.94); }
+  to { opacity: 1; transform: translate(-50%,0) scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  nav.mobile-dock, .mobile-dock__link { animation: none !important; transition: none !important; }
+}
+
+@media screen and (min-width: 761px) {
+  .mobile-dock { display: none !important; }
+}
