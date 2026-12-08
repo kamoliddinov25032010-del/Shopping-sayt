@@ -1,3 +1,56 @@
+/* MOBILE DOCK BOOTSTRAP — runs before other page scripts */
+(() => {
+  const buildDock = () => {
+    const source = document.querySelector("#navlinks");
+    if (!source || document.querySelector(".mobile-dock")) return;
+    const links = [...source.querySelectorAll("a[href]")];
+    if (links.length < 3) return;
+    const currentPath = location.pathname.replace(/\\/$/, "/index.html");
+    let activeIndex = links.findIndex(a => a.hasAttribute("aria-current") || new URL(a.href, location.href).pathname === currentPath);
+    if (activeIndex < 0) activeIndex = 0;
+    const pick = (i) => links[(i + links.length) % links.length];
+    const iconPaths = {
+      home:'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+      grid:'<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>',
+      bot:'<rect x="4" y="7" width="16" height="13" rx="4"/><path d="M12 3v4M9 13h.01M15 13h.01M9 17h6"/>',
+      user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+      trophy:'<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v2a4 4 0 0 0 4 4M17 6h3v2a4 4 0 0 1-4 4"/>',
+      users:'<path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M10 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
+      send:'<path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/>',
+      mail:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/>'
+    };
+    const iconFor = a => {
+      const key = (a.textContent + " " + a.getAttribute("href")).toLowerCase();
+      if (key.includes("bosh") || key.includes("./")) return "home";
+      if (key.includes("portfolio")) return "grid";
+      if (key.includes("bot")) return "bot";
+      if (key.includes("haqimda") || key.includes("about")) return "user";
+      if (key.includes("yutuq")) return "trophy";
+      if (key.includes("oquvchi")) return "users";
+      if (key.includes("kanal")) return "send";
+      return "mail";
+    };
+    const makeLink = (item, role) => {
+      const a = document.createElement("a");
+      a.className = "dock-link dock-" + role;
+      a.href = item.getAttribute("href");
+      a.setAttribute("aria-label", item.textContent.trim());
+      if (role === "active") a.setAttribute("aria-current", "page");
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("aria-hidden", "true");
+      svg.innerHTML = iconPaths[iconFor(item)]; a.append(svg);
+      if (role === "active") { const label = document.createElement("span"); label.textContent = item.textContent.trim(); a.append(label); }
+      return a;
+    };
+    const dock = document.createElement("nav");
+    dock.className = "mobile-dock"; dock.setAttribute("aria-label", "Asosiy navigatsiya");
+    dock.append(makeLink(pick(activeIndex - 1), "side"), makeLink(pick(activeIndex), "active"), makeLink(pick(activeIndex + 1), "side"));
+    document.body.append(dock);
+  };
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", buildDock, {once:true});
+  else buildDock();
+})();
+
 "use strict";
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
