@@ -22,10 +22,10 @@
   };
 
   function normalizePath(path) {
-    let value = decodeURI(path || "/").replace(/\\/+/g, "/");
-    value = value.replace(/\\/+$/, "");
+    let value = decodeURI(path || "/").replace(/\/+/g, "/");
+    value = value.replace(/\/+$/, "");
     if (!value || value.endsWith("/index.html")) {
-      value = value.replace(/\\/index\\.html$/, "") + "/index.html";
+      value = value.replace(/\/index\.html$/, "") + "/index.html";
     }
     return value;
   }
