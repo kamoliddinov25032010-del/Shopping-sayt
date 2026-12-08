@@ -1,0 +1,3 @@
+<!-- Agar loader ishlatmay, qo‘lda ulash kerak bo‘lsa, <head> ichiga: -->
+<link rel="stylesheet" href="assets/mobile-nav.css">
+<script src="assets/mobile-nav.js" defer></script>
