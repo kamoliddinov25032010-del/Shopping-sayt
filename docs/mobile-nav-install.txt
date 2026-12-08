@@ -1,0 +1,33 @@
+MUHAMMADAMIN AI LAB — PREMIUM 3D MOBIL MENYU
+================================================
+
+GITHUB REPOSITORY
+-----------------
+kamoliddinov25032010-del/Shopping-sayt
+
+JOYLANADIGAN FAYLLAR
+--------------------
+assets/mobile-nav.js       — menyu yaratish va faol sahifani aniqlash
+assets/mobile-nav.css      — 3D qora panel va shisha kapsula dizayni
+docs/mobile-nav-install.txt — ushbu yo‘riqnoma
+docs/mobile-nav-html-snippet.txt — HTML ulash kodi
+
+O‘RNATILISHI
+------------
+Saytda assets/app.js allaqachon yuklanadi. Unga qo‘shilgan kichik
+loader mobile-nav.js va mobile-nav.css fayllarini avtomatik yuklaydi.
+Shuning uchun har bir HTML sahifaga alohida <script> yoki <link>
+qo‘shish shart emas.
+
+TALABLAR
+--------
+- Sahifada navigatsiya <nav id="navlinks"> bo‘lishi kerak.
+- #navlinks ichida kamida 3 ta <a href="..."> havola bo‘lishi kerak.
+- Menyu 760px va undan kichik ekranlarda ko‘rinadi.
+- Desktop navigatsiyasi yashirilmaydi va dizayni o‘zgarmaydi.
+- Tashqi kutubxona talab qilinmaydi.
+
+ESLATMA
+-------
+Avvalgi MOBILE DOCK BOOTSTRAP kodi app.js dan olib tashlandi.
+Yangi menyu alohida mobile-nav.js va mobile-nav.css fayllarida.
