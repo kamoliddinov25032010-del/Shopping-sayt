@@ -1,0 +1,26 @@
+SHOPPING-SAYT — YANGILANGAN MENYU (2026-12-09)
+==============================================
+
+Ushbu zip — GitHub repo'ning to'liq nusxasi:
+https://github.com/kamoliddinov25032010-del/Shopping-sayt
+
+YANGILANGAN FAYLLAR (assets/ ichida, joyida turibdi):
+  assets/mobile-nav.css   — menyu uslublari (shisha ramka, desktop tepada / mobil pastda)
+  assets/mobile-nav.js    — menyu mantiqi (faol sahifa, "Ko'proq" paneli, klaviatura)
+  assets/app.js           — eski .mobile-dock yaratuvchisi OLIB TASHLANGAN versiya
+
+HTML fayllarga tegilmadi. assets/app.js o'zi mobile-nav.css va mobile-nav.js ni
+dinamik yuklaydi, shuning uchun barcha sahifalar avtomatik yangi menyuni oladi.
+
+QANDAY ISHLATISH:
+  1. Zip'ni oching.
+  2. Ichidagi barcha fayllarni repo ildiziga ko'chiring (assets/ papkasi bilan birga).
+  3. GitHub'ga push qiling yoki GitHub Desktop / "Upload files" orqali yuklang.
+
+TEKSHIRISH:
+  - Kompyuterda (kenglik > 980px): menyu sahifa tepasida, shisha ramka ichida.
+  - Telefonda (kenglik <= 980px): menyu pastda suzuvchi dock ko'rinishida.
+  - "Ko'proq" tugmasi barcha 8 sahifani ochadi.
+
+ESLATMA: .git papkasi ham zip ichida — bu to'liq git nusxasi (tarix bilan).
+Faqat fayllar kerak bo'lsa, .git ni o'chirib tashlang.

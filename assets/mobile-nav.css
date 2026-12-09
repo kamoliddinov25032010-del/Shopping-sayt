@@ -1,134 +1,624 @@
-/* =========================================================
-   PREMIUM 3D FLOATING MOBILE NAVIGATION
-   Only visible on screens up to 760px wide.
-   ========================================================= */
+/* =====================================================================
+   PREMIUM GLASS NAVIGATION — Muhammadamin AI Lab / Shopping-sayt
+   mobile-nav.css  ·  v2  ·  2026-12-09
+   ---------------------------------------------------------------------
+   KOMPYUTER  (> 980px) : menyu TEPADA — shisha ramka ichida, faol
+                          havola ustida suzib yuruvchi kapsula.
+   TELEFON    (<= 980px): menyu PASTDA — suzuvchi shisha dock, faol
+                          element ko'tarilgan shisha kapsula (namuna rasm
+                          uslubi), qolgan sahifalar "Ko'proq" panelida.
 
-.mobile-dock { display: none; }
+   Ranglar sayt palitrasidan: --prussiya/#003153, --siyoh/#1B2A5E,
+   --siyan/#00FFFF, --mentol/#AAF0D1, --karib/#1AC1DD.
+   Hech qanday tashqi kutubxona kerak emas.
+   ===================================================================== */
 
-@media screen and (max-width: 760px) {
-  body { padding-bottom: calc(132px + env(safe-area-inset-bottom)) !important; }
+/* ---------------------------------------------------------------------
+   1. UMUMIY TOKENDLAR
+   --------------------------------------------------------------------- */
+:root {
+  --mnav-ink: #041020;
+  --mnav-ink-2: #02101f;
+  --mnav-face-a: rgba(9, 38, 68, .72);
+  --mnav-face-b: rgba(2, 16, 34, .86);
+  --mnav-line: rgba(214, 246, 248, .20);
+  --mnav-line-soft: rgba(214, 246, 248, .10);
+  --mnav-text: rgba(226, 245, 252, .74);
+  --mnav-text-hi: #eafeff;
+  --mnav-ease: cubic-bezier(.22, .85, .24, 1);
 
-  header .navlinks,
-  header .menu-btn { display: none !important; }
+  /* sayt palitrasi (zaxira qiymatlar) */
+  --mnav-prussiya: #003153;
+  --mnav-siyoh: #1B2A5E;
+  --mnav-siyan: #00FFFF;
+  --mnav-mentol: #AAF0D1;
+  --mnav-karib: #1AC1DD;
+}
 
-  nav.mobile-dock {
-    position: fixed !important;
-    z-index: 999999 !important;
-    left: 50% !important;
-    bottom: calc(16px + env(safe-area-inset-bottom)) !important;
-    transform: translateX(-50%) !important;
-    display: grid !important;
-    grid-template-columns: 1fr 1.22fr 1fr !important;
-    align-items: center !important;
-    width: min(390px, calc(100% - 34px)) !important;
-    height: 76px !important;
-    padding: 0 11px !important;
-    box-sizing: border-box !important;
-    border: 1px solid rgba(255,255,255,.13) !important;
-    border-radius: 999px !important;
-    background: rgba(4,5,8,.97) !important;
-    box-shadow: 0 18px 55px rgba(0,0,0,.42), inset 0 1px 0 rgba(255,255,255,.08) !important;
-    -webkit-backdrop-filter: blur(26px) saturate(145%) !important;
-    backdrop-filter: blur(26px) saturate(145%) !important;
-    isolation: isolate !important;
-    overflow: visible !important;
-    animation: mobileDockEnter .65s cubic-bezier(.2,.8,.2,1) both;
+/* ---------------------------------------------------------------------
+   2. DESKTOP — TEPADAGI SHISHA RAMKA
+   --------------------------------------------------------------------- */
+@media screen and (min-width: 981px) {
+  header {
+    top: 14px !important;
   }
 
-  .mobile-dock__link {
+  /* --- tashqi ramka ------------------------------------------------- */
+  header .nav {
     position: relative !important;
-    z-index: 1 !important;
+    gap: 14px !important;
+    padding: 8px 10px 8px 18px !important;
+    border-radius: 22px !important;
+    background:
+      linear-gradient(180deg, var(--mnav-face-a) 0%, var(--mnav-face-b) 100%) !important;
+    border: 1px solid var(--mnav-line) !important;
+    -webkit-backdrop-filter: blur(24px) saturate(180%) brightness(1.06) !important;
+    backdrop-filter: blur(24px) saturate(180%) brightness(1.06) !important;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, .20),
+      inset 0 -1px 0 rgba(0, 8, 22, .55),
+      0 0 0 1px rgba(0, 8, 22, .45),
+      0 22px 48px -22px rgba(0, 8, 26, .95),
+      0 0 34px -14px rgba(0, 255, 255, .35) !important;
+    transition: background .45s var(--mnav-ease), box-shadow .45s var(--mnav-ease),
+                border-color .45s var(--mnav-ease) !important;
+  }
+
+  /* yupqa yorug' chiziq — ramkaning ustki qirrasi */
+  header .nav::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    height: 1px;
+    border-radius: 22px;
+    background: linear-gradient(90deg,
+      transparent 4%,
+      rgba(0, 255, 255, .55) 26%,
+      rgba(170, 240, 209, .40) 58%,
+      rgba(26, 193, 221, .35) 78%,
+      transparent 97%);
+    opacity: .85;
+    pointer-events: none;
+  }
+
+  /* ramka orqasidagi yumshoq nur */
+  header .nav::after {
+    content: "";
+    position: absolute;
+    left: 8%;
+    right: 8%;
+    bottom: -16px;
+    height: 22px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at 50% 0%, rgba(0, 255, 255, .20), transparent 72%);
+    filter: blur(10px);
+    opacity: .5;
+    pointer-events: none;
+  }
+
+  header .nav .brand {
+    position: relative;
+    z-index: 2;
+    flex: 0 0 auto;
+    letter-spacing: -.3px;
+  }
+
+  /* --- ichki ramka (havolalar yo'li) -------------------------------- */
+  header .navlinks {
+    position: relative !important;
     display: flex !important;
-    flex-direction: column !important;
     align-items: center !important;
-    justify-content: center !important;
-    gap: 5px !important;
-    width: 100% !important;
-    height: 100% !important;
-    min-width: 0 !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    color: rgba(255,255,255,.48) !important;
-    background: transparent !important;
-    border: 0 !important;
-    border-radius: 24px !important;
-    text-decoration: none !important;
-    -webkit-tap-highlight-color: transparent !important;
-    transition: color .28s ease, transform .28s ease !important;
+    gap: 2px !important;
+    padding: 5px !important;
+    border-radius: 15px !important;
+    background: rgba(2, 14, 30, .38) !important;
+    border: 1px solid var(--mnav-line-soft) !important;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, .07),
+      inset 0 -6px 14px -10px rgba(0, 255, 255, .30) !important;
+    overflow: visible !important;
   }
 
-  .mobile-dock__link svg {
-    display: block !important;
-    width: 26px !important;
-    height: 26px !important;
-    fill: none !important;
-    stroke: currentColor !important;
-    stroke-width: 1.9 !important;
-    stroke-linecap: round !important;
-    stroke-linejoin: round !important;
-  }
-
-  .mobile-dock__link--side:active { transform: scale(.88) !important; color: #fff !important; }
-
-  .mobile-dock__link--active {
-    height: 91px !important;
-    margin-top: -19px !important;
-    border-radius: 36px !important;
-    color: #fff !important;
-    background: linear-gradient(150deg, rgba(48,49,54,.98) 0%, rgba(8,9,12,.99) 48%, rgba(28,29,33,.98) 100%) !important;
-    border: 1px solid rgba(255,255,255,.48) !important;
-    box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 14px 34px rgba(0,0,0,.56), inset 0 2px 4px rgba(255,255,255,.22), inset 0 -2px 5px rgba(255,255,255,.08) !important;
-    -webkit-backdrop-filter: blur(30px) saturate(150%) !important;
-    backdrop-filter: blur(30px) saturate(150%) !important;
-  }
-
-  .mobile-dock__link--active::before,
-  .mobile-dock__link--active::after {
-    content: "" !important;
-    position: absolute !important;
-    left: 17% !important;
-    right: 17% !important;
-    height: 9px !important;
-    border-radius: 50% !important;
-    background: rgba(226,240,255,.82) !important;
-    filter: blur(8px) !important;
-    opacity: .86 !important;
-    pointer-events: none !important;
-  }
-  .mobile-dock__link--active::before { top: 3px !important; }
-  .mobile-dock__link--active::after { bottom: 3px !important; }
-
-  .mobile-dock__link--active svg {
-    width: 30px !important;
-    height: 30px !important;
-    filter: drop-shadow(0 0 8px rgba(255,255,255,.58)) !important;
-  }
-
-  .mobile-dock__label {
+  header .navlinks a {
     position: relative !important;
     z-index: 2 !important;
-    display: block !important;
-    max-width: 100% !important;
-    overflow: hidden !important;
-    color: #fff !important;
-    font-size: 12px !important;
-    font-weight: 750 !important;
-    line-height: 1.15 !important;
-    letter-spacing: .01em !important;
-    text-overflow: ellipsis !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    padding: 8px 15px !important;
+    border-radius: 11px !important;
+    color: var(--mnav-text) !important;
+    font-size: 12.5px !important;
+    font-weight: 700 !important;
+    letter-spacing: .005em !important;
+    background: transparent !important;
     white-space: nowrap !important;
+    transition: color .28s var(--mnav-ease), transform .28s var(--mnav-ease) !important;
+  }
+
+  header .navlinks a:hover {
+    color: var(--mnav-text-hi) !important;
+    background: transparent !important;
+    transform: none !important;
+  }
+
+  /* eski to'liq siyan fonni o'chiramiz — kapsula ishlatiladi */
+  header .navlinks a[aria-current] {
+    background: transparent !important;
+    color: var(--mnav-text-hi) !important;
+    text-shadow: 0 0 16px rgba(0, 255, 255, .55) !important;
+  }
+
+  /* --- suzuvchi shisha kapsula -------------------------------------- */
+  .mnav-capsule {
+    position: absolute;
+    top: 5px;
+    left: 0;
+    z-index: 1;
+    height: calc(100% - 10px);
+    width: 10px;
+    border-radius: 11px;
+    pointer-events: none;
+    opacity: 0;
+    background:
+      linear-gradient(158deg,
+        rgba(0, 255, 255, .26) 0%,
+        rgba(26, 193, 221, .14) 46%,
+        rgba(170, 240, 209, .18) 100%);
+    border: 1px solid rgba(0, 255, 255, .42);
+    box-shadow:
+      0 0 0 1px rgba(0, 255, 255, .07),
+      0 8px 20px -8px rgba(0, 255, 255, .60),
+      inset 0 1px 0 rgba(255, 255, 255, .38),
+      inset 0 -6px 12px -8px rgba(170, 240, 209, .55);
+    -webkit-backdrop-filter: blur(6px) saturate(150%);
+    backdrop-filter: blur(6px) saturate(150%);
+    transition: transform .5s var(--mnav-ease), width .5s var(--mnav-ease),
+                opacity .3s ease, border-color .3s ease, box-shadow .3s ease;
+  }
+
+  .mnav-capsule.is-ghost {
+    background: rgba(214, 246, 248, .07);
+    border-color: rgba(214, 246, 248, .16);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14);
+  }
+
+  /* --- skroll holati ------------------------------------------------- */
+  header .nav.is-scrolled {
+    background: linear-gradient(180deg, rgba(6, 28, 52, .90), rgba(2, 13, 28, .95)) !important;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, .20),
+      inset 0 -1px 0 rgba(0, 8, 22, .6),
+      0 0 0 1px rgba(0, 8, 22, .5),
+      0 26px 54px -24px rgba(0, 8, 26, 1),
+      0 0 30px -16px rgba(0, 255, 255, .28) !important;
+  }
+
+  /* o'rta ekranlarda havolalar siqilib ketmasin */
+  @media screen and (max-width: 1180px) {
+    header .navlinks a {
+      padding: 8px 10px !important;
+      font-size: 11.5px !important;
+    }
+    header .nav {
+      padding-left: 14px !important;
+    }
   }
 }
 
-@keyframes mobileDockEnter {
-  from { opacity: 0; transform: translate(-50%,24px) scale(.94); }
-  to { opacity: 1; transform: translate(-50%,0) scale(1); }
+/* tor desktopda ham ramka buzilmasin */
+@media screen and (min-width: 981px) and (max-width: 1060px) {
+  header .nav .brand {
+    font-size: 11.5px !important;
+  }
 }
 
+/* ---------------------------------------------------------------------
+   3. MOBIL — PASTDAGI SUZUVCHI DOCK
+   --------------------------------------------------------------------- */
+@media screen and (max-width: 980px) {
+  body {
+    padding-bottom: calc(112px + env(safe-area-inset-bottom)) !important;
+  }
+
+  /* eski hamburger va ochiladigan ro'yxat kerak emas */
+  header .navlinks,
+  header .menu-btn {
+    display: none !important;
+  }
+
+  header .nav {
+    padding: 9px 12px 9px 16px !important;
+    border-radius: 18px !important;
+    background: linear-gradient(180deg, rgba(9, 38, 68, .68), rgba(2, 16, 34, .82)) !important;
+    -webkit-backdrop-filter: blur(20px) saturate(170%) !important;
+    backdrop-filter: blur(20px) saturate(170%) !important;
+    border: 1px solid var(--mnav-line-soft) !important;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, .16),
+      0 14px 34px -20px rgba(0, 8, 26, .95) !important;
+  }
+
+  /* "yuqoriga" tugmasi dock ostida qolmasin */
+  .backtop {
+    right: 14px !important;
+    bottom: calc(116px + env(safe-area-inset-bottom)) !important;
+    width: 44px !important;
+    height: 44px !important;
+  }
+
+  /* --- dock o'zi ----------------------------------------------------- */
+  .mnav-dock {
+    position: fixed;
+    z-index: 9999;
+    left: 50%;
+    bottom: calc(14px + env(safe-area-inset-bottom));
+    transform: translateX(-50%);
+    display: flex;
+    /* pastga tekislash — faol kapsula yuqoriga chiqib turadi */
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 2px;
+    width: min(432px, calc(100% - 22px));
+    box-sizing: border-box;
+    margin: 0;
+    padding: 8px;
+    /* qat'iy balandlik: faol kapsula ramkadan tashqariga chiqib turadi */
+    height: 68px;
+    border-radius: 26px;
+    background:
+      linear-gradient(180deg, rgba(11, 42, 74, .64) 0%, rgba(2, 14, 30, .84) 100%);
+    border: 1px solid rgba(214, 246, 248, .26);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, .30),
+      inset 0 -1px 0 rgba(0, 6, 18, .6),
+      inset 0 0 22px -8px rgba(0, 255, 255, .30),
+      0 0 0 1px rgba(0, 6, 18, .40),
+      0 26px 60px -22px rgba(0, 6, 20, .95),
+      0 0 40px -18px rgba(0, 255, 255, .40);
+    -webkit-backdrop-filter: blur(26px) saturate(185%) brightness(1.07);
+    backdrop-filter: blur(26px) saturate(185%) brightness(1.07);
+    isolation: isolate;
+    overflow: visible;
+    animation: mnavDockIn .7s var(--mnav-ease) both;
+  }
+
+  /* dock ostidagi yumshoq yorug'lik */
+  .mnav-dock::before {
+    content: "";
+    position: absolute;
+    left: 12%;
+    right: 12%;
+    bottom: -18px;
+    height: 26px;
+    border-radius: 50%;
+    background: radial-gradient(ellipse at 50% 0%, rgba(0, 255, 255, .24), transparent 72%);
+    filter: blur(12px);
+    opacity: .55;
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  /* ustki yorug' chiziq */
+  .mnav-dock::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 12%;
+    right: 12%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(0, 255, 255, .70), rgba(170, 240, 209, .45), transparent);
+    border-radius: 26px;
+    pointer-events: none;
+  }
+
+  /* --- dock elementi -------------------------------------------------- */
+  .mnav-dock__item {
+    position: relative;
+    z-index: 1;
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    height: 50px;
+    margin: 0;
+    padding: 0 2px;
+    border: 1px solid transparent;
+    border-radius: 20px;
+    background: transparent;
+    color: rgba(226, 245, 252, .64);
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: color .3s var(--mnav-ease), transform .35s var(--mnav-ease),
+                background .35s var(--mnav-ease), border-color .35s var(--mnav-ease);
+  }
+
+  .mnav-dock__item svg {
+    display: block;
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: width .35s var(--mnav-ease), height .35s var(--mnav-ease),
+                filter .35s var(--mnav-ease);
+  }
+
+  .mnav-dock__label {
+    display: block;
+    max-width: 100%;
+    overflow: hidden;
+    font-size: 9.5px;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: .01em;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    opacity: 0;
+    max-height: 0;
+    transition: opacity .3s var(--mnav-ease), max-height .3s var(--mnav-ease);
+  }
+
+  .mnav-dock__item:active {
+    transform: scale(.9);
+    color: #fff;
+  }
+
+  /* --- faol element: ko'tarilgan shisha kapsula ----------------------- */
+  .mnav-dock__item.is-active {
+    z-index: 2;
+    /* ramkadan tashqariga chiqadi: pastda 50px, tepada 8px chiqib turadi */
+    height: 66px;
+    margin-bottom: 8px;
+    padding: 0 4px;
+    border-radius: 23px;
+    color: var(--mnav-text-hi);
+    background:
+      linear-gradient(158deg,
+        rgba(0, 255, 255, .28) 0%,
+        rgba(26, 193, 221, .16) 44%,
+        rgba(170, 240, 209, .20) 100%);
+    border: 1px solid rgba(0, 255, 255, .48);
+    box-shadow:
+      0 0 0 1px rgba(0, 255, 255, .08),
+      0 12px 30px -8px rgba(0, 255, 255, .50),
+      inset 0 1px 0 rgba(255, 255, 255, .42),
+      inset 0 -10px 18px -10px rgba(170, 240, 209, .70);
+    -webkit-backdrop-filter: blur(10px) saturate(160%);
+    backdrop-filter: blur(10px) saturate(160%);
+    text-shadow: 0 0 10px rgba(0, 255, 255, .32);
+  }
+
+  .mnav-dock__item.is-active svg {
+    width: 23px;
+    height: 23px;
+    filter: drop-shadow(0 0 7px rgba(0, 255, 255, .60));
+  }
+
+  .mnav-dock__item.is-active .mnav-dock__label {
+    opacity: 1;
+    max-height: 14px;
+  }
+
+  /* faol element ustidagi shishasimon yorqin qatlam */
+  .mnav-dock__item.is-active::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    left: 16%;
+    right: 16%;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(234, 254, 255, .55);
+    filter: blur(6px);
+    opacity: .7;
+    pointer-events: none;
+  }
+
+  /* "Ko'proq" — faol sahifa panelda bo'lsa, mayda nuqta */
+  .mnav-dock__more {
+    border-color: transparent;
+  }
+
+  .mnav-dock__more[data-has-active="true"]::after {
+    content: "";
+    position: absolute;
+    top: 9px;
+    right: calc(50% - 15px);
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--mnav-mentol);
+    box-shadow: 0 0 8px rgba(170, 240, 209, .95);
+  }
+
+  /* --- "Ko'proq" paneli (sheet) --------------------------------------- */
+  .mnav-sheet {
+    position: fixed;
+    inset: 0;
+    z-index: 9998;
+    display: block;
+    visibility: hidden;
+    opacity: 0;
+    transition: visibility .35s, opacity .35s var(--mnav-ease);
+  }
+
+  .mnav-sheet[data-open="true"] {
+    visibility: visible;
+    opacity: 1;
+  }
+
+  .mnav-sheet__scrim {
+    position: absolute;
+    inset: 0;
+    background: rgba(2, 10, 24, .52);
+    -webkit-backdrop-filter: blur(7px) saturate(120%);
+    backdrop-filter: blur(7px) saturate(120%);
+  }
+
+  .mnav-sheet__panel {
+    position: absolute;
+    left: 50%;
+    bottom: calc(14px + env(safe-area-inset-bottom));
+    width: min(432px, calc(100% - 22px));
+    box-sizing: border-box;
+    padding: 10px 14px calc(16px + env(safe-area-inset-bottom) * .35);
+    border-radius: 28px;
+    background:
+      linear-gradient(180deg, rgba(12, 44, 78, .96) 0%, rgba(3, 17, 34, .98) 100%);
+    border: 1px solid var(--mnav-line);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, .24),
+      0 0 0 1px rgba(0, 6, 18, .45),
+      0 30px 70px -26px rgba(0, 6, 20, 1);
+    -webkit-backdrop-filter: blur(30px) saturate(185%);
+    backdrop-filter: blur(30px) saturate(185%);
+    transform: translate(-50%, 26px) scale(.97);
+    opacity: 0;
+    transition: transform .42s var(--mnav-ease), opacity .32s var(--mnav-ease);
+  }
+
+  .mnav-sheet[data-open="true"] .mnav-sheet__panel {
+    transform: translate(-50%, 0) scale(1);
+    opacity: 1;
+  }
+
+  .mnav-sheet__handle {
+    width: 44px;
+    height: 4px;
+    margin: 2px auto 12px;
+    border-radius: 4px;
+    background: rgba(214, 246, 248, .30);
+  }
+
+  .mnav-sheet__head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 0 4px 12px;
+  }
+
+  .mnav-sheet__title {
+    margin: 0;
+    font-family: "Unbounded", "Manrope", system-ui, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    color: #eafeff;
+  }
+
+  .mnav-sheet__hint {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    color: rgba(170, 240, 209, .72);
+  }
+
+  .mnav-sheet__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .mnav-sheet__link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 12px 4px 10px;
+    border-radius: 16px;
+    border: 1px solid rgba(214, 246, 248, .09);
+    background: rgba(214, 246, 248, .045);
+    color: rgba(226, 245, 252, .68);
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+    transition: background .25s, border-color .25s, color .25s, transform .25s var(--mnav-ease);
+  }
+
+  .mnav-sheet__link svg {
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .mnav-sheet__link:active {
+    transform: scale(.94);
+  }
+
+  .mnav-sheet__link[aria-current] {
+    color: #eafeff;
+    border-color: rgba(0, 255, 255, .45);
+    background: linear-gradient(158deg, rgba(0, 255, 255, .20), rgba(170, 240, 209, .14));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .28), 0 8px 20px -12px rgba(0, 255, 255, .8);
+  }
+
+  /* panel ochilganda dock yashirinadi.
+     animation:none shart — dock'ning kirish animatsiyasi fill-mode:both
+     bilan opacity'ni ushlab turadi va aks holda bu qoidani yengadi. */
+  body.mnav-sheet-open .mnav-dock {
+    animation: none !important;
+    opacity: 0 !important;
+    transform: translateX(-50%) translateY(16px) scale(.97) !important;
+    pointer-events: none !important;
+  }
+
+  .mnav-dock {
+    transition: opacity .3s var(--mnav-ease), transform .35s var(--mnav-ease);
+  }
+}
+
+/* docking kirish animatsiyasi */
+@keyframes mnavDockIn {
+  from { opacity: 0; transform: translateX(-50%) translateY(30px) scale(.94); }
+  to   { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); }
+}
+
+/* desktopda dock va sheet umuman ko'rinmaydi */
+@media screen and (min-width: 981px) {
+  .mnav-dock,
+  .mnav-sheet {
+    display: none !important;
+  }
+}
+
+/* ---------------------------------------------------------------------
+   4. HARAKAT KAMAYTIRILGAN REJIM
+   --------------------------------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
-  nav.mobile-dock, .mobile-dock__link { animation: none !important; transition: none !important; }
+  .mnav-dock,
+  .mnav-capsule,
+  .mnav-dock__item,
+  .mnav-sheet,
+  .mnav-sheet__panel {
+    animation: none !important;
+    transition: none !important;
+  }
 }
 
-@media screen and (min-width: 761px) {
-  .mobile-dock { display: none !important; }
+/* ---------------------------------------------------------------------
+   5. FOKUS KO'RINISHI
+   --------------------------------------------------------------------- */
+.mnav-dock__item:focus-visible,
+.mnav-sheet__link:focus-visible,
+header .navlinks a:focus-visible {
+  outline: 2px solid var(--mnav-siyan);
+  outline-offset: 2px;
 }
