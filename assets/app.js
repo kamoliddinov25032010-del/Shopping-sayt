@@ -230,14 +230,22 @@ async function copyPhone() {
   catch { toast("Raqam: +998 88 982 22 27"); }
 }
 function openRequest(type = "Yangi loyiha") {
-  $("#modalTitle").textContent = type;
-  $("#modal").classList.add("show");
+  const modal = $("#modal");
+  if (!modal) return;
+  const title = $("#modalTitle");
+  if (title) title.textContent = type;
+  modal.classList.add("show");
   document.body.classList.add("lock");
-  setTimeout(() => $("#requestName").focus(), 150);
+  const nameInput = $("#requestName");
+  setTimeout(() => nameInput?.focus(), 150);
 }
-function closeModal() { $("#modal").classList.remove("show"); document.body.classList.remove("lock"); }
-$("#modal").addEventListener("click", (event) => { if (event.target.id === "modal") closeModal(); });
-$("#modalForm").addEventListener("submit", (event) => {
+function closeModal() {
+  const modal = $("#modal");
+  if (modal) modal.classList.remove("show");
+  document.body.classList.remove("lock");
+}
+$("#modal")?.addEventListener("click", (event) => { if (event.target.id === "modal") closeModal(); });
+$("#modalForm")?.addEventListener("submit", (event) => {
   event.preventDefault();
   const name = $("#requestName").value.trim(), contact = $("#requestContact").value.trim(), details = $("#requestDetails").value.trim();
   if (!name || !contact) { toast("Ism va aloqa ma’lumotlarini kiriting"); return; }
@@ -251,25 +259,32 @@ $("#modalForm").addEventListener("submit", (event) => {
 const viewer = $("#viewer"), frame = $("#embeddedDemoFrame");
 document.addEventListener("click", (event) => {
   const card = event.target.closest(".project-card");
-  if (!card || event.metaKey || event.ctrlKey || event.shiftKey || event.button) return;
+  if (!card || !viewer || !frame || event.metaKey || event.ctrlKey || event.shiftKey || event.button) return;
   event.preventDefault();
   const rect = card.getBoundingClientRect();
   viewer.style.setProperty("--x", (event.clientX || rect.left + rect.width / 2) + "px");
   viewer.style.setProperty("--y", (event.clientY || rect.top + rect.height / 2) + "px");
-  $("#embeddedDemoName").textContent = card.querySelector("h3").textContent;
-  $("#openFull").href = card.href;
+  const nameEl = $("#embeddedDemoName");
+  if (nameEl) nameEl.textContent = card.querySelector("h3").textContent;
+  const fullEl = $("#openFull");
+  if (fullEl) fullEl.href = card.href;
   frame.src = card.href;
   viewer.classList.add("open");
   viewer.inert = false;
   document.body.classList.add("demo-open");
 }, true);
 function closeDemo() {
+  if (!viewer) return;
   viewer.classList.remove("open");
   viewer.inert = true;
   document.body.classList.remove("demo-open");
-  setTimeout(() => { if (!viewer.classList.contains("open")) frame.src = "about:blank"; }, 750);
+  setTimeout(() => { if (!viewer.classList.contains("open") && frame) frame.src = "about:blank"; }, 750);
 }
-addEventListener("keydown", (event) => { if (event.key === "Escape") viewer.classList.contains("open") ? closeDemo() : closeModal(); });
+addEventListener("keydown", (event) => {
+  if (event.key !== "Escape") return;
+  if (viewer && viewer.classList.contains("open")) closeDemo();
+  else closeModal();
+});
 
 /* Portfolio qidiruvi */
 $("#portfolioSearch")?.addEventListener("input", (event) => {
