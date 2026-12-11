@@ -1,0 +1,45 @@
+/* NEON DISTRICT — nightlife: glass panels, violet glow, wide tracking. */
+body{background:radial-gradient(1000px 600px at 50% -20%,color-mix(in srgb,var(--brand) 22%,transparent),transparent 65%),var(--bg)}
+.pnav{height:80px;background:transparent}
+.pnav.scrolled{height:66px;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(20px) saturate(1.5);box-shadow:0 1px 0 var(--line),0 20px 60px -30px var(--brand)}
+.pbrand{font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:15px}
+.pbrand .mark{border-radius:50%;background:linear-gradient(135deg,var(--brand),#c026d3);box-shadow:0 0 26px -4px var(--brand)}
+.pnav-links a{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;opacity:.6}
+.pnav-links a::after{height:1px;bottom:-8px;background:linear-gradient(90deg,var(--brand),#c026d3)}
+.pnav-links a:hover{opacity:1;text-shadow:0 0 18px var(--brand)}
+.btn{border-radius:99px;background:linear-gradient(135deg,var(--brand),#c026d3);box-shadow:0 0 40px -14px var(--brand);font-weight:800;letter-spacing:.04em}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 60px -12px var(--brand)}
+.btn--ghost{background:color-mix(in srgb,#fff 6%,transparent);border:1px solid var(--line);color:var(--ink);box-shadow:none;backdrop-filter:blur(10px)}
+.btn--ghost:hover{background:color-mix(in srgb,#fff 10%,transparent);border-color:var(--brand)}
+.phero{padding:clamp(140px,17vw,220px) 0 clamp(60px,8vw,100px);text-align:center}
+.phero--split{grid-template-columns:1fr;justify-items:center;gap:48px}
+.phero--split>div:first-child{max-width:860px}
+.phero h1{font-size:clamp(42px,7.4vw,100px);font-weight:800;letter-spacing:-.05em;line-height:.98}
+.phero h1 em{font-style:normal;background:linear-gradient(120deg,var(--brand),#c026d3,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.phero .lead{margin-inline:auto}
+.phero-actions{justify-content:center}
+.hero-art{border-radius:26px;min-height:clamp(280px,38vw,480px);width:100%;border:1px solid var(--line);box-shadow:0 0 100px -40px var(--brand)}
+.hero-art img{filter:saturate(1.2) contrast(1.05)}
+.hero-badge{border-radius:16px;background:color-mix(in srgb,var(--bg) 70%,transparent);backdrop-filter:blur(16px);border:1px solid var(--line);left:auto;right:18px;bottom:18px}
+.hero-badge b{background:linear-gradient(120deg,var(--brand),#c026d3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats{background:transparent;border:0;gap:12px}
+.stat{background:color-mix(in srgb,#fff 4%,transparent);border:1px solid var(--line);border-radius:18px;backdrop-filter:blur(12px)}
+.stat b{background:linear-gradient(120deg,var(--brand),#c026d3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{letter-spacing:.14em;font-size:10px}
+.card{border-radius:20px;background:color-mix(in srgb,#fff 4%,transparent);border:1px solid var(--line);backdrop-filter:blur(12px)}
+.card--hover:hover{transform:translateY(-6px);box-shadow:0 0 60px -26px var(--brand);border-color:color-mix(in srgb,var(--brand) 50%,transparent)}
+.icon{border-radius:14px;background:color-mix(in srgb,var(--brand) 16%,transparent);color:#e9d5ff;border:1px solid var(--line)}
+.item{border-radius:16px;background:color-mix(in srgb,#fff 4%,transparent);border:1px solid var(--line);backdrop-filter:blur(10px)}
+.item:hover{border-color:var(--brand);box-shadow:0 0 40px -24px var(--brand)}
+.item img{border-radius:12px}
+.add{border-radius:50%;background:linear-gradient(135deg,var(--brand),#c026d3)}
+.chip{border-radius:99px;background:color-mix(in srgb,#fff 5%,transparent);border:1px solid var(--line);font-weight:700}
+.chip.active{background:linear-gradient(135deg,var(--brand),#c026d3);border-color:transparent}
+.search input{border-radius:99px;background:color-mix(in srgb,#fff 5%,transparent);border:1px solid var(--line)}
+.gal figure{border-radius:18px;border:1px solid var(--line)}
+.acc{border-radius:16px;background:color-mix(in srgb,#fff 4%,transparent);border:1px solid var(--line)}
+.slot{border-radius:12px;background:color-mix(in srgb,#fff 4%,transparent)}
+.pfoot{background:color-mix(in srgb,#fff 3%,transparent);border-top:1px solid var(--line)}
+.backlink{border-radius:99px;background:linear-gradient(135deg,var(--brand),#c026d3);box-shadow:0 0 40px -14px var(--brand)}
+.cart-fab{background:linear-gradient(135deg,var(--brand),#c026d3);box-shadow:0 0 40px -12px var(--brand)}
+@media(max-width:1000px){.stats{grid-template-columns:repeat(2,1fr)}}

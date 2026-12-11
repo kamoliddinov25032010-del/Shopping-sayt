@@ -5,7 +5,7 @@
 <meta name="description" content="Full-stack dasturchi portfolio: loyihalar, ko&#x27;nikmalar, xizmatlar va bog&#x27;lanish.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/pro/kit.css">
+<link rel="stylesheet" href="../assets/pro/kit.css"><link rel="stylesheet" href="../assets/pro/interact.css"><link rel="stylesheet" href="../assets/pro/themes/neon-dasturchi.css">
 <style>:root{--brand:#22d3ee;--on-brand:#04141a;--bg:#050b10;--ink:#e6f7fb;--muted:#8aa9b3;--surface:#0b1620;--line:rgba(34,211,238,.2);--soft:color-mix(in srgb,#22d3ee 12%,transparent);--font:'Inter',sans-serif;--display:'Space Grotesk',sans-serif;--radius:12px;--btn-r:12px;--nav-bg:rgba(5,11,16,.85);--field-bg:#0f1e29}</style>
 </head><body data-pro="neon-dasturchi" data-telegram="Muhammad1y_20">
 <header class="pnav" id="pnav"><div class="wrap">
@@ -119,6 +119,32 @@
 <div class="form-ok">Rahmat! Xabaringiz yuborildi — 24 soat ichida javob beramiz.</div>
 <p class="form-note">Yuborish bilan siz maxfiylik siyosatiga rozilik bildirasiz.</div>
 </form></div></div></div></section>
+<!--interact-section-->
+<section class="sec" id="shell"><div class="wrap">
+<div class="ix-head"><div><div class="eyebrow">Interaktiv</div><h2 class="h2">Menga buyruq bering.</h2>
+<p class="ix-sub">Quyidagi terminalga <code>help</code> yozib ko&#x27;ring &mdash; sahifa ichida haqiqiy javob oladi.</p></div></div>
+<div class="ix-term" data-term>
+<div class="ix-term-bar"><i></i><i></i><i></i><span>visitor@portfolio &mdash; zsh</span></div>
+<div class="ix-term-body" id="termBody"></div>
+<div class="ix-term-input"><span class="p">visitor@pro:~$</span><input type="text" placeholder="help" aria-label="Buyruq kiritish" autocomplete="off"></div>
+</div>
+<p class="ix-note">Mavjud buyruqlar: <b>about</b>, <b>stack</b>, <b>loyiha</b>, <b>aloqa</b>, <b>clear</b>.</p>
+</div></section>
+<script>
+(function(){
+  var body=document.getElementById('termBody'); if(!body) return;
+  var lines=[{p:'$ ',t:'whoami'},{t:'> frontend + backend dasturchi',c:'m'},{p:'$ ',t:'cat skills.json'},{t:'> react, typescript, node, postgres, docker',c:'m'},{p:'$ ',t:'echo "help yozib ko\'ring"',c:'ok'}];
+  var i=0;
+  function next(){ if(i>=lines.length){var c=document.createElement('span');c.className='ix-caret';body.appendChild(c);return;}
+    var l=lines[i],el=document.createElement('div'); if(l.c) el.className=l.c;
+    if(l.p){var p=document.createElement('span');p.className='p';p.textContent=l.p;el.appendChild(p);}
+    var t=document.createElement('span'); el.appendChild(t); body.appendChild(el);
+    var n=0,tm=setInterval(function(){t.textContent=l.t.slice(0,++n); if(n>=l.t.length){clearInterval(tm);i++;setTimeout(next,200);}},16);
+  }
+  next();
+})();
+</script>
+
 <footer class="pfoot"><div class="wrap">
 <div class="pfoot-grid"><div><a class="pbrand" href="#top"><span class="mark">N</span>NEON.DEV</a>
 <p class="small muted" style="margin-top:14px;max-width:30ch">Kod yozaman — muammo hal qilaman.</p></div><div><h4>Portfolio</h4><a href="#gallery">Loyihalar</a><a href="#services">Xizmatlar</a><a href="#pricing">Narxlar</a><a href="#contact">Aloqa</a></div><div><h4>Xizmatlar</h4><a href="#services">Web</a><a href="#services">Backend</a><a href="#services">Mobil</a><a href="#services">DevOps</a></div><div><h4>Ma&#x27;lumot</h4><a href="#faq">Savol-javob</a><a href="#process">Jarayon</a><a href="../portfolio.html">Portfolio</a><a href="#pricing">Narxlar</a></div></div>
@@ -132,5 +158,5 @@
 <button class="btn btn--block" data-checkout>Buyurtma berish</button>
 <p class="form-note" style="text-align:center">Buyurtma Telegram orqali qabul qilinadi</p></div></aside>
 <a class="backlink" href="../portfolio.html">← Portfolio</a>
-<script src="../assets/pro/kit.js"></script>
+<script src="../assets/pro/kit.js"></script><script src="../assets/pro/interact.js" defer></script>
 </body></html>

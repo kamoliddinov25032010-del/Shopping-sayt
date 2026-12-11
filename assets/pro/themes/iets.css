@@ -1,0 +1,38 @@
+/* IELTS — academic: structured bands, left accent bars, tabular numbers. */
+body{background:var(--bg)}
+.pnav{height:78px;border-bottom:1px solid var(--line);background:var(--bg)}
+.pnav.scrolled{height:66px;box-shadow:0 1px 0 var(--line)}
+.pbrand{font-weight:800;letter-spacing:-.01em}
+.pbrand .mark{border-radius:8px;background:var(--brand)}
+.pnav-links a{font-size:13px;font-weight:700;letter-spacing:.01em}
+.btn{border-radius:8px;font-weight:800;letter-spacing:.01em;box-shadow:0 8px 20px -14px color-mix(in srgb,var(--brand) 80%,transparent)}
+.btn:hover{transform:translateY(-1px)}
+.btn--ghost{background:#fff;border:1px solid var(--line);color:var(--ink);box-shadow:none}
+.phero{padding:clamp(120px,14vw,180px) 0 clamp(46px,6vw,80px)}
+.phero--split{grid-template-columns:1.1fr .9fr;gap:clamp(28px,4vw,56px)}
+.phero h1{font-size:clamp(36px,5.4vw,68px);font-weight:800;letter-spacing:-.035em;line-height:1.06}
+.eyebrow{font-size:10.5px;letter-spacing:.2em}
+.eyebrow::before{width:22px;height:2px}
+.hero-art{border-radius:14px;min-height:clamp(280px,36vw,460px);border:1px solid var(--line)}
+.hero-badge{border-radius:10px;border:1px solid var(--line);background:#fff;box-shadow:0 14px 34px -26px #0005}
+.hero-badge b{color:var(--brand);font-variant-numeric:tabular-nums}
+.stats{background:transparent;border:0;gap:12px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;text-align:left;padding:22px 24px;border-left:4px solid var(--brand)}
+.stat b{color:var(--ink);font-variant-numeric:tabular-nums;font-size:clamp(26px,3vw,38px)}
+.stat span{text-transform:none;letter-spacing:.01em;font-size:12px;font-weight:700;color:var(--muted)}
+.card{border-radius:12px;border:1px solid var(--line);background:#fff;border-left:4px solid color-mix(in srgb,var(--brand) 55%,transparent);box-shadow:none}
+.card--hover:hover{transform:translateY(-3px);box-shadow:0 18px 40px -34px #0005;border-left-color:var(--brand)}
+.card h3{font-size:clamp(17px,1.9vw,21px);font-weight:800}
+.icon{border-radius:8px;background:color-mix(in srgb,var(--brand) 10%,#fff);color:var(--brand)}
+.item{border-radius:10px;background:#fff;border:1px solid var(--line)}
+.item img{border-radius:8px}
+.add{border-radius:8px}
+.chip{border-radius:8px;background:#fff;font-weight:700;font-size:12px}
+.chip.active{background:var(--brand)}
+.search input{border-radius:8px;background:#fff}
+.gal figure{border-radius:10px}
+.acc{border-radius:10px;background:#fff}
+.tbl th{letter-spacing:.08em}
+.pfoot{background:#fff;border-top:1px solid var(--line)}
+.backlink{border-radius:8px}
+@media(max-width:760px){.phero--split{grid-template-columns:1fr}}

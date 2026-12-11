@@ -1,0 +1,49 @@
+/* ARCHON — editorial luxury architecture. Hairlines, serif, full-bleed hero. */
+.pnav{height:90px;border-bottom:1px solid var(--line)}
+.pnav.scrolled{height:70px;background:var(--nav-bg);box-shadow:none}
+.pbrand{font-family:var(--display);font-weight:500;letter-spacing:.3em;font-size:14px;text-transform:uppercase}
+.pbrand .mark{background:transparent;color:var(--brand);border:1px solid var(--brand);border-radius:0;font-family:var(--display);font-weight:500;width:34px;height:34px}
+.pnav-links a{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;opacity:.55}
+.pnav-links a::after{height:1px;bottom:-9px}
+.btn{border-radius:0;background:transparent;color:var(--ink);border:1px solid var(--brand);box-shadow:none;text-transform:uppercase;letter-spacing:.18em;font-size:10.5px;font-weight:600;min-height:54px;padding:0 32px}
+.btn:hover{background:var(--brand);color:var(--on-brand);transform:none;box-shadow:none}
+.btn--ghost{border-color:var(--line);color:var(--muted)}
+.btn--ghost:hover{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn--sm{min-height:42px;padding:0 20px;font-size:10px}
+.phero{padding:clamp(150px,18vw,240px) 0 clamp(70px,9vw,120px)}
+.phero--split{grid-template-columns:1fr;position:relative;min-height:min(80vh,760px);align-items:end}
+.phero--split>div:first-child{position:relative;z-index:2;max-width:780px}
+.phero .hero-art{position:absolute;inset:0;min-height:0;border-radius:0;z-index:0}
+.phero .hero-art::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 6%,color-mix(in srgb,var(--bg) 74%,transparent) 44%,transparent 80%)}
+.phero .hero-art img{filter:grayscale(.4) contrast(1.06)}
+.hero-badge{display:none}
+.phero h1{font-size:clamp(44px,7.6vw,108px);font-weight:500;letter-spacing:-.035em;line-height:.97}
+.eyebrow{font-size:10px;letter-spacing:.36em;font-weight:600}
+.eyebrow::before{width:46px;height:1px}
+.stats{background:transparent;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;gap:0}
+.stat{background:transparent;text-align:left;padding:clamp(22px,3vw,38px) 0}
+.stat+.stat{border-left:1px solid var(--line);padding-left:clamp(18px,2.4vw,32px)}
+.stat b{font-weight:500;font-size:clamp(30px,3.6vw,48px)}
+.stat span{letter-spacing:.22em;font-size:9.5px}
+.card{background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:clamp(22px,2.6vw,34px) 0}
+.card--hover:hover{transform:none;box-shadow:none;border-color:var(--brand)}
+.card h3{font-weight:500;font-size:clamp(20px,2.2vw,27px)}
+.icon{background:transparent;border:1px solid var(--line);border-radius:0;color:var(--brand);width:44px;height:44px}
+.g3{gap:0 clamp(24px,4vw,60px)}
+.item{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:18px 0;background:transparent}
+.item:hover{transform:none;border-color:var(--brand)}
+.item img{border-radius:0;width:100px;height:100px;filter:grayscale(.35)}
+.add{border-radius:0;background:transparent;border:1px solid var(--brand);color:var(--brand)}
+.add:hover{background:var(--brand);color:var(--on-brand);transform:none}
+.chip{border-radius:0;text-transform:uppercase;letter-spacing:.16em;font-size:9.5px;font-weight:600;padding:11px 20px}
+.search input{border-radius:0}
+.gal figure{border-radius:0}
+.gal figure:hover img{transform:scale(1.04)}
+.acc{border-radius:0;border:0;border-bottom:1px solid var(--line);background:transparent}
+.pfoot{background:transparent;border-top:1px solid var(--line)}
+.pfoot h4{letter-spacing:.26em;font-size:9.5px}
+.backlink{border-radius:0;background:transparent;color:var(--brand);border:1px solid var(--brand);box-shadow:none}
+.backlink:hover{background:var(--brand);color:var(--on-brand)}
+.cart-fab{border-radius:0}
+.drawer{border-left:1px solid var(--line)}
+@media(max-width:760px){.phero--split{min-height:auto}.phero .hero-art{position:relative;min-height:300px;margin-top:32px}.phero .hero-art::after{background:linear-gradient(0deg,var(--bg),transparent 60%)}}

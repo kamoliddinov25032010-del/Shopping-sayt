@@ -11,6 +11,105 @@
 <article class="job" data-title="mijozlar bilan ishlash mutaxassisi" data-type="Gibrid" data-level="Junior"><div class="job-top"><span class="eyebrow" style="color:#658d42">Mijozlar xizmati</span><span class="salary">4–6 mln so‘m</span></div><h3>Mijozlar bilan ishlash mutaxassisi</h3><div class="company">Yaqin Service · Toshkent</div><div class="chips"><span>Gibrid</span><span>Junior</span><span>CRM / Muloqot</span></div><div class="job-foot"><small class="company">Smenali</small><button class="textbtn save" data-id="support">☆ Saqlash</button></div></article>
 </div><div class="empty" id="empty">Bu filtr bo‘yicha vakansiya topilmadi. Boshqa so‘z yoki ish turini tanlang.</div></div></section>
 <section class="section career" id="how"><div class="wrap"><div class="section-head"><div><span class="eyebrow" style="color:#5c813e">Platforma qanday ishlaydi</span><h2>Qisqa yo‘l. Aniq qadamlar.</h2></div></div><div class="career-grid"><div><h3>01 — Qidiring</h3><p class="sub">Lavozim, yo‘nalish va tajriba bo‘yicha mos vakansiyani toping. Saqlash orqali keyinroq qaytishingiz mumkin.</p><h3>02 — Mosligini tekshiring</h3><p class="sub">Talablar va ish shartlarini diqqat bilan o‘qing. Rezyumengizni lavozimga moslab tayyorlang.</p><h3>03 — Ariza matnini yarating</h3><p class="sub">Formani to‘ldiring. Platforma ariza matnini tayyorlaydi va uni nusxalash imkonini beradi.</p></div><aside class="saved"><h3>Saqlangan vakansiyalar</h3><p class="sub">Siz tanlagan ishlar ushbu brauzerda saqlanadi.</p><div id="savedList" class="saved-list"><span class="form-note">Hozircha saqlangan vakansiya yo‘q.</span></div></aside></div></div></section>
-<section class="section" id="career"><div class="wrap career-grid"><div><span class="eyebrow" style="color:#5c813e">Keyingi qadam</span><h2>O‘zingizni tanishtiring.</h2><p class="sub">Ma’lumotlarni kiriting — KASB HUB siz uchun tartibli ariza matnini tayyorlaydi. Tayyor matnni nusxalab, ish beruvchiga o‘zingiz yuborasiz.</p><p class="form-note">Maxfiylik: ma’lumotlar ushbu sahifaning serveriga yuborilmaydi va brauzerda saqlanmaydi. Matn faqat sizning qurilmangizda yaratiladi.</p></div><form class="career-card" id="apply"><div class="field"><label for="name">Ism familiya</label><input id="name" required placeholder="Ism Familiya"></div><div class="field"><label for="role">Qiziqqan lavozim</label><input id="role" required placeholder="Masalan, Frontend Developer"></div><div class="field"><label for="experience">Tajriba</label><select id="experience"><option>Yangi boshlovchi</option><option>1–2 yil</option><option>3–5 yil</option><option>5+ yil</option></select></div><div class="field"><label for="contact">Aloqa (telefon yoki email)</label><input id="contact" required placeholder="+998 ... yoki email"></div><div class="field"><label for="about">Qisqacha o‘zingiz haqingizda</label><textarea id="about" placeholder="Ko‘nikmalar, portfolio havolasi, maqsad..."></textarea></div><button class="btn" type="submit">Ariza matnini tayyorlash</button><div class="result" id="result" role="status"></div><p class="form-note">Bu forma ariza matnini tayyorlaydi; ishga joylashishni kafolatlamaydi.</p></form></div></section></main><footer class="footer"><div class="wrap footer-row"><b>KASB HUB · Karyera imkoniyatlari</b><span>Mustaqil portfolio loyihasi · 2026</span><a href="../portfolio.html">← Portfolio</a></div></footer><a class="back" href="../portfolio.html">Portfolio ↗</a><script>
+<section class="section" id="career"><div class="wrap career-grid"><div><span class="eyebrow" style="color:#5c813e">Keyingi qadam</span><h2>O‘zingizni tanishtiring.</h2><p class="sub">Ma’lumotlarni kiriting — KASB HUB siz uchun tartibli ariza matnini tayyorlaydi. Tayyor matnni nusxalab, ish beruvchiga o‘zingiz yuborasiz.</p><p class="form-note">Maxfiylik: ma’lumotlar ushbu sahifaning serveriga yuborilmaydi va brauzerda saqlanmaydi. Matn faqat sizning qurilmangizda yaratiladi.</p></div><form class="career-card" id="apply"><div class="field"><label for="name">Ism familiya</label><input id="name" required placeholder="Ism Familiya"></div><div class="field"><label for="role">Qiziqqan lavozim</label><input id="role" required placeholder="Masalan, Frontend Developer"></div><div class="field"><label for="experience">Tajriba</label><select id="experience"><option>Yangi boshlovchi</option><option>1–2 yil</option><option>3–5 yil</option><option>5+ yil</option></select></div><div class="field"><label for="contact">Aloqa (telefon yoki email)</label><input id="contact" required placeholder="+998 ... yoki email"></div><div class="field"><label for="about">Qisqacha o‘zingiz haqingizda</label><textarea id="about" placeholder="Ko‘nikmalar, portfolio havolasi, maqsad..."></textarea></div><button class="btn" type="submit">Ariza matnini tayyorlash</button><div class="result" id="result" role="status"></div><p class="form-note">Bu forma ariza matnini tayyorlaydi; ishga joylashishni kafolatlamaydi.</p></form></div></section><!--interact-section-->
+<style>
+/* KASB HUB — career path wizard (o'z uslubi: lime + dark green, Space Grotesk) */
+.kw{padding:76px 0;background:#eef3e8}
+.kw-box{max-width:760px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(24px,3.4vw,40px)}
+.kw-dots{display:flex;gap:7px;margin-bottom:26px}
+.kw-dot{flex:1;height:4px;border-radius:99px;background:#e2e8dd;transition:background .35s}
+.kw-dot.on{background:#477a2a}
+.kw-step{display:none;animation:kwIn .4s ease}
+.kw-step.on{display:block}
+@keyframes kwIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.kw-step h3{font:600 20px 'Space Grotesk';letter-spacing:-.6px;margin:0 0 6px}
+.kw-step p.s{color:var(--muted);font-size:13px;margin:0 0 18px;line-height:1.7}
+.kw-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.kw-c{padding:17px 16px;border:1.5px solid var(--line);border-radius:13px;background:#fbfcf9;text-align:left;cursor:pointer;font:700 14px 'DM Sans';color:var(--ink);transition:.2s;display:flex;flex-direction:column;gap:5px}
+.kw-c small{font-weight:500;color:var(--muted);font-size:11.5px}
+.kw-c:hover{border-color:#8fc25a;transform:translateY(-2px);box-shadow:0 12px 26px #172d2014}
+.kw-c.on{border-color:#477a2a;background:#f2f8ea;box-shadow:0 0 0 3px #b8f36b40}
+.kw-res{display:none;margin-top:20px;padding:22px;border-radius:14px;background:linear-gradient(135deg,#102b25,#1d4536);color:#e8f2e6;line-height:1.85;font-size:13.5px}
+.kw-res.on{display:block;animation:kwIn .4s ease}
+.kw-res b{color:#b8f36b}
+.kw-res .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.kw-res .tags span{background:#b8f36b22;color:#b8f36b;padding:5px 11px;border-radius:99px;font-size:11px;font-weight:700}
+.kw-nav{display:flex;justify-content:space-between;align-items:center;margin-top:24px;gap:12px}
+.kw-back{background:none;border:0;color:var(--muted);font-weight:700;font-size:13px;cursor:pointer;padding:12px 2px}
+.kw-back:hover{color:var(--ink)}
+.kw-next{border:0;border-radius:9px;padding:14px 24px;background:#b8f36b;color:#102b25;font-weight:800;cursor:pointer;font-size:14px;transition:.2s}
+.kw-next:hover{background:#a5e356;transform:translateY(-1px);box-shadow:0 10px 24px #477a2a33}
+@media(max-width:600px){.kw-dots{margin-bottom:20px}}
+</style>
+<section class="kw" id="path"><div class="wrap"><div class="section-head" style="margin-bottom:22px"><div>
+<span class="eyebrow" style="color:#5c813e">Karyera yo&#x27;li</span><h2 style="margin:8px 0 0">3 qadamda yo&#x27;nalishni tanlang.</h2>
+</div></div>
+<div class="kw-box" id="kwBox">
+<div class="kw-dots"><span class="kw-dot on"></span><span class="kw-dot"></span><span class="kw-dot"></span><span class="kw-dot"></span></div>
+<div class="kw-step on"><h3>01 &mdash; Sohani tanlang</h3><p class="s">Qaysi yo&#x27;nalish sizga yaqinroq?</p>
+<div class="kw-grid">
+<button class="kw-c" data-k="Soha" data-v="IT / Dasturlash">IT / Dasturlash<small>kod, mahsulot, API</small></button>
+<button class="kw-c" data-k="Soha" data-v="Dizayn">Dizayn<small>UI, brend, grafik</small></button>
+<button class="kw-c" data-k="Soha" data-v="Marketing">Marketing<small>SMM, kontent, analitika</small></button>
+<button class="kw-c" data-k="Soha" data-v="Savdo">Savdo<small>B2B, mijoz, CRM</small></button>
+</div></div>
+<div class="kw-step"><h3>02 &mdash; Tajribangiz</h3><p class="s">Hozirgi darajangiz qanday?</p>
+<div class="kw-grid">
+<button class="kw-c" data-k="Tajriba" data-v="Yangi boshlovchi">Yangi boshlovchi<small>0&ndash;1 yil</small></button>
+<button class="kw-c" data-k="Tajriba" data-v="Junior">Junior<small>1&ndash;2 yil</small></button>
+<button class="kw-c" data-k="Tajriba" data-v="Middle">Middle<small>2&ndash;5 yil</small></button>
+<button class="kw-c" data-k="Tajriba" data-v="Senior">Senior<small>5+ yil</small></button>
+</div></div>
+<div class="kw-step"><h3>03 &mdash; Ish turi</h3><p class="s">Qanday formatda ishlashni xohlaysiz?</p>
+<div class="kw-grid">
+<button class="kw-c" data-k="Format" data-v="Ofis">Ofis<small>jamoa bilan yonma-yon</small></button>
+<button class="kw-c" data-k="Format" data-v="Masofaviy">Masofaviy<small>istalgan joydan</small></button>
+<button class="kw-c" data-k="Format" data-v="Gibrid">Gibrid<small>aralash</small></button>
+</div></div>
+<div class="kw-step"><h3>04 &mdash; Maqsad</h3><p class="s">6 oydan keyin nimaga erishmoqchisiz?</p>
+<div class="kw-grid">
+<button class="kw-c" data-k="Maqsad" data-v="Birinchi ish">Birinchi ish<small>junior lavozim</small></button>
+<button class="kw-c" data-k="Maqsad" data-v="Lavozim o'sishi">Lavozim o&#x27;sishi<small>middle / senior</small></button>
+<button class="kw-c" data-k="Maqsad" data-v="Maosh o'sishi">Maosh o&#x27;sishi<small>+30% va undan ko&#x27;p</small></button>
+</div></div>
+<div class="kw-res" id="kwRes"></div>
+<div class="kw-nav"><button class="kw-back" id="kwBack">&larr; Orqaga</button><button class="kw-next" id="kwNext">Davom etish</button></div>
+</div></div></section>
+<script>
+(function(){
+  var box=document.getElementById('kwBox'); if(!box) return;
+  var steps=[].slice.call(box.querySelectorAll('.kw-step')), dots=[].slice.call(box.querySelectorAll('.kw-dot'));
+  var res=document.getElementById('kwRes'), back=document.getElementById('kwBack'), next=document.getElementById('kwNext');
+  var i=0, st={};
+  function paint(){ steps.forEach(function(s,n){s.classList.toggle('on',n===i)}); dots.forEach(function(d,n){d.classList.toggle('on',n<=i)}); back.style.visibility=i===0?'hidden':'visible'; next.textContent = i===steps.length-1 ? 'Natijani ko\u2018rish' : 'Davom etish'; }
+  [].slice.call(box.querySelectorAll('.kw-c')).forEach(function(c){
+    c.addEventListener('click', function(){
+      var g=c.parentNode; [].slice.call(g.children).forEach(function(x){x.classList.remove('on')});
+      c.classList.add('on'); st[c.dataset.k]=c.dataset.v; if(st.Maqsad) build();
+    });
+  });
+  function build(){
+    if(!st.Soha) return;
+    var tags=[st.Tajriba,st.Format,st.Maqsad].filter(Boolean);
+    var plan={ 'IT / Dasturlash':['JavaScript asoslari + 1 framework','2 ta portfolio loyiha (GitHub)','Algoritm va SQL mashqlari','Junior vakansiyalarga 20+ ariza'],
+      'Dizayn':['Figma + tipografiya asoslari','3 ta keys-study','Behance / Dribbble portfolio','Studiya va freelance mijozlar'],
+      'Marketing':['Analitika: GA4 + metrika','1 real kampaniya (o\u2018z loyihangiz)','Kontent kalendari + A/B test','Agentlik yoki brend ichida ish'],
+      'Savdo':['CRM tizimini o\u2018rganish','Skript va e\u2019tirozlar bilan ishlash','Haftalik konversiya tahlili','B2B mijozlar bazasini yig\u2018ish'] }[st.Soha] || [];
+    var salary={'Yangi boshlovchi':'4\u20136 mln','Junior':'6\u201310 mln','Middle':'10\u201318 mln','Senior':'18\u201330 mln'}[st.Tajriba]||'kelishiladi';
+    res.innerHTML='<b>'+st.Soha+' bo\u2018yicha reja</b><br>Kutilayotgan boshlang\u2018ich maosh: <b>'+salary+'</b> so\u2018m'+
+      '<br><br>Keyingi 6 oy uchun tavsiya:<ul style="margin:8px 0 0 18px;padding:0">'+plan.map(function(p){return '<li>'+p+'</li>'}).join('')+'</ul>'+
+      '<div class="tags">'+tags.map(function(t){return '<span>'+t+'</span>'}).join('')+'</div>';
+    res.classList.add('on');
+  }
+  next.addEventListener('click', function(){
+    if(i<steps.length-1){ i++; paint(); if(i===steps.length-1) build(); }
+    else { res.classList.add('on'); res.scrollIntoView({behavior:'smooth',block:'center'}); }
+  });
+  back.addEventListener('click', function(){ if(i>0){i--;paint();} });
+  paint();
+})();
+</script>
+
+</main><footer class="footer"><div class="wrap footer-row"><b>KASB HUB · Karyera imkoniyatlari</b><span>Mustaqil portfolio loyihasi · 2026</span><a href="../portfolio.html">← Portfolio</a></div></footer><a class="back" href="../portfolio.html">Portfolio ↗</a><script>
 (()=>{const $=s=>document.querySelector(s),cards=[...document.querySelectorAll('.job')],savedKey='kasbhub_saved_v1';let saved=[];try{saved=JSON.parse(localStorage.getItem(savedKey)||'[]')}catch(e){};function render(){let q=$('#q').value.toLowerCase(),t=$('#type').value,l=$('#level').value,n=0;cards.forEach(c=>{let ok=c.dataset.title.includes(q)&&(t==='all'||c.dataset.type===t)&&(l==='all'||c.dataset.level===l);c.hidden=!ok;if(ok)n++});$('#jobCount').textContent=n+' ta vakansiya';$('#empty').classList.toggle('show',!n)}$('#q').addEventListener('input',render);$('#type').addEventListener('change',render);$('#level').addEventListener('change',render);function saveRender(){cards.forEach(c=>{let b=c.querySelector('.save'),on=saved.includes(b.dataset.id);b.textContent=on?'★ Saqlangan':'☆ Saqlash'});let items=saved.map(id=>{let c=cards.find(x=>x.querySelector('.save').dataset.id===id);return c?'<div class="saved-item"><b>'+c.querySelector('h3').textContent+'</b><button class="textbtn" data-remove="'+id+'">Olib tashlash</button></div>':''}).join('');$('#savedList').innerHTML=items||'<span class="form-note">Hozircha saqlangan vakansiya yo‘q.</span>';try{localStorage.setItem(savedKey,JSON.stringify(saved))}catch(e){}}document.addEventListener('click',e=>{let b=e.target.closest('.save,[data-remove]');if(!b)return;let id=b.dataset.id||b.dataset.remove;saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];saveRender()});$('#apply').addEventListener('submit',e=>{e.preventDefault();let text='KASB HUB — ISHGA ARIZA\nIsm: '+$('#name').value+'\nLavozim: '+$('#role').value+'\nTajriba: '+$('#experience').value+'\nAloqa: '+$('#contact').value+'\nQo‘shimcha: '+$('#about').value;let box=$('#result');box.innerHTML='<b>Ariza matni tayyor.</b><p>Uni nusxalab, ish beruvchiga o‘zingiz yuborishingiz mumkin.</p><button type="button" class="btn" id="copy">Matnni nusxalash</button>';$('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(text);$('#copy').textContent='Nusxalandi ✓'}catch(err){box.insertAdjacentText('beforeend',' Nusxalash uchun brauzer ruxsatini yoqing.')}});box.classList.add('show')});saveRender();render()})();
 </script></body></html>

@@ -5,7 +5,7 @@
 <meta name="description" content="Premium avtomobil parvarishi: detailing, keramika qoplama, polirovka va to&#x27;liq servis.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/pro/kit.css">
+<link rel="stylesheet" href="../assets/pro/kit.css"><link rel="stylesheet" href="../assets/pro/interact.css"><link rel="stylesheet" href="../assets/pro/themes/velocity.css">
 <style>:root{--brand:#1d4ed8;--on-brand:#fff;--bg:#f6f8fc;--ink:#0b1220;--muted:#5b6b85;--surface:#ffffff;--line:rgba(29,78,216,.14);--soft:color-mix(in srgb,#1d4ed8 12%,transparent);--font:'Inter',sans-serif;--display:'Space Grotesk',sans-serif;--radius:14px;--btn-r:12px;--nav-bg:rgba(246,248,252,.9);--field-bg:#fff}</style>
 </head><body data-pro="velocity" data-telegram="Muhammad1y_20">
 <header class="pnav" id="pnav"><div class="wrap">
@@ -136,6 +136,29 @@
 <div class="form-ok">Rahmat! Xabaringiz yuborildi — 24 soat ichida javob beramiz.</div>
 <p class="form-note">Yuborish bilan siz maxfiylik siyosatiga rozilik bildirasiz.</div>
 </form></div></div></div></section>
+<!--interact-section-->
+<section class="sec" id="shipcalc"><div class="wrap">
+<div class="ix-head"><div><div class="eyebrow">Yetkazish</div><h2 class="h2">Narxni oldindan biling.</h2>
+<p class="ix-sub">Masofa va yuk hajmini belgilang &mdash; taxminiy yetkazish narxi darhol hisoblanadi.</p></div></div>
+<div class="ix-calc" data-calc>
+<div>
+<div class="ix-field"><label for="ve-km">Masofa <b data-for="ve-km">120</b> km</label>
+<input class="ix-range" id="ve-km" type="range" min="5" max="900" step="5" value="120" data-per="4200" aria-label="Masofa"></div>
+<div class="ix-field"><label for="ve-kg">Yuk og&#x27;irligi <b data-for="ve-kg">40</b> kg</label>
+<input class="ix-range" id="ve-kg" type="range" min="1" max="500" step="1" value="40" data-per="2800" aria-label="Yuk og'irligi"></div>
+<div class="ix-field"><label>Qo&#x27;shimcha</label>
+<div class="ix-opts" data-multi="1">
+<button type="button" class="ix-opt" data-price="180000">Ekspress (24 soat)</button>
+<button type="button" class="ix-opt" data-price="95000">Sug&#x27;urta</button>
+<button type="button" class="ix-opt" data-price="140000">Yuklash / tushirish</button>
+</div></div>
+<p class="ix-note">Taxminiy narx. Aniq tarif yuk turi, marshrut va mavsumga qarab belgilanadi.</p>
+</div>
+<div class="ix-out"><div class="lbl">Taxminiy narx</div><div class="num" data-calc-out>0 so&#x27;m</div>
+<div class="hint">30 kg gacha &mdash; standart tarif</div>
+<a class="btn btn--block" href="#contact" style="margin-top:18px">Buyurtma berish</a></div>
+</div></div></section>
+
 <footer class="pfoot"><div class="wrap">
 <div class="pfoot-grid"><div><a class="pbrand" href="#top"><span class="mark">V</span>VELOCITY</a>
 <p class="small muted" style="margin-top:14px;max-width:30ch">Avtomobilingiz — sizning vizit kartangiz. Biz uni mukammal qilamiz.</p></div><div><h4>Studiya</h4><a href="#services">Xizmatlar</a><a href="#pricing">Narxlar</a><a href="#gallery">Galereya</a><a href="#contact">Aloqa</a></div><div><h4>Xizmatlar</h4><a href="#services">Keramika</a><a href="#services">Polirovka</a><a href="#services">PPF</a><a href="#services">Diagnostika</a></div><div><h4>Ma&#x27;lumot</h4><a href="#faq">Savol-javob</a><a href="#booking">Navbat</a><a href="../portfolio.html">Portfolio</a><a href="#faq">Kafolat</a></div></div>
@@ -149,5 +172,5 @@
 <button class="btn btn--block" data-checkout>Buyurtma berish</button>
 <p class="form-note" style="text-align:center">Buyurtma Telegram orqali qabul qilinadi</p></div></aside>
 <a class="backlink" href="../portfolio.html">← Portfolio</a>
-<script src="../assets/pro/kit.js"></script>
+<script src="../assets/pro/kit.js"></script><script src="../assets/pro/interact.js" defer></script>
 </body></html>

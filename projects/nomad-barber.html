@@ -5,7 +5,7 @@
 <meta name="description" content="Premium barber studio: soch kesish, soqol dizayni, royal shave. Onlayn bron.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/pro/kit.css">
+<link rel="stylesheet" href="../assets/pro/kit.css"><link rel="stylesheet" href="../assets/pro/interact.css"><link rel="stylesheet" href="../assets/pro/themes/nomad-barber.css">
 <style>:root{--brand:#d6ad60;--on-brand:#11100e;--bg:#f4f0e8;--ink:#11100e;--muted:#6b6459;--surface:#ffffff;--line:rgba(214,173,96,.3);--soft:color-mix(in srgb,#d6ad60 12%,transparent);--font:'Manrope',sans-serif;--display:'Oswald',sans-serif;--radius:2px;--btn-r:0px;--nav-bg:rgba(244,240,232,.9);--field-bg:#fff}</style>
 </head><body data-pro="nomad-barber" data-telegram="Muhammad1y_20">
 <header class="pnav" id="pnav"><div class="wrap">
@@ -136,6 +136,33 @@
 <div class="form-ok">Rahmat! Xabaringiz yuborildi — 24 soat ichida javob beramiz.</div>
 <p class="form-note">Yuborish bilan siz maxfiylik siyosatiga rozilik bildirasiz.</div>
 </form></div></div></div></section>
+<!--interact-section-->
+<section class="sec" id="book"><div class="wrap">
+<div class="ix-head"><div><div class="eyebrow">Navbat</div><h2 class="h2">Kreslo tayyor.</h2>
+<p class="ix-sub">Kun va vaqtni tanlang &mdash; xizmat narxi darhol ko&#x27;rinadi. Juma va shanba kunlari ustama mavjud.</p></div></div>
+<div class="ix-panel" data-booking data-booking-price="90000">
+<div class="ix-days">
+<button class="ix-day" data-mult="1"><span>Dush</span><b>14</b></button>
+<button class="ix-day" data-mult="1"><span>Sesh</span><b>15</b></button>
+<button class="ix-day" data-mult="1"><span>Chor</span><b>16</b></button>
+<button class="ix-day" data-mult="1"><span>Pay</span><b>17</b></button>
+<button class="ix-day" data-mult="1.25"><span>Jum</span><b>18</b></button>
+<button class="ix-day" data-mult="1.25"><span>Shan</span><b>19</b></button>
+<button class="ix-day" data-mult="1"><span>Yak</span><b>20</b></button>
+</div>
+<div class="slots">
+<button class="slot" type="button">10:00</button><button class="slot" type="button">11:00</button>
+<button class="slot" type="button" disabled>12:00</button><button class="slot" type="button">13:00</button>
+<button class="slot" type="button">14:00</button><button class="slot" type="button">15:00</button>
+<button class="slot" type="button" disabled>16:00</button><button class="slot" type="button">17:00</button>
+<button class="slot" type="button">18:00</button><button class="slot" type="button">19:00</button>
+</div>
+<div class="ix-total"><span class="muted small">Tanlangan vaqt uchun xizmat narxi</span><b data-book-total>0 so&#x27;m</b></div>
+<div class="row" style="margin-top:16px"><button class="btn" type="button" data-modal-open="bookModal">Navbatni band qilish</button>
+<a class="btn btn--ghost" href="#contact">Uyga chaqirish</a></div>
+<p class="ix-note">Chizilgan vaqtlar band. Narx soch olish uchun; soqol va bolalar tarifi alohida.</p>
+</div></div></section>
+
 <footer class="pfoot"><div class="wrap">
 <div class="pfoot-grid"><div><a class="pbrand" href="#top"><span class="mark">N</span>NOMAD</a>
 <p class="small muted" style="margin-top:14px;max-width:30ch">Uslub. An&#x27;anaga intilgan.</p></div><div><h4>Studio</h4><a href="#services">Xizmatlar</a><a href="#pricing">Narxlar</a><a href="#gallery">Galereya</a><a href="#contact">Aloqa</a></div><div><h4>Xizmatlar</h4><a href="#services">Kesish</a><a href="#services">Soqol</a><a href="#services">Royal shave</a><a href="#services">Parvarish</a></div><div><h4>Ma&#x27;lumot</h4><a href="#faq">Savol-javob</a><a href="#booking">Bron</a><a href="../portfolio.html">Portfolio</a><a href="#contact">Manzil</a></div></div>
@@ -149,5 +176,5 @@
 <button class="btn btn--block" data-checkout>Buyurtma berish</button>
 <p class="form-note" style="text-align:center">Buyurtma Telegram orqali qabul qilinadi</p></div></aside>
 <a class="backlink" href="../portfolio.html">← Portfolio</a>
-<script src="../assets/pro/kit.js"></script>
+<script src="../assets/pro/kit.js"></script><script src="../assets/pro/interact.js" defer></script>
 </body></html>

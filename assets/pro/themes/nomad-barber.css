@@ -1,0 +1,49 @@
+/* NOMAD BARBER — vintage barbershop: cream paper, gold rules, condensed caps. */
+body{background:var(--bg)}
+.pnav{height:88px;border-bottom:1px solid var(--line);background:var(--bg)}
+.pnav.scrolled{height:70px;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+.pbrand{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:19px}
+.pbrand .mark{border-radius:50%;background:var(--brand);color:var(--on-brand);font-family:var(--display);border:2px solid var(--ink)}
+.pnav-links a{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;opacity:.7}
+.pnav-links a::after{height:1px;bottom:-7px}
+.btn{border-radius:0;background:var(--ink);color:var(--bg);border:1px solid var(--ink);box-shadow:none;text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:700;min-height:52px;padding:0 30px}
+.btn:hover{background:var(--brand);color:var(--on-brand);border-color:var(--brand);transform:none;box-shadow:none}
+.btn--ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn--ghost:hover{background:var(--ink);color:var(--bg)}
+.phero{padding:clamp(130px,15vw,200px) 0 clamp(56px,7vw,96px)}
+.phero--split{grid-template-columns:1.05fr .95fr;gap:clamp(28px,4vw,56px)}
+.phero h1{font-family:var(--display);font-size:clamp(44px,7.4vw,104px);font-weight:600;text-transform:uppercase;line-height:.9;letter-spacing:-.01em}
+.phero h1 em{font-style:normal;color:var(--brand)}
+.eyebrow{font-size:10px;letter-spacing:.34em;font-weight:700}
+.eyebrow::before{width:40px;height:1px}
+.hero-art{border-radius:0;min-height:clamp(300px,40vw,520px);border:1px solid var(--ink);padding:10px;background:var(--surface)}
+.hero-art img{border-radius:0;filter:sepia(.18) contrast(1.05)}
+.hero-badge{border-radius:0;border:1px solid var(--ink);background:var(--brand);color:var(--on-brand);box-shadow:none}
+.hero-badge b{font-family:var(--display);font-weight:600}
+.hero-badge span{color:color-mix(in srgb,var(--on-brand) 70%,transparent)}
+.stats{background:transparent;border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);border-radius:0;gap:0}
+.stat{background:transparent;text-align:center;padding:clamp(20px,2.6vw,32px) 10px}
+.stat+.stat{border-left:1px solid var(--line)}
+.stat b{font-family:var(--display);font-weight:600;color:var(--ink)}
+.stat span{letter-spacing:.2em;font-size:9.5px;font-weight:700}
+.card{border-radius:0;border:1px solid var(--line);background:var(--surface);box-shadow:none}
+.card--hover:hover{transform:none;box-shadow:0 14px 30px -26px #0006;border-color:var(--brand)}
+.card h3{font-family:var(--display);text-transform:uppercase;font-weight:600;letter-spacing:.02em}
+.icon{border-radius:50%;background:transparent;border:1px solid var(--brand);color:var(--brand)}
+.item{border-radius:0;border:1px solid var(--line);background:var(--surface)}
+.item:hover{transform:none;border-color:var(--brand)}
+.item img{border-radius:0;filter:sepia(.15)}
+.add{border-radius:0;background:var(--ink);color:var(--bg)}
+.add:hover{background:var(--brand);color:var(--on-brand);transform:none}
+.chip{border-radius:0;text-transform:uppercase;letter-spacing:.14em;font-size:9.5px;font-weight:700;padding:11px 18px}
+.search input{border-radius:0}
+.gal figure{border-radius:0;border:1px solid var(--line)}
+.acc{border-radius:0;background:var(--surface)}
+.slot{border-radius:0}
+.pfoot{background:var(--surface);border-top:1px solid var(--ink)}
+.pfoot h4{letter-spacing:.24em;font-size:9.5px}
+.backlink{border-radius:0;background:var(--ink);color:var(--bg);box-shadow:none}
+.backlink:hover{background:var(--brand);color:var(--on-brand)}
+.cart-fab{border-radius:0;background:var(--ink);color:var(--bg)}
+@media(max-width:1000px){.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0}}
+@media(max-width:760px){.phero--split{grid-template-columns:1fr}}

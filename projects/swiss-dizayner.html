@@ -5,7 +5,7 @@
 <meta name="description" content="Brend identifikatsiyasi, UI/UX va grafik dizayn. Minimal, aniq, funksional.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/pro/kit.css">
+<link rel="stylesheet" href="../assets/pro/kit.css"><link rel="stylesheet" href="../assets/pro/interact.css"><link rel="stylesheet" href="../assets/pro/themes/swiss-dizayner.css">
 <style>:root{--brand:#111111;--on-brand:#fff;--bg:#fafafa;--ink:#0a0a0a;--muted:#6b6b6b;--surface:#ffffff;--line:rgba(0,0,0,.12);--soft:color-mix(in srgb,#111111 12%,transparent);--font:'Inter',sans-serif;--display:'Space Grotesk',sans-serif;--radius:0px;--btn-r:0px;--nav-bg:rgba(250,250,250,.9);--field-bg:#fff}</style>
 </head><body data-pro="swiss-dizayner" data-telegram="Muhammad1y_20">
 <header class="pnav" id="pnav"><div class="wrap">
@@ -119,6 +119,24 @@
 <div class="form-ok">Rahmat! Xabaringiz yuborildi — 24 soat ichida javob beramiz.</div>
 <p class="form-note">Yuborish bilan siz maxfiylik siyosatiga rozilik bildirasiz.</div>
 </form></div></div></div></section>
+<!--interact-section-->
+<section class="sec" id="play"><div class="wrap">
+<div class="ix-head"><div><div class="eyebrow">Playground</div><h2 class="h2">Tipografiyani sinab ko&#x27;ring.</h2>
+<p class="ix-sub">Burchak, og&#x27;irlik va harf orasini o&#x27;zgartiring &mdash; natija darhol ko&#x27;rinadi.</p></div></div>
+<div class="ix-play" data-play>
+<div class="ix-sample"><h3>Shakl harfdir</h3>
+<p>Tipografiya &mdash; bu jim ovoz. Bo&#x27;shliq, ritm va tarozi birgalikda ma&#x27;no beradi.</p></div>
+<div>
+<div class="ix-toggle"><label for="sw-r">Burchak <b data-play-size>0px</b></label>
+<input class="ix-range" id="sw-r" type="range" min="0" max="40" value="0" data-play-radius aria-label="Burchak radiusi"></div>
+<div class="ix-toggle"><label for="sw-w">Og&#x27;irlik</label>
+<input class="ix-range" id="sw-w" type="range" min="300" max="900" step="100" value="800" data-play-weight aria-label="Shrift og'irligi"></div>
+<div class="ix-toggle"><label for="sw-t">Harf orasi <b data-play-trackout>0.00em</b></label>
+<input class="ix-range" id="sw-t" type="range" min="-8" max="12" value="-5" data-play-track aria-label="Harf orasi"></div>
+<div class="ix-toggle"><label>Inversiya</label><button type="button" class="ix-opt" data-play-invert>Qora fon</button></div>
+</div>
+</div></div></section>
+
 <footer class="pfoot"><div class="wrap">
 <div class="pfoot-grid"><div><a class="pbrand" href="#top"><span class="mark">S</span>SWISS</a>
 <p class="small muted" style="margin-top:14px;max-width:30ch">Kamroq, lekin yaxshiroq. Har bir piksel o&#x27;ylangan.</p></div><div><h4>Portfolio</h4><a href="#gallery">Ishlar</a><a href="#services">Xizmatlar</a><a href="#pricing">Paketlar</a><a href="#contact">Aloqa</a></div><div><h4>Xizmatlar</h4><a href="#services">Brend</a><a href="#services">UI/UX</a><a href="#services">Grafik</a><a href="#services">Dizayn tizimi</a></div><div><h4>Ma&#x27;lumot</h4><a href="#faq">Savol-javob</a><a href="#process">Jarayon</a><a href="../portfolio.html">Portfolio</a><a href="#pricing">Narxlar</a></div></div>
@@ -132,5 +150,5 @@
 <button class="btn btn--block" data-checkout>Buyurtma berish</button>
 <p class="form-note" style="text-align:center">Buyurtma Telegram orqali qabul qilinadi</p></div></aside>
 <a class="backlink" href="../portfolio.html">← Portfolio</a>
-<script src="../assets/pro/kit.js"></script>
+<script src="../assets/pro/kit.js"></script><script src="../assets/pro/interact.js" defer></script>
 </body></html>

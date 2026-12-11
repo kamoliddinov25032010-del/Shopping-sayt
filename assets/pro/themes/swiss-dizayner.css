@@ -1,0 +1,51 @@
+/* SWISS — International Typographic Style: strict grid, black/white, huge type, no radius. */
+body{background:var(--bg)}
+.pnav{height:72px;border-bottom:1px solid var(--ink);background:var(--bg)}
+.pnav.scrolled{height:72px;background:var(--bg);box-shadow:none;border-bottom:1px solid var(--ink)}
+.pbrand{font-weight:800;letter-spacing:-.03em;font-size:20px;text-transform:lowercase}
+.pbrand .mark{border-radius:0;background:var(--ink);color:var(--bg);font-weight:800}
+.pnav-links{gap:32px}
+.pnav-links a{font-size:12px;font-weight:600;letter-spacing:-.01em;opacity:1}
+.pnav-links a::after{height:1px;bottom:-4px;background:var(--ink)}
+.btn{border-radius:0;background:var(--ink);color:var(--bg);box-shadow:none;font-weight:700;letter-spacing:-.01em;font-size:13px;min-height:50px;padding:0 26px}
+.btn:hover{background:var(--brand);color:var(--on-brand);transform:none;box-shadow:none}
+.btn--ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn--ghost:hover{background:var(--ink);color:var(--bg)}
+.phero{padding:clamp(120px,14vw,180px) 0 clamp(50px,6vw,80px)}
+.phero--split{grid-template-columns:1.25fr .75fr;gap:clamp(24px,4vw,56px);align-items:end}
+.phero h1{font-size:clamp(44px,8.4vw,124px);font-weight:800;letter-spacing:-.055em;line-height:.9}
+.phero h1 em{font-style:normal;color:var(--brand)}
+.eyebrow{font-size:10px;letter-spacing:.1em;font-weight:700;text-transform:uppercase}
+.eyebrow::before{width:14px;height:1px}
+.hero-art{border-radius:0;min-height:clamp(280px,36vw,460px);border:1px solid var(--ink)}
+.hero-art img{filter:grayscale(1) contrast(1.2)}
+.hero-badge{border-radius:0;background:var(--ink);color:var(--bg);box-shadow:none}
+.hero-badge b{color:var(--bg)}
+.hero-badge span{color:color-mix(in srgb,var(--bg) 65%,transparent)}
+.stats{background:transparent;border:0;border-top:1px solid var(--ink);border-radius:0;gap:0}
+.stat{background:transparent;text-align:left;padding:clamp(18px,2.4vw,28px) 0}
+.stat+.stat{border-left:1px solid var(--line);padding-left:clamp(16px,2vw,26px)}
+.stat b{color:var(--ink);font-weight:800;letter-spacing:-.04em}
+.stat span{letter-spacing:.06em;font-size:10px;font-weight:700;text-transform:uppercase}
+.card{border-radius:0;border:0;border-top:1px solid var(--ink);background:transparent;padding:clamp(20px,2.4vw,30px) 0}
+.card--hover:hover{transform:none;box-shadow:none;border-color:var(--brand)}
+.card h3{font-weight:800;letter-spacing:-.03em;font-size:clamp(19px,2.2vw,26px)}
+.icon{border-radius:0;background:transparent;border:1px solid var(--ink);color:var(--ink);width:40px;height:40px}
+.g3{gap:0 clamp(20px,3vw,44px)}
+.item{border-radius:0;border:0;border-bottom:1px solid var(--line);background:transparent;padding:16px 0}
+.item:hover{transform:none;border-color:var(--ink)}
+.item img{border-radius:0;filter:grayscale(1)}
+.add{border-radius:0;background:var(--ink);color:var(--bg)}
+.add:hover{background:var(--brand);color:var(--on-brand);transform:none}
+.chip{border-radius:0;border:1px solid var(--ink);font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.chip.active{background:var(--ink);color:var(--bg)}
+.search input{border-radius:0;border:1px solid var(--ink);background:transparent}
+.gal figure{border-radius:0}
+.gal figure:hover img{transform:scale(1.03);filter:grayscale(0)}
+.acc{border-radius:0;border:0;border-bottom:1px solid var(--line);background:transparent}
+.pfoot{background:transparent;border-top:1px solid var(--ink)}
+.pfoot h4{letter-spacing:.1em;font-size:10px;font-weight:700}
+.backlink{border-radius:0;background:var(--ink);color:var(--bg);box-shadow:none}
+.cart-fab{border-radius:0;background:var(--ink);color:var(--bg)}
+@media(max-width:1000px){.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0}}
+@media(max-width:760px){.phero--split{grid-template-columns:1fr}}

@@ -5,7 +5,7 @@
 <meta name="description" content="Kiberxavfsizlik, penetration testing va xavfsizlik auditi xizmatlari.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/pro/kit.css">
+<link rel="stylesheet" href="../assets/pro/kit.css"><link rel="stylesheet" href="../assets/pro/interact.css"><link rel="stylesheet" href="../assets/pro/themes/terminal-xaker.css">
 <style>:root{--brand:#22c55e;--on-brand:#04140a;--bg:#050807;--ink:#e6f5ea;--muted:#7f9c88;--surface:#0b120e;--line:rgba(34,197,94,.2);--soft:color-mix(in srgb,#22c55e 12%,transparent);--font:'Inter',sans-serif;--display:'Space Grotesk',sans-serif;--radius:8px;--btn-r:12px;--nav-bg:rgba(5,8,7,.85);--field-bg:#0f1a13}</style>
 </head><body data-pro="terminal-xaker" data-telegram="Muhammad1y_20">
 <header class="pnav" id="pnav"><div class="wrap">
@@ -119,6 +119,41 @@
 <div class="form-ok">Rahmat! Xabaringiz yuborildi — 24 soat ichida javob beramiz.</div>
 <p class="form-note">Yuborish bilan siz maxfiylik siyosatiga rozilik bildirasiz.</div>
 </form></div></div></div></section>
+<!--interact-section-->
+<section class="sec" id="audit"><div class="wrap">
+<div class="ix-head"><div><div class="eyebrow">// audit</div><h2 class="h2">Skanni sozlash.</h2>
+<p class="ix-sub">3 qadamda audit so&#x27;rovini yig&#x27;ing. Hech qanday ma&#x27;lumot serverga yuborilmaydi.</p></div></div>
+<div class="ix-panel ix-wiz" data-wizard>
+<div class="ix-dots"><span class="ix-dot on"></span><span class="ix-dot"></span><span class="ix-dot"></span></div>
+<div class="ix-step on" data-choice-group>
+<h3 style="font-size:18px;margin-bottom:6px">01 &mdash; Obyekt turi</h3>
+<p class="ix-sub" style="margin-bottom:14px">Nimani tekshiramiz?</p>
+<div class="ix-choices">
+<button type="button" class="ix-choice" data-wiz-key="Obyekt" data-wiz-val="Veb-sayt">Veb-sayt<small>frontend + backend</small></button>
+<button type="button" class="ix-choice" data-wiz-key="Obyekt" data-wiz-val="Mobil ilova">Mobil ilova<small>API + auth</small></button>
+<button type="button" class="ix-choice" data-wiz-key="Obyekt" data-wiz-val="Infratuzilma">Infratuzilma<small>server + tarmoq</small></button>
+</div></div>
+<div class="ix-step" data-choice-group>
+<h3 style="font-size:18px;margin-bottom:6px">02 &mdash; Chuqurlik</h3>
+<p class="ix-sub" style="margin-bottom:14px">Qanchalik batafsil?</p>
+<div class="ix-choices">
+<button type="button" class="ix-choice" data-wiz-key="Chuqurlik" data-wiz-val="Tez skan (1 kun)">Tez skan<small>1 kun · asosiy xatolar</small></button>
+<button type="button" class="ix-choice" data-wiz-key="Chuqurlik" data-wiz-val="To'liq audit (3 kun)">To&#x27;liq audit<small>3 kun · OWASP asosida</small></button>
+<button type="button" class="ix-choice" data-wiz-key="Chuqurlik" data-wiz-val="Chuqur test (7 kun)">Chuqur test<small>7 kun · penetratsiya</small></button>
+</div></div>
+<div class="ix-step" data-choice-group>
+<h3 style="font-size:18px;margin-bottom:6px">03 &mdash; Aloqa usuli</h3>
+<p class="ix-sub" style="margin-bottom:14px">Natijani qanday topshiramiz?</p>
+<div class="ix-choices">
+<button type="button" class="ix-choice" data-wiz-key="Hisobot" data-wiz-val="PDF hisobot">PDF hisobot<small>grafik + xulosa</small></button>
+<button type="button" class="ix-choice" data-wiz-key="Hisobot" data-wiz-val="Video tushuntirish">Video tushuntirish<small>ekran yozuvi</small></button>
+<button type="button" class="ix-choice" data-wiz-key="Hisobot" data-wiz-val="Jonli uchrashuv">Jonli uchrashuv<small>1 soat · savol-javob</small></button>
+</div></div>
+<div class="ix-alert" data-wiz-result></div>
+<div class="ix-nav"><button type="button" class="ix-back" data-wiz-back>&larr; Orqaga</button>
+<button type="button" class="btn" data-wiz-next>Davom etish</button></div>
+</div></div></section>
+
 <footer class="pfoot"><div class="wrap">
 <div class="pfoot-grid"><div><a class="pbrand" href="#top"><span class="mark">T</span>TERMINAL</a>
 <p class="small muted" style="margin-top:14px;max-width:30ch">Xavfsizlik — bu mahsulot emas, jarayon.</p></div><div><h4>Xizmatlar</h4><a href="#services">Pentest</a><a href="#services">Infratuzilma</a><a href="#services">Kod auditi</a><a href="#services">Compliance</a></div><div><h4>Kompaniya</h4><a href="#process">Jarayon</a><a href="#gallery">Ishlar</a><a href="#contact">Aloqa</a><a href="../portfolio.html">Portfolio</a></div><div><h4>Ma&#x27;lumot</h4><a href="#faq">Savol-javob</a><a href="#pricing">Paketlar</a><a href="#faq">NDA</a><a href="#contact">Aloqa</a></div></div>
@@ -132,5 +167,5 @@
 <button class="btn btn--block" data-checkout>Buyurtma berish</button>
 <p class="form-note" style="text-align:center">Buyurtma Telegram orqali qabul qilinadi</p></div></aside>
 <a class="backlink" href="../portfolio.html">← Portfolio</a>
-<script src="../assets/pro/kit.js"></script>
+<script src="../assets/pro/kit.js"></script><script src="../assets/pro/interact.js" defer></script>
 </body></html>

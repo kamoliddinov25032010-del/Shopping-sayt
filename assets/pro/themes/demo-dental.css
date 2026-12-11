@@ -1,0 +1,35 @@
+/* DENTAL — friendly clinical: soft cards, mint tints, circular icons. */
+body{background:linear-gradient(180deg,#f0fbf9 0%,var(--bg) 40%)}
+.pnav{height:84px}
+.pnav.scrolled{height:68px;border-radius:0 0 20px 20px}
+.pbrand{font-weight:800}
+.pbrand .mark{border-radius:50%;background:linear-gradient(135deg,var(--brand),#14b8a6)}
+.pnav-links a{font-weight:700;font-size:13.5px}
+.btn{border-radius:99px;box-shadow:0 12px 26px -14px color-mix(in srgb,var(--brand) 80%,transparent);font-weight:800}
+.btn:hover{transform:translateY(-2px)}
+.btn--ghost{background:#fff;border:1px solid var(--line);color:var(--ink);box-shadow:0 6px 18px -14px #0004}
+.phero{padding:clamp(130px,15vw,190px) 0 clamp(50px,7vw,90px)}
+.phero--split{grid-template-columns:1.05fr .95fr;gap:clamp(28px,4vw,56px)}
+.phero h1{font-size:clamp(38px,5.6vw,72px);font-weight:800;letter-spacing:-.04em;line-height:1.04}
+.hero-art{border-radius:32px;min-height:clamp(300px,40vw,500px);box-shadow:0 40px 80px -44px color-mix(in srgb,var(--brand) 70%,transparent)}
+.hero-badge{border-radius:20px;background:#fff;box-shadow:0 20px 44px -24px #0005;border:1px solid var(--line)}
+.hero-badge b{color:var(--brand)}
+.stats{background:transparent;border:0;gap:14px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 16px 40px -34px #0005;position:relative;overflow:hidden}
+.stat::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--brand),#14b8a6)}
+.stat b{color:var(--brand)}
+.stat span{text-transform:none;letter-spacing:.02em;font-size:12px;font-weight:700}
+.card{border-radius:24px;border:1px solid var(--line);background:#fff;box-shadow:0 18px 44px -38px #0005}
+.card--hover:hover{transform:translateY(-6px);box-shadow:0 30px 60px -34px color-mix(in srgb,var(--brand) 50%,transparent)}
+.icon{border-radius:50%;width:54px;height:54px;background:color-mix(in srgb,var(--brand) 12%,#fff);color:var(--brand);font-size:22px}
+.item{border-radius:18px;background:#fff;border:1px solid var(--line)}
+.item img{border-radius:14px}
+.add{border-radius:50%}
+.chip{border-radius:99px;background:#fff;font-weight:700}
+.search input{border-radius:99px;background:#fff}
+.gal figure{border-radius:20px}
+.acc{border-radius:16px;background:#fff}
+.slot{border-radius:12px}
+.pfoot{background:#fff;border-top:1px solid var(--line)}
+.backlink{border-radius:99px}
+@media(max-width:760px){.phero--split{grid-template-columns:1fr}}

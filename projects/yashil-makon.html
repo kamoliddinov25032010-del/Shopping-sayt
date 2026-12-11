@@ -11,6 +11,110 @@
 <article class="product" data-tags="easy shade" data-id="pothos" data-name="Golden Pothos" data-price="95000" data-img="https://images.unsplash.com/photo-1600411832986-5a447c6c5f4b?auto=format&fit=crop&w=800&q=80"><div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1600411832986-5a447c6c5f4b?auto=format&fit=crop&w=800&q=80" alt="Golden Pothos"></div><div class="prod-body"><div class="prod-top"><h3>Golden Pothos</h3><span class="price">95 000 so‘m</span></div><p>Osilib o‘suvchi novdalari bilan javon va tokchalar uchun mos.</p><div class="prod-meta"><span>Tarqoq nur</span><span>Oson</span></div><button class="add">Savatga qo‘shish +</button></div></article>
 </div></div></section>
 <section class="section care" id="care"><div class="wrap care-grid"><div><span class="eyebrow dark">O‘simlik tanlash yordamchisi</span><h2 style="font:600 clamp(32px,4vw,46px) 'Playfair Display';margin:12px 0">Sizning makoningizga qaysi o‘simlik mos?</h2><p class="sub">Ikki savolga javob bering. Tavsiya umumiy parvarish yo‘riqnomasi bo‘lib, har bir o‘simlikning yorliqdagi ko‘rsatmasini ham tekshiring.</p></div><form class="care-card" id="quiz"><div class="question"><b>1. Xonangizda tabiiy yorug‘lik qanday?</b><label><input type="radio" name="light" value="low" required> Kam</label><label><input type="radio" name="light" value="bright"> Yorug‘</label></div><div class="question"><b>2. Parvarishga qancha vaqt ajratasiz?</b><label><input type="radio" name="time" value="little" required> Kam</label><label><input type="radio" name="time" value="often"> Muntazam</label></div><button class="btn" style="margin-top:18px" type="submit">Menga mosini topish</button><div class="care-result" id="careResult" role="status"></div></form></div></section>
-<section class="section cart-section" id="cart"><div class="wrap"><div class="head"><div><span class="eyebrow dark">Tanlovlaringiz</span><h2>Savat va buyurtma xulosasi.</h2><p class="sub">Savat shu brauzerda saqlanadi. Xulosa matnini nusxalab, sotuvchi bilan bog‘lanishda ishlatishingiz mumkin.</p></div></div><div class="cart-layout"><div id="cartList" class="cart-list"><div class="empty">Savat hozircha bo‘sh. Katalogdan o‘simlik qo‘shing.</div></div><aside class="summary"><h3 style="font:600 22px 'Playfair Display';margin-top:0">Buyurtma</h3><div class="sumrow"><span>Mahsulotlar</span><b id="subtotal">0 so‘m</b></div><div class="sumrow"><span>Yetkazib berish</span><span>Kelishiladi</span></div><div class="sumrow total"><span>Jami</span><b id="total">0 so‘m</b></div><button class="btn checkout" id="copyOrder">Buyurtma xulosasini nusxalash</button><p class="notice">Bu sayt katalog va savat bilan ishlaydi. To‘lov yoki buyurtma serverga yuborilmaydi; nusxalangan xulosani sotuvchiga o‘zingiz yuborasiz.</p></aside></div></div></section></main><footer class="footer"><div class="wrap footer-row"><b>YASHIL MAKON · O‘simliklar va parvarish</b><span>Portfolio loyihasi · 2026</span><a href="../portfolio.html">← Portfolio</a></div></footer><div class="toast" id="toast">Savatga qo‘shildi</div><a class="back" href="../portfolio.html">Portfolio ↗</a><script>
+<section class="section cart-section" id="cart"><div class="wrap"><div class="head"><div><span class="eyebrow dark">Tanlovlaringiz</span><h2>Savat va buyurtma xulosasi.</h2><p class="sub">Savat shu brauzerda saqlanadi. Xulosa matnini nusxalab, sotuvchi bilan bog‘lanishda ishlatishingiz mumkin.</p></div></div><div class="cart-layout"><div id="cartList" class="cart-list"><div class="empty">Savat hozircha bo‘sh. Katalogdan o‘simlik qo‘shing.</div></div><aside class="summary"><h3 style="font:600 22px 'Playfair Display';margin-top:0">Buyurtma</h3><div class="sumrow"><span>Mahsulotlar</span><b id="subtotal">0 so‘m</b></div><div class="sumrow"><span>Yetkazib berish</span><span>Kelishiladi</span></div><div class="sumrow total"><span>Jami</span><b id="total">0 so‘m</b></div><button class="btn checkout" id="copyOrder">Buyurtma xulosasini nusxalash</button><p class="notice">Bu sayt katalog va savat bilan ishlaydi. To‘lov yoki buyurtma serverga yuborilmaydi; nusxalangan xulosani sotuvchiga o‘zingiz yuborasiz.</p></aside></div></div></section></main><!--interact-section-->
+<style>
+/* YASHIL MAKON — plant finder quiz (o'z uslubi: forest + cream + Playfair) */
+.pf{padding:70px 0;background:var(--paper)}
+.pf-box{max-width:840px;margin:auto}
+.pf-q{font:600 clamp(22px,3vw,32px) 'Playfair Display';letter-spacing:-.6px;margin:0 0 8px;line-height:1.22}
+.pf-hint{color:var(--muted);font-size:13px;margin:0 0 22px;line-height:1.7}
+.pf-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:11px}
+.pf-o{padding:20px 18px;border:1px solid var(--line);border-radius:6px;background:#fff;text-align:left;cursor:pointer;transition:.22s;font:600 14px 'DM Sans';color:var(--ink);display:flex;align-items:center;gap:13px}
+.pf-o b{display:block;font-weight:700}
+.pf-o small{display:block;font-weight:400;color:var(--muted);font-size:11.5px;margin-top:3px}
+.pf-o .ic{width:38px;height:38px;border-radius:50%;background:#eef3e6;display:grid;place-items:center;font-size:17px;flex:none;transition:.2s}
+.pf-o:hover{border-color:var(--moss);transform:translateY(-2px);box-shadow:0 14px 30px #244b3c12}
+.pf-o:hover .ic{background:var(--forest);color:#e4c68f}
+.pf-o.on{border-color:var(--forest);background:#f6faf1;box-shadow:0 0 0 3px #74845b2e}
+.pf-o.on .ic{background:var(--forest);color:#e4c68f}
+.pf-bar{height:3px;background:var(--line);border-radius:99px;margin:26px 0 0;overflow:hidden}
+.pf-bar i{display:block;height:100%;width:0;background:var(--forest);transition:width .5s cubic-bezier(.2,.9,.3,1)}
+.pf-res{display:none;margin-top:26px;padding:clamp(22px,3vw,34px);border-radius:8px;background:var(--forest);color:#eaf0e4}
+.pf-res.on{display:block;animation:pfIn .45s ease}
+@keyframes pfIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.pf-res h3{font:600 clamp(22px,2.8vw,30px) 'Playfair Display';color:#fff;margin:0 0 10px;letter-spacing:-.5px}
+.pf-res p{font-size:13.5px;line-height:1.85;color:#d3ded0;margin:0 0 14px}
+.pf-res .row2{display:flex;gap:20px;flex-wrap:wrap;margin:18px 0}
+.pf-res .kv{font-size:12px;color:#b8c6b4}
+.pf-res .kv b{display:block;color:#e4c68f;font:600 17px 'Playfair Display';margin-top:3px}
+.pf-res .cta{border:0;border-radius:99px;padding:13px 24px;background:#e4c68f;color:#26372f;font-weight:800;cursor:pointer;font-size:13.5px;transition:.2s}
+.pf-res .cta:hover{background:#f0d9ac;transform:translateY(-1px)}
+.pf-res .again{background:none;border:1px solid #ffffff35;color:#d3ded0;border-radius:99px;padding:12px 20px;font-weight:700;font-size:13px;cursor:pointer;margin-left:8px}
+.pf-res .again:hover{border-color:#e4c68f;color:#e4c68f}
+</style>
+<section class="pf" id="finder"><div class="wrap"><div class="pf-box">
+<div class="head" style="margin-bottom:26px"><div><span class="eyebrow dark">Yordamchi</span>
+<h2 style="margin:8px 0 0">Qaysi o&#x27;simlik sizga mos?</h2></div></div>
+<div id="pfBody"></div>
+<div class="pf-bar"><i id="pfBar"></i></div>
+</div></div></section>
+<script>
+(function(){
+  var body=document.getElementById('pfBody'), bar=document.getElementById('pfBar');
+  if(!body) return;
+  var Q=[
+    {q:'Xonangiz qanday yorug\u2018?',h:'Oynaga qarab tanlang.',o:[
+      {t:'To\u2018liq quyosh',d:'kun bo\u2018yi yorug\u2018',i:'\u2600\ufe0f',v:'sun'},
+      {t:'Yorqin, lekin to\u2018g\u2018ridan tashqarida',d:'bilvosita yorug\u2018lik',i:'\ud83c\udf24\ufe0f',v:'bright'},
+      {t:'Soyada',d:'shimoliy tomon',i:'\ud83c\udf19',v:'shade'}]},
+    {q:'Qanchalik tez-tez parvarish qilasiz?',h:'Halol javob bering \u2014 o\u2018simlik buni his qiladi.',o:[
+      {t:'Har kuni',d:'sug\u2018orish, purkash',i:'\ud83d\udca7',v:'high'},
+      {t:'Haftada 1\u20132 marta',d:'odatiy rejim',i:'\ud83d\udcc5',v:'mid'},
+      {t:'Kamdan-kam',d:'kechiktirsam bo\u2018ladi',i:'\ud83c\udf0a',v:'low'}]},
+    {q:'Uy hayvoningiz yoki kichik bolangiz bormi?',h:'Ba\u2019zi o\u2018simliklar zaharli.',o:[
+      {t:'Ha, bor',d:'xavfsizlik muhim',i:'\ud83d\udc36',v:'safe'},
+      {t:'Yo\u2018q',d:'cheklov yo\u2018q',i:'\u2705',v:'any'}]}
+  ];
+  var i=0, ans={};
+  var DB=[
+    {n:'Monstera Deliciosa',sun:['bright','sun','shade'],care:['high','mid','low'],safe:true,d:'Katta barglar, bag\u2019ir kechiruvchan. Bilvosita yorug\u2018likda eng yaxshi o\u2018sadi.',w:'7\u201310 kun',h:'1.5\u20132 m',price:'320 000'},
+    {n:'Sansevieria (Ilon til)',sun:['shade','bright','sun'],care:['low','mid'],safe:false,d:'Soya va kam sug\u2018orishga chidamli. Yangi boshlovchi uchun ideal, lekin zaharli.',w:'14\u201321 kun',h:'60\u201390 sm',price:'140 000'},
+    {n:'Ficus Lyrata',sun:['sun','bright'],care:['high','mid'],safe:true,d:'Yorqin joy va barqaror rejimni yaxshi ko\u2018radi. Ko\u2018chirishni yoqtirmaydi.',w:'5\u20137 kun',h:'1.2\u20132 m',price:'410 000'},
+    {n:'Zamioculcas',sun:['shade','bright'],care:['low'],safe:false,d:'Eng chidamli o\u2018simliklardan biri. Suvni kam talab qiladi.',w:'14\u201318 kun',h:'50\u201380 sm',price:'180 000'},
+    {n:'Olive tree',sun:['sun'],care:['mid','high'],safe:true,d:'Ko\u2018p quyosh talab qiladi. Janubiy deraza yonida eng yaxshi.',w:'7\u201310 kun',h:'1\u20131.5 m',price:'520 000'},
+    {n:'Fittonia',sun:['bright','shade'],care:['high'],safe:true,d:'Namlikni yaxshi ko\u2018radi, tez-tez purkash kerak. Kichik stol uchun.',w:'3\u20134 kun',h:'20\u201330 sm',price:'95 000'}
+  ];
+  function score(p,a){
+    var s=0;
+    if(p.sun.indexOf(a.sun)>-1) s+=2;
+    if(p.care.indexOf(a.care)>-1) s+=2;
+    if(a.safe==='safe' && p.safe===false) s-=10;
+    return s;
+  }
+  function draw(){
+    if(i>=Q.length){ show(); return; }
+    bar.style.width=(i/Q.length*100)+'%';
+    var q=Q[i];
+    body.innerHTML='<div class="pf-q">'+q.q+'</div><p class="pf-hint">'+q.h+'</p><div class="pf-opts">'+
+      q.o.map(function(o,n){return '<button class="pf-o" data-n="'+n+'"><span class="ic">'+o.i+'</span><span><b>'+o.t+'</b><small>'+o.d+'</small></span></button>'}).join('')+'</div>';
+    [].slice.call(body.querySelectorAll('.pf-o')).forEach(function(b){
+      b.addEventListener('click', function(){
+        var o=q.o[+b.dataset.n];
+        if(i===0) ans.sun=o.v; else if(i===1) ans.care=o.v; else ans.safe=(o.v==='safe');
+        i++; draw();
+      });
+    });
+  }
+  function show(){
+    bar.style.width='100%';
+    var ranked=DB.map(function(p){return {p:p,s:score(p,ans)}}).sort(function(a,b){return b.s-a.s});
+    var best=ranked[0].p;
+    body.innerHTML='<div class="pf-res on"><h3>Sizga mos: '+best.n+'</h3><p>'+best.d+'</p>'+
+      '<div class="row2"><div class="kv">Sug\u2018orish<b>'+best.w+'</b></div><div class="kv">Balandlik<b>'+best.h+'</b></div><div class="kv">Narx<b>'+best.price+' so\u2018m</b></div></div>'+
+      '<button class="cta" id="pfAdd">Savatga qo\u2018shish</button><button class="again" id="pfAgain">Qaytadan</button></div>';
+    document.getElementById('pfAdd').addEventListener('click', function(){
+      var cards=[].slice.call(document.querySelectorAll('.product'));
+      var card=cards.filter(function(c){return (c.dataset.name||'').indexOf(best.n.split(' ')[0])>-1})[0];
+      if(card){ var btn=card.querySelector('.add'); if(btn){ btn.click(); card.scrollIntoView({behavior:'smooth',block:'center'}); return; } }
+      var t=document.getElementById('toast'); if(t){t.textContent=best.n+' tanlandi';t.classList.add('show');setTimeout(function(){t.classList.remove('show')},1600);}
+    });
+    document.getElementById('pfAgain').addEventListener('click', function(){ i=0; ans={}; body.innerHTML=''; draw(); });
+    var r=body.querySelector('.pf-res'); if(r) r.scrollIntoView({behavior:'smooth',block:'center'});
+  }
+  draw();
+})();
+</script>
+
+<footer class="footer"><div class="wrap footer-row"><b>YASHIL MAKON · O‘simliklar va parvarish</b><span>Portfolio loyihasi · 2026</span><a href="../portfolio.html">← Portfolio</a></div></footer><div class="toast" id="toast">Savatga qo‘shildi</div><a class="back" href="../portfolio.html">Portfolio ↗</a><script>
 (()=>{const $=s=>document.querySelector(s),cards=[...document.querySelectorAll('.product')],key='yashilmakon_cart_v1';let cart=[];try{cart=JSON.parse(localStorage.getItem(key)||'[]')}catch(e){};const money=n=>n.toLocaleString('uz-UZ')+' so‘m';function persist(){try{localStorage.setItem(key,JSON.stringify(cart))}catch(e){};render()}function toast(){let t=$('#toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1500)}cards.forEach(c=>c.querySelector('.add').addEventListener('click',()=>{let id=c.dataset.id,item=cart.find(x=>x.id===id);if(item)item.qty++;else cart.push({id,name:c.dataset.name,price:+c.dataset.price,img:c.dataset.img,qty:1});persist();toast()}));$('#filters').addEventListener('click',e=>{let b=e.target.closest('button[data-filter]');if(!b)return;document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('active',x===b));let f=b.dataset.filter,n=0;cards.forEach(c=>{let ok=f==='all'||c.dataset.tags.split(' ').includes(f);c.hidden=!ok;if(ok)n++});$('#productCount').textContent=n+' ta o‘simlik'});function render(){let count=cart.reduce((a,x)=>a+x.qty,0),sum=cart.reduce((a,x)=>a+x.qty*x.price,0);$('#cartCount').textContent=count;$('#subtotal').textContent=money(sum);$('#total').textContent=money(sum);$('#cartList').innerHTML=cart.length?cart.map(x=>'<div class="cart-line"><img src="'+x.img+'" alt=""><div class="grow"><b>'+x.name+'</b><small>'+money(x.price)+' · '+money(x.price*x.qty)+'</small></div><div class="qty"><button data-dec="'+x.id+'">−</button><b>'+x.qty+'</b><button data-inc="'+x.id+'">+</button></div><button class="remove" data-del="'+x.id+'">✕</button></div>').join(''):'<div class="empty">Savat hozircha bo‘sh. Katalogdan o‘simlik qo‘shing.</div>';try{localStorage.setItem(key,JSON.stringify(cart))}catch(e){}}$('#cartList').addEventListener('click',e=>{let b=e.target.closest('[data-inc],[data-dec],[data-del]');if(!b)return;let id=b.dataset.inc||b.dataset.dec||b.dataset.del,x=cart.find(i=>i.id===id);if(!x)return;if(b.dataset.inc)x.qty++;if(b.dataset.dec)x.qty--;if(b.dataset.del||x.qty<=0)cart=cart.filter(i=>i.id!==id);persist()});$('#copyOrder').addEventListener('click',async()=>{if(!cart.length){$('#copyOrder').textContent='Avval mahsulot tanlang';return}let txt='YASHIL MAKON BUYURTMA SO‘ROVI\n'+cart.map(x=>x.name+' × '+x.qty+' = '+money(x.price*x.qty)).join('\n')+'\nJami: '+money(cart.reduce((a,x)=>a+x.price*x.qty,0));try{await navigator.clipboard.writeText(txt);$('#copyOrder').textContent='Nusxalandi ✓'}catch(e){$('#copyOrder').textContent='Brauzer nusxalashga ruxsat bermadi'}});$('#quiz').addEventListener('submit',e=>{e.preventDefault();let light=new FormData(e.target).get('light'),time=new FormData(e.target).get('time'),name=light==='low'?(time==='little'?'Sansevieria yoki Zamioculcas':'Zamioculcas'):(time==='little'?'Sansevieria yoki Golden Pothos':'Monstera yoki Ficus Elastica');$('#careResult').innerHTML='<b>Tavsiya: '+name+'</b><br>Tanlovingizga ko‘ra ushbu o‘simliklar mos kelishi mumkin. Yorug‘lik va sug‘orish bo‘yicha yakuniy sharoitni sotuvchi bilan aniqlashtiring.';$('#careResult').classList.add('show')});render()})();
 </script></body></html>

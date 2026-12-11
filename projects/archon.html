@@ -5,7 +5,7 @@
 <meta name="description" content="Premium arxitektura loyihalari, interyer dizayni va qurilish xizmatlari. 120+ tugallangan obyekt.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/pro/kit.css">
+<link rel="stylesheet" href="../assets/pro/kit.css"><link rel="stylesheet" href="../assets/pro/interact.css"><link rel="stylesheet" href="../assets/pro/themes/archon.css">
 <style>:root{--brand:#b08d57;--on-brand:#fff;--bg:#0f0e0c;--ink:#f5f1e8;--muted:#a39c8c;--surface:#171512;--line:rgba(176,141,87,.22);--soft:color-mix(in srgb,#b08d57 12%,transparent);--font:'DM Sans',sans-serif;--display:'Playfair Display',serif;--radius:4px;--btn-r:2px;--nav-bg:rgba(15,14,12,.85);--field-bg:#1d1a16}</style>
 </head><body data-pro="archon" data-telegram="Muhammad1y_20">
 <header class="pnav" id="pnav"><div class="wrap">
@@ -119,6 +119,34 @@
 <div class="form-ok">Rahmat! Xabaringiz yuborildi — 24 soat ichida javob beramiz.</div>
 <p class="form-note">Yuborish bilan siz maxfiylik siyosatiga rozilik bildirasiz.</div>
 </form></div></div></div></section>
+<!--interact-section-->
+<section class="sec" id="estimate"><div class="wrap">
+<div class="ix-head"><div><div class="eyebrow">Kalkulyator</div><h2 class="h2">Loyihangiz qiymatini hisoblang.</h2>
+<p class="ix-sub">Maydon va xizmatlarni tanlang &mdash; taxminiy byudjet darhol ko&#x27;rinadi. Yakuniy narx obyektni ko&#x27;rgandan so&#x27;ng aniqlanadi.</p></div></div>
+<div class="ix-calc" data-calc>
+<div>
+<div class="ix-field"><label for="ar-area">Loyiha maydoni <b data-for="ar-area">180</b> m&sup2;</label>
+<input class="ix-range" id="ar-area" type="range" min="60" max="900" step="10" value="180" data-per="118000" aria-label="Loyiha maydoni"></div>
+<div class="ix-field"><label>Qo&#x27;shimcha xizmatlar</label>
+<div class="ix-opts" data-multi="1">
+<button type="button" class="ix-opt" data-price="22000000">Interyer dizayni</button>
+<button type="button" class="ix-opt" data-price="12000000">Landshaft</button>
+<button type="button" class="ix-opt" data-price="9000000">Mualliflik nazorati</button>
+<button type="button" class="ix-opt" data-price="16000000">3D vizualizatsiya</button>
+</div></div>
+<div class="ix-field"><label>Tayyor paket</label>
+<div class="ix-opts" data-multi="solo">
+<button type="button" class="ix-opt on" data-price="0">Eskiz loyiha</button>
+<button type="button" class="ix-opt" data-price="35000000">To&#x27;liq loyiha + nazorat</button>
+<button type="button" class="ix-opt" data-price="72000000">Kalit topshirish</button>
+</div></div>
+<p class="ix-note">Hisob-kitob o&#x27;rtacha bozor narxlariga asoslangan taxmin. Yakuniy taklif obyekt joyi, murakkabligi va muddatga bog&#x27;liq.</p>
+</div>
+<div class="ix-out"><div class="lbl">Taxminiy byudjet</div><div class="num" data-calc-out>0 so&#x27;m</div>
+<div class="hint">12 oyga bo&#x27;lib to&#x27;lash imkoniyati mavjud</div>
+<a class="btn btn--block" href="#contact" style="margin-top:18px">Taklif olish</a></div>
+</div></div></section>
+
 <footer class="pfoot"><div class="wrap">
 <div class="pfoot-grid"><div><a class="pbrand" href="#top"><span class="mark">A</span>ARCHON</a>
 <p class="small muted" style="margin-top:14px;max-width:30ch">Shakl. Yorug&#x27;lik. Bo&#x27;shliq. Biz binolarni emas — muhitni loyihalaymiz.</p></div><div><h4>Studiya</h4><a href="#projects">Loyihalar</a><a href="#services">Xizmatlar</a><a href="#process">Jarayon</a><a href="#contact">Aloqa</a></div><div><h4>Xizmatlar</h4><a href="#services">Arxitektura</a><a href="#services">Interyer</a><a href="#services">Qurilish</a><a href="#services">Landshaft</a></div><div><h4>Ma&#x27;lumot</h4><a href="#faq">Savol-javob</a><a href="#gallery">Galereya</a><a href="../portfolio.html">Portfolio</a><a href="#contact">Konsultatsiya</a></div></div>
@@ -132,5 +160,5 @@
 <button class="btn btn--block" data-checkout>Buyurtma berish</button>
 <p class="form-note" style="text-align:center">Buyurtma Telegram orqali qabul qilinadi</p></div></aside>
 <a class="backlink" href="../portfolio.html">← Portfolio</a>
-<script src="../assets/pro/kit.js"></script>
+<script src="../assets/pro/kit.js"></script><script src="../assets/pro/interact.js" defer></script>
 </body></html>
