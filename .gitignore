@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Node (agar kelajakda build qo'shilsa)
+node_modules/
+dist/
+.cache/
+
+# Vaqtinchalik
+*.log
+tmp/

@@ -1,0 +1,112 @@
+/* =====================================================================
+   Muhammadamin AI Lab — yengil, nafis animatsiya qatlami
+   ---------------------------------------------------------------------
+   Maqsad: mavjud dizaynni buzmasdan, faqat yumshoq mikro-interaksiyalar
+   va yengil scroll-reveal qo'shish. Og'ir transform/filter yo'q —
+   hammasi GPU-friendly (opacity + translate) va 60fps'da ishlaydi.
+   ===================================================================== */
+
+/* Silliq ichki havolalar */
+html { scroll-behavior: smooth; }
+
+/* Sahifa ochilishida yumshoq paydo bo'lish */
+@keyframes pageIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+body { animation: pageIn .45s ease both; }
+
+/* ---- Scroll-reveal (anim.js boshqaradi) ---- */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .55s cubic-bezier(.22,.61,.36,1),
+              transform .55s cubic-bezier(.22,.61,.36,1);
+  will-change: opacity, transform;
+}
+.reveal.reveal-in {
+  opacity: 1;
+  transform: none;
+}
+/* Ketma-ket paydo bo'lish uchun kichik kechikish */
+.reveal[data-delay="1"] { transition-delay: .06s; }
+.reveal[data-delay="2"] { transition-delay: .12s; }
+.reveal[data-delay="3"] { transition-delay: .18s; }
+.reveal[data-delay="4"] { transition-delay: .24s; }
+
+/* ---- Hover mikro-interaksiyalar ---- */
+/* Kartalar: yumshoq ko'tarilish + soya */
+.project-card,
+.service,
+.price-card,
+.about-card,
+.meta-card,
+article.card {
+  transition: transform .28s cubic-bezier(.22,.61,.36,1),
+              box-shadow .28s cubic-bezier(.22,.61,.36,1);
+}
+@media (hover: hover) {
+  .project-card:hover,
+  .service:hover,
+  .price-card:hover,
+  .about-card:hover,
+  .meta-card:hover {
+    transform: translateY(-4px);
+  }
+}
+
+/* Rasmlar: sekin, nozik zoom */
+.project-image img,
+.swatch img {
+  transition: transform .5s cubic-bezier(.22,.61,.36,1);
+}
+@media (hover: hover) {
+  .project-card:hover .project-image img,
+  .swatch:hover img {
+    transform: scale(1.04);
+  }
+}
+
+/* Tugmalar va havolalar: yumshoq holat o'zgarishi */
+.btn,
+.offer-cta,
+a.navlinks,
+.footer-links a {
+  transition: transform .2s ease, box-shadow .2s ease,
+              color .2s ease, background-color .2s ease, opacity .2s ease;
+}
+@media (hover: hover) {
+  .btn:hover { transform: translateY(-2px); }
+}
+
+/* Klaviatura bilan fokusda aniq ko'rinish (accessibility) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--siyan, #22d3ee);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ---- Harakatni kamaytirishni hurmat qilish ---- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  body { animation: none; }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .project-card, .service, .price-card, .about-card, .meta-card,
+  .project-image img, .swatch img, .btn, .offer-cta {
+    transition: none !important;
+  }
+  .project-card:hover, .service:hover, .price-card:hover,
+  .about-card:hover, .meta-card:hover, .btn:hover {
+    transform: none !important;
+  }
+  .project-card:hover .project-image img,
+  .swatch:hover img { transform: none !important; }
+}

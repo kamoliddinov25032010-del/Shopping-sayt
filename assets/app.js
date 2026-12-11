@@ -1,35 +1,3 @@
-/* Load the dedicated premium mobile navigation files on every page. */
-(() => {
-  const appScript = document.currentScript;
-  const assetsBase = appScript ? new URL(".", appScript.src) : new URL("assets/", location.href);
-  const cssUrl = new URL("mobile-nav.css", assetsBase).href;
-  const jsUrl = new URL("mobile-nav.js", assetsBase).href;
-
-  let css = document.querySelector('link[data-premium-mobile-nav="css"]');
-  if (!css) {
-    css = document.createElement("link");
-    css.rel = "stylesheet";
-    css.href = cssUrl;
-    css.dataset.premiumMobileNav = "css";
-    document.head.appendChild(css);
-  }
-
-  const loadScript = () => {
-    if (document.querySelector('script[data-premium-mobile-nav="js"]')) return;
-    const script = document.createElement("script");
-    script.src = jsUrl;
-    script.async = false;
-    script.dataset.premiumMobileNav = "js";
-    document.head.appendChild(script);
-  };
-
-  if (css.sheet) loadScript();
-  else {
-    css.addEventListener("load", loadScript, { once: true });
-    css.addEventListener("error", loadScript, { once: true });
-  }
-})();
-
 "use strict";
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
@@ -206,15 +174,21 @@ document.addEventListener("click", (event) => {
 addEventListener("pageshow", (event) => { if (event.persisted) root.classList.remove("leaving"); });
 
 /* Scroll indikator va yuqoriga qaytish */
+const progressBar = $(".progress");
+const backTop = $("#backtop");
 const onScroll = () => {
   const max = root.scrollHeight - innerHeight;
-  $(".progress").style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
-  $("#backtop").classList.toggle("show", scrollY > 500);
+  if (progressBar) progressBar.style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+  if (backTop) backTop.classList.toggle("show", scrollY > 500);
 };
 addEventListener("scroll", onScroll, { passive: true });
 onScroll();
-$("#backtop").onclick = () => scrollTo({ top: 0, behavior: "smooth" });
-$(".menu-btn").onclick = (event) => event.currentTarget.setAttribute("aria-expanded", $("#navlinks").classList.toggle("open"));
+if (backTop) backTop.onclick = () => scrollTo({ top: 0, behavior: "smooth" });
+const menuBtn = $(".menu-btn");
+if (menuBtn) menuBtn.onclick = (event) => {
+  const nav = $("#navlinks");
+  if (nav) event.currentTarget.setAttribute("aria-expanded", nav.classList.toggle("open"));
+};
 
 /* So‘rov oynasi */
 let timer;

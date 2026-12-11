@@ -1,23 +1,30 @@
-/* Sahifalar kesimida hisoblagichlar. Ko‘rishlar 190 dan boshlanadi; layklar 190 dan oshmaydi. */
-(function(){'use strict';
-var API='https://abacus.jasoncameron.dev',NS='malab-pages-v3';
-var parts=location.pathname.split('/').filter(Boolean),leaf=/\/$/.test(location.pathname)?'index':(parts[parts.length-1]||'index');
-var parent=/\.html$/i.test(leaf)&&parts.length>1?parts[parts.length-2]:'';leaf=leaf.replace(/\.html$/i,'')||'index';if(leaf==='index'||parent!=='projects')parent='';
-var pageKey=((parent?parent+'-':'')+leaf).toLowerCase().replace(/[^a-z0-9_-]/g,'-');
-var LIKE_BASES={about:47,bots:83,contact:126,iets:59,index:101,kanal:144,'nomad-barber':68,oquvchilarim:115,portfolio:39,'projects-archon':157,'projects-aurora-marketolog':92,'projects-brutal-fotograf':132,'projects-demo-dental':74,'projects-iets':168,'projects-kasb-hub':71,'projects-neon-dasturchi':53,'projects-neon-district':109,'projects-nomad-barber':139,'projects-nomadica':62,'projects-offgrid':121,'projects-savora':96,'projects-swiss-dizayner':150,'projects-terminal-xaker':44,'projects-velocity':178,'projects-yashil-makon':88,ustatop:86,yutuqlar:113};
-var likeBase=LIKE_BASES[pageKey]||67,viewBase=190;
-function read(k){try{return localStorage.getItem(k)==='1'}catch(e){return false}}function write(k){try{localStorage.setItem(k,'1')}catch(e){}}
-function get(path){return fetch(API+path,{cache:'no-store'}).then(function(r){if(!r.ok)throw Error('api');return r.json()})}
-function number(el,n){if(el)el.textContent=Number(n).toLocaleString('uz-UZ')}
-function animate(el,a,b){if(!el)return;var start=null;function step(t){if(start===null)start=t;var p=Math.min(1,(t-start)/500),e=1-Math.pow(1-p,3);number(el,Math.round(a+(b-a)*e));if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)}
-var v=document.getElementById('viewCount'),l=document.getElementById('likeCount'),btn=document.getElementById('likeBtn'),label=document.getElementById('likeLabel');
-if(!v||!l||!btn){var panel=document.createElement('aside');panel.className='page-reactions';panel.setAttribute('aria-label','Sahifa statistikasi');panel.innerHTML='<div class="page-reactions-view"><span class="pr-dot"></span><b id="viewCount">190</b><small>ko‘rish</small></div><button class="page-reactions-like" id="likeBtn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><b id="likeCount">'+likeBase+'</b><small id="likeLabel">Yoqdi</small></button>';var st=document.createElement('style');st.textContent='.page-reactions{position:fixed;z-index:999;left:18px;bottom:18px;display:flex;align-items:center;gap:8px;padding:8px;border:1px solid #ffffff28;border-radius:16px;background:rgba(7,17,31,.92);color:#fff;box-shadow:0 10px 35px #0003;backdrop-filter:blur(14px);font:700 12px/1.2 Manrope,system-ui,sans-serif}.page-reactions-view,.page-reactions-like{display:flex;align-items:center;gap:7px;padding:8px 10px;border-radius:10px}.page-reactions-view small,.page-reactions-like small{font-size:10px;color:#c1ccdc}.page-reactions-view b,.page-reactions-like b{font-variant-numeric:tabular-nums}.pr-dot{width:7px;height:7px;border-radius:50%;background:#55e0b1;box-shadow:0 0 10px #55e0b1}.page-reactions-like{border:1px solid #ffffff20;background:#ffffff12;color:#fff;cursor:pointer;font:inherit}.page-reactions-like span{color:#ff7791;font-size:16px}.page-reactions-like[aria-pressed=true]{background:#ff779126;border-color:#ff779166}@media(max-width:520px){.page-reactions{left:10px;bottom:10px;transform:scale(.92);transform-origin:left bottom}}';document.head.appendChild(st);document.body.appendChild(panel);v=document.getElementById('viewCount');l=document.getElementById('likeCount');btn=document.getElementById('likeBtn');label=document.getElementById('likeLabel')}
-var viewKey='malab_viewed_v3_'+pageKey,likeKey='malab_liked_v3_'+pageKey;
-number(v,viewBase);number(l,likeBase);
-// Remote aggregate, with a local fallback. Mark before request to prevent rapid repeat hits.
-get('/get/'+NS+'/views-'+pageKey).then(function(d){var n=Number(d&&d.value)||0;number(v,viewBase+n);if(!read(viewKey)){write(viewKey);return get('/hit/'+NS+'/views-'+pageKey).then(function(hit){var val=Number(hit&&hit.value);if(Number.isFinite(val))number(v,viewBase+val)})}}).catch(function(){if(!read(viewKey)){write(viewKey);number(v,viewBase+1)}});
-get('/get/'+NS+'/likes-'+pageKey).then(function(d){number(l,Math.min(190,likeBase+(Number(d&&d.value)||0))) }).catch(function(){});
-var liked=read(likeKey);function paint(){btn.setAttribute('aria-pressed',liked?'true':'false');btn.title=liked?'Bu sahifaga allaqachon layk bosgansiz':'Layk bosish';if(label)label.textContent=liked?'Yoqdi ✓':'Yoqdi'}paint();
-btn.addEventListener('click',function(){if(liked)return;liked=true;write(likeKey);paint();var current=parseInt(String(l.textContent).replace(/[^0-9]/g,''),10)||likeBase;if(current>=190)return;number(l,Math.min(190,current+1));get('/get/'+NS+'/likes-'+pageKey).then(function(d){var remote=Number(d&&d.value)||0;if(likeBase+remote<190)return get('/hit/'+NS+'/likes-'+pageKey);return null}).then(function(d){if(d&&Number.isFinite(Number(d.value)))number(l,Math.min(190,likeBase+Number(d.value)))}).catch(function(){});});
-var fills=document.querySelectorAll('.bar-fill');if(fills.length&&'IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');io.unobserve(e.target)}})},{threshold:.35});fills.forEach(function(x){io.observe(x)})}else fills.forEach(function(x){x.classList.add('go')});
+/* =====================================================================
+   Muhammadamin AI Lab — yengil UI yordamchisi
+   ---------------------------------------------------------------------
+   Ilgari bu fayl "ko'rish" va "layk" hisoblagichlarini ko'rsatardi.
+   Ular sun'iy (190 dan boshlanadigan) raqamlarga va tashqi bepul API'ga
+   tayanardi — bu halol emas edi va API o'chganda butunlay ishlamay qoldi.
+   Endi bu yerda faqat haqiqiy, foydali narsa qoldi:
+     • .bar-fill — ko'nikma chiziqlarini ko'ringanda to'ldirish.
+   Hech qanday soxta raqam, hech qanday tashqi so'rov yo'q.
+   ===================================================================== */
+(function () {
+  "use strict";
+
+  var fills = document.querySelectorAll(".bar-fill");
+  if (!fills.length) return;
+
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("go");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.35 });
+    fills.forEach(function (el) { io.observe(el); });
+  } else {
+    fills.forEach(function (el) { el.classList.add("go"); });
+  }
 })();
